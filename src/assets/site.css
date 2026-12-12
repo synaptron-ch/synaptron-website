@@ -175,19 +175,28 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
     linear-gradient(90deg, rgba(11, 10, 9, 0.88) 0%, rgba(11, 10, 9, 0.55) 38%, rgba(11, 10, 9, 0) 70%),
     linear-gradient(180deg, rgba(11, 10, 9, 0.35) 0%, rgba(11, 10, 9, 0) 22%, rgba(11, 10, 9, 0) 70%, var(--bg) 100%);
 }
-/* light beam: short flash at the brightest point */
-.beam-flash { position: absolute; top: 52.58%; pointer-events: none; opacity: 0; z-index: 1; }
+/* light beam: short anamorphic flash exactly on the bright point of the beam */
 .beam-flash {
-  left: 85.4%; width: 14vmax; height: 14vmax; transform: translate(-50%, -50%) scale(0.4);
-  background: radial-gradient(closest-side, rgba(255, 236, 205, 0.95), rgba(255, 186, 110, 0.35) 30%, rgba(224, 122, 46, 0.08) 60%, transparent);
-  mix-blend-mode: screen;
+  position: absolute; left: 84.55%; top: 52.65%; width: 34%; aspect-ratio: 5 / 1;
+  transform: translate(-50%, -50%); opacity: 0; pointer-events: none; z-index: 1; mix-blend-mode: screen;
 }
-.beam-run .beam-flash { animation: beamFlash 1.5s var(--ease) both; }
-@keyframes beamFlash {
-  0% { opacity: 0; transform: translate(-50%, -50%) scale(0.35); }
-  22% { opacity: 1; transform: translate(-50%, -50%) scale(1); }
-  100% { opacity: 0; transform: translate(-50%, -50%) scale(0.8); }
+.beam-flash::before {
+  content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 2px; margin-top: -1px; border-radius: 2px;
+  background: linear-gradient(90deg, transparent, rgba(255, 186, 112, 0.28) 22%, rgba(255, 222, 178, 0.85) 44%, #fff 50%, rgba(255, 222, 178, 0.85) 56%, rgba(255, 186, 112, 0.28) 78%, transparent);
+  box-shadow: 0 0 10px 1px rgba(255, 168, 86, 0.45);
+  transform: scaleX(0.15);
 }
+.beam-flash::after {
+  content: ""; position: absolute; left: 50%; top: 50%; width: 15%; aspect-ratio: 1;
+  transform: translate(-50%, -50%) scale(0.4, 0.22);
+  background: radial-gradient(closest-side, #fff 0%, #fff1dc 9%, rgba(255, 196, 128, 0.55) 24%, rgba(232, 128, 52, 0.16) 52%, transparent 100%);
+}
+.beam-run .beam-flash { animation: beamFlash 2s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+.beam-run .beam-flash::before { animation: beamStreak 2s cubic-bezier(0.16, 0.84, 0.3, 1) both; }
+.beam-run .beam-flash::after { animation: beamCore 2s cubic-bezier(0.16, 0.84, 0.3, 1) both; }
+@keyframes beamFlash { 0% { opacity: 0; } 12% { opacity: 1; } 35% { opacity: 0.9; } 100% { opacity: 0; } }
+@keyframes beamStreak { 0% { transform: scaleX(0.12); } 22% { transform: scaleX(1); } 100% { transform: scaleX(1.12); } }
+@keyframes beamCore { 0% { transform: translate(-50%, -50%) scale(0.3, 0.18); } 16% { transform: translate(-50%, -50%) scale(1, 0.62); } 100% { transform: translate(-50%, -50%) scale(0.75, 0.45); } }
 
 .hero-content { position: relative; padding-top: calc(var(--header-h) + 40px); padding-bottom: 72px; }
 .hero h1 { font-size: clamp(2.6rem, 6.4vw, 5.6rem); font-weight: 300; line-height: 1.04; letter-spacing: -0.025em; max-width: 13ch; }
