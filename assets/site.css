@@ -86,6 +86,35 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .btn-ghost:hover { border-color: var(--gold); color: var(--gold-light); }
 .actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 2.4rem; }
 
+/* intro (once per browser session) */
+.intro { display: none; }
+.intro-on body { overflow: hidden; }
+.intro-on .brand { opacity: 0; }
+.intro-landed .brand { opacity: 1; transition: opacity 0.2s; }
+.intro-on .intro {
+  position: fixed; inset: 0; z-index: 200; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2.2rem;
+  background: radial-gradient(ellipse 70% 55% at 50% 45%, #15100b, var(--bg) 70%);
+  animation: introOut 0.9s var(--ease) 3s forwards;
+}
+.intro-skip .intro { animation: introOut 0.35s ease forwards; }
+.intro-logo { width: min(82vw, 780px); height: auto; overflow: visible; animation: introLogo 0.9s var(--ease) 3s forwards; }
+.intro .arc-l, .intro .arc-r, .intro .arc-glow { stroke-dasharray: 1 1; stroke-dashoffset: 1; }
+.intro .arc-l, .intro .arc-glow:not(.r) { animation: introDraw 1.3s cubic-bezier(0.5, 0.05, 0.2, 1) 0.6s forwards; }
+.intro .arc-r, .intro .arc-glow.r { animation: introDraw 0.9s cubic-bezier(0.5, 0.05, 0.2, 1) 0.6s forwards; }
+.intro .flash, .intro .flash-core { opacity: 0; transform-box: fill-box; transform-origin: center; }
+.intro .flash { animation: introFlash 2.6s var(--ease) 0.3s forwards; }
+.intro .flash-core { animation: introCore 1.6s var(--ease) 0.3s forwards; }
+.intro .ig { opacity: 0; animation: introLetter 1s var(--ease) forwards; animation-delay: calc(1.05s + var(--i) * 75ms); }
+.intro-claim { margin: 0; font-size: 0.74rem; font-weight: 500; letter-spacing: 0.42em; text-transform: uppercase; color: var(--muted); opacity: 0; animation: introClaim 1s var(--ease) 1.9s forwards; padding-left: 0.42em; text-align: center; }
+@keyframes introDraw { to { stroke-dashoffset: 0; } }
+@keyframes introFlash { 0% { opacity: 0; transform: scale(0.15); } 14% { opacity: 1; transform: scale(1.05); } 40% { opacity: 0.6; transform: scale(0.85); } 100% { opacity: 0.45; transform: scale(0.8); } }
+@keyframes introCore { 0% { opacity: 0; transform: scaleX(0.2); } 18% { opacity: 1; transform: scaleX(1.2); } 100% { opacity: 0.55; transform: scaleX(0.7); } }
+@keyframes introLetter { to { opacity: 1; } }
+@keyframes introClaim { from { opacity: 0; letter-spacing: 0.6em; } to { opacity: 1; letter-spacing: 0.42em; } }
+@keyframes introLogo { to { transform: translateY(-14px) scale(0.97); } }
+@keyframes introOut { to { opacity: 0; visibility: hidden; } }
+@media (prefers-reduced-motion: reduce) { .intro-on .intro { display: none; } }
+
 /* header */
 .site-header {
   position: fixed; inset: 0 0 auto; z-index: 50; height: var(--header-h);

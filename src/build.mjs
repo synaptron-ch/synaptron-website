@@ -13,6 +13,7 @@ const site = read('site.json');
 const LANGS = Object.keys(site.languages);
 const C = Object.fromEntries(LANGS.map((l) => [l, read(`${l}.json`)]));
 const VERSION = Date.now().toString(36);
+const INTRO_SVG = fs.readFileSync(path.join(ROOT, 'assets', 'intro.svg'), 'utf8');
 
 // ---------- helpers ----------
 const esc = (s = '') => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -70,7 +71,7 @@ function head({ l, here, title, description, alternates, ogType = 'website', jso
     <link rel="apple-touch-icon" href="${a('assets/img/apple-touch-icon.png')}">
     <link rel="preload" href="${a('assets/fonts/Montserrat-var.woff')}" as="font" type="font/woff" crossorigin>
     <link rel="stylesheet" href="${a('assets/site.css')}?v=${VERSION}">
-    <script>document.documentElement.classList.replace('no-js','js')</script>
+    <script>(function(d){d.classList.replace('no-js','js');try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!sessionStorage.getItem('syn-intro')){d.classList.add('intro-on');sessionStorage.setItem('syn-intro','1')}}catch(e){}})(document.documentElement)</script>
     <script src="${a('assets/site.js')}?v=${VERSION}" defer></script>${jsonld}
   </head>`;
 }
@@ -86,6 +87,7 @@ function header(l, here, alternates, onHome) {
       `<li><a href="${rel(here, p)}" hreflang="${lang}" lang="${lang}"${lang === l ? ' aria-current="true"' : ''}><span>${lang.toUpperCase()}</span> ${esc(site.languages[lang])}</a></li>`)
     .join('');
   return `
+  <div class="intro" data-intro aria-hidden="true">${INTRO_SVG}<p class="intro-claim">${esc(t.ui.claim)}</p></div>
   <a class="skip" href="#main">${esc(t.ui.skip)}</a>
   <header class="site-header" data-header>
     <div class="wrap header-inner">
