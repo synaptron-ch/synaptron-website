@@ -17,40 +17,92 @@
   if (introActive && intro) {
     intro.addEventListener('animationend', function (e) { if (e.target === intro) introDone(); });
     var skip = function () { if (introActive) doc.classList.add('intro-skip'); };
-    // enhancement: the logo flies into its place in the header instead of fading out
+    // enhancement: at the end the logo dissolves into light fragments that flow to the header
+    // and re-assemble there as the small logo (letter-by-letter, left to right) – like a morph.
     var logo = intro.querySelector('.intro-logo');
-    var word = intro.querySelector('.word');
     var brand = document.querySelector('.brand img');
-    if (logo && word && brand && logo.animate) {
+    if (logo && brand && window.HTMLCanvasElement && window.XMLSerializer) {
       intro.style.animation = 'none';
       logo.style.animation = 'none';
-      var flyAt = Math.max(0, 3600 - performance.now());
+      var at = Math.max(0, 3200 - performance.now());
       setTimeout(function () {
         if (!introActive || doc.classList.contains('intro-skip')) return;
-        var L = logo.getBoundingClientRect(), w = word.getBoundingClientRect(), h = brand.getBoundingClientRect();
-        var sc = (h.width * 300 / 304) / w.width;
-        var tx = (h.left + h.width * 2 / 304) - (L.left + (w.left - L.left) * sc);
-        var ty = (h.top + h.height * 70 / 72) - (L.top + (w.bottom - L.top) * sc);
-        var ease = 'cubic-bezier(0.65, 0, 0.25, 1)';
-        logo.style.transformOrigin = '0 0';
-        intro.style.background = 'rgb(11, 10, 9)';
-        var claim = intro.querySelector('.intro-claim');
-        if (claim) claim.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 300, fill: 'forwards' });
-        intro.querySelectorAll('.flash, .flash-core, .arc-glow').forEach(function (el) {
-          el.animate([{ opacity: getComputedStyle(el).opacity }, { opacity: 0 }], { duration: 500, fill: 'forwards' });
-        });
-        intro.animate([{ backgroundColor: 'rgba(11, 10, 9, 1)' }, { backgroundColor: 'rgba(11, 10, 9, 0)' }], { duration: 900, delay: 250, easing: ease, fill: 'forwards' });
-        var fly = logo.animate([{ transform: 'none' }, { transform: 'translate(' + tx + 'px, ' + ty + 'px) scale(' + sc + ')' }], { duration: 1150, easing: ease, fill: 'forwards' });
-        fly.onfinish = function () {
-          doc.classList.add('intro-landed');
-          logo.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 250, fill: 'forwards' }).onfinish = introDone;
-        };
-      }, flyAt);
+        dissolve(logo, brand).catch(function () { doc.classList.add('intro-skip'); });
+      }, at);
     }
-    ['click', 'keydown', 'wheel', 'touchstart'].forEach(function (t) { window.addEventListener(t, skip, { once: true, passive: true }); });
-    setTimeout(introDone, 5000);
   } else if (intro) {
     intro.remove();
+  }
+
+  function loadImg(src) {
+    return new Promise(function (res, rej) { var i = new Image(); i.onload = function () { res(i); }; i.onerror = rej; i.src = src; });
+  }
+  function sample(img, w, h, step, minA) {
+    var c = document.createElement('canvas'); c.width = Math.max(1, Math.round(w)); c.height = Math.max(1, Math.round(h));
+    var x = c.getContext('2d'); x.drawImage(img, 0, 0, c.width, c.height);
+    var d = x.getImageData(0, 0, c.width, c.height).data, pts = [];
+    for (var yy = 0; yy < c.height; yy += step) for (var xx = 0; xx < c.width; xx += step) {
+      var k = (yy * c.width + xx) * 4;
+      if (d[k + 3] > minA) pts.push([xx, yy, d[k], d[k + 1], d[k + 2]]);
+    }
+    return pts;
+  }
+  function dissolve(logo, brand) {
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    var L = logo.getBoundingClientRect(), B = brand.getBoundingClientRect();
+    var clone = logo.cloneNode(true);
+    clone.querySelectorAll('.flash, .flash-core, .arc-glow').forEach(function (n) { n.remove(); });
+    clone.querySelectorAll('.ig, .arc-l, .arc-r').forEach(function (n) { n.removeAttribute('class'); });
+    clone.setAttribute('width', L.width); clone.setAttribute('height', L.height);
+    var srcUrl = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(new XMLSerializer().serializeToString(clone));
+    return Promise.all([loadImg(srcUrl), loadImg(brand.currentSrc || brand.src)]).then(function (imgs) {
+      var S = sample(imgs[0], L.width, L.height, 2, 90);
+      var T = sample(imgs[1], B.width * 2, B.height * 2, 1, 90);
+      if (S.length < 50 || T.length < 50) throw new Error('sample');
+      var N = Math.min(1600, S.length);
+      var pick = function (arr, n) { var out = []; for (var i = 0; i < n; i++) out.push(arr[Math.floor(i * arr.length / n)]); return out; };
+      S = pick(S.sort(function (a, b) { return a[0] - b[0] || a[1] - b[1]; }), N);
+      T = pick(T.sort(function (a, b) { return a[0] - b[0] || a[1] - b[1]; }), N);
+      var cv = document.createElement('canvas'); cv.className = 'intro-particles';
+      cv.width = innerWidth * dpr; cv.height = innerHeight * dpr; document.body.appendChild(cv);
+      var ctx = cv.getContext('2d'); ctx.scale(dpr, dpr);
+      var P = S.map(function (s, i) {
+        var t = T[i];
+        return { x0: L.left + s[0], y0: L.top + s[1], x1: B.left + t[0] / 2, y1: B.top + t[1] / 2,
+          c: 'rgb(' + s[2] + ',' + s[3] + ',' + s[4] + ')', d: (s[0] / L.width) * 420 + Math.random() * 160,
+          sw: (Math.random() - 0.5) * 140, ph: Math.random() * 6.28, sz: 1.1 + Math.random() * 1.1 };
+      });
+      logo.style.opacity = '0';
+      var claim = intro.querySelector('.intro-claim');
+      if (claim && claim.animate) claim.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 300, fill: 'forwards' });
+      intro.style.background = 'rgb(11, 10, 9)';
+      if (intro.animate) intro.animate([{ backgroundColor: 'rgba(11, 10, 9, 1)' }, { backgroundColor: 'rgba(11, 10, 9, 0)' }], { duration: 1100, delay: 500, easing: 'ease-in-out', fill: 'forwards' });
+      var DUR = 1250, t0 = performance.now(), landed = false;
+      var ease = function (u) { return u < 0.5 ? 4 * u * u * u : 1 - Math.pow(-2 * u + 2, 3) / 2; };
+      return new Promise(function (resolve) {
+        (function frame(now) {
+          var el = now - t0, done = true;
+          ctx.clearRect(0, 0, innerWidth, innerHeight);
+          for (var i = 0; i < P.length; i++) {
+            var p = P[i], u = Math.min(1, Math.max(0, (el - p.d) / DUR));
+            if (u < 1) done = false;
+            var e = ease(u), wob = Math.sin(u * Math.PI) * p.sw, sp = Math.sin(u * Math.PI);
+            var x = p.x0 + (p.x1 - p.x0) * e + Math.sin(p.ph + u * 9) * sp * 6;
+            var y = p.y0 + (p.y1 - p.y0) * e + wob * sp * 0.35;
+            var sz = p.sz * (1 - 0.45 * e) + sp * 0.6;
+            ctx.globalAlpha = 0.55 + 0.45 * (1 - sp);
+            ctx.fillStyle = sp > 0.35 ? '#ffd9a6' : p.c;
+            ctx.fillRect(x - sz / 2, y - sz / 2, sz, sz);
+          }
+          if (!landed && el > DUR * 0.8 + 420) { landed = true; doc.classList.add('intro-landed'); }
+          if (!done) requestAnimationFrame(frame);
+          else {
+            doc.classList.add('intro-landed');
+            cv.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 300, fill: 'forwards' }).onfinish = function () { cv.remove(); introDone(); resolve(); };
+          }
+        })(t0);
+      });
+    });
   }
 
   // header state on scroll
