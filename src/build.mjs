@@ -287,7 +287,7 @@ function homePage(l) {
     </section>
 
     <section class="section section-mandates" id="mandates" aria-labelledby="mandates-title">
-      <div class="mandates-media" aria-hidden="true"><img src="${img('assets/img/industry.webp')}" alt="" loading="lazy" width="1672" height="941"></div>
+      <div class="mandates-media" aria-hidden="true"><img src="${img('assets/img/band-monolith.webp')}" alt="" loading="lazy" width="1200" height="709"></div>
       <div class="wrap">
         <div class="section-head reveal">
           ${eyebrow(im.eyebrow)}
@@ -315,6 +315,12 @@ function homePage(l) {
         </div>
         <ol class="steps">${steps}
         </ol>
+      </div>
+    </section>
+
+    <section class="statement-band" aria-label="${esc(ap.eyebrow)}">
+      <div class="band-media" aria-hidden="true"><img src="${img('assets/img/band-beam.webp')}" alt="" loading="lazy" width="2000" height="560"></div>
+      <div class="wrap">
         <blockquote class="statement reveal"><p>${esc(t.approachStatement)}</p></blockquote>
         <p class="center reveal"><a class="btn btn-ghost" href="#contact">${esc(ap.cta)}</a></p>
       </div>
@@ -333,6 +339,7 @@ function homePage(l) {
     </section>
 
     <section class="section section-contact" id="contact" aria-labelledby="contact-title">
+      <div class="contact-media" aria-hidden="true"><img src="${img('assets/img/band-floor.webp')}" alt="" loading="lazy" width="2200" height="461"></div>
       <div class="wrap contact-grid">
         <div class="contact-copy reveal">
           ${eyebrow(t.contact.eyebrow)}
