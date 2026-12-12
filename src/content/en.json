@@ -28,6 +28,7 @@
     "Services",
     "Mandates",
     "Approach",
+    "Team",
     "Contact"
   ],
   "hero": {
@@ -40,7 +41,7 @@
   "services": {
     "eyebrow": "01 / Service areas",
     "title": "Where we take\nresponsibility.",
-    "intro": "Four clearly defined service areas – from a critical starting point to a reliable operational result.",
+    "intro": "Five clearly defined service areas – from a critical starting point to a reliable operational result.",
     "open": "Open service profile",
     "note": "Synaptron combines technical depth with operational responsibility. We do more than advise – we lead implementation through to proven impact.",
     "dialog": [
@@ -105,6 +106,19 @@
         ],
         "result": "Stabilized performance, controlled cost, faster decisions and sustainable change without permanent consultant dependency.",
         "expertise": "30/60/90-day stabilization · PMO and governance · site ramp-up / wind-down · cost and value logic · international leadership · DE / EN / PL"
+      },
+      {
+        "title": "System Architecture & Plant Setup",
+        "teaser": "Building systems that hold up in daily operations.",
+        "situation": "A new site is due to start up, a plant has outgrown its structures, or the management system exists only on paper. Processes, responsibilities and KPIs do not mesh – every department optimizes for itself.",
+        "mandate": "We design and build the architecture on which an operation runs reliably: organization, process landscape, management system and leadership routines from a single source – from greenfield to certified series production, or as a reorganization of an existing plant.",
+        "services": [
+          "Plan, build and ramp up new production sites (greenfield) and site relocations",
+          "Establish integrated management systems (quality, environment, occupational safety) and bring them to certification readiness",
+          "Process architecture, process maps and a digital management system that is used in daily work"
+        ],
+        "result": "A clearly structured operation in which processes, responsibilities and KPIs fit together – one that not only passes the audit but keeps running stably afterwards.",
+        "expertise": "Greenfield plant setup · Plant management · IATF 16949 / ISO 9001 / ISO 14001 · Lead Auditor (1st, 2nd, 3rd party) · Process architecture · Change management · Digital process maps"
       }
     ]
   },
@@ -137,7 +151,7 @@
     ]
   },
   "contact": {
-    "eyebrow": "04 / Contact",
+    "eyebrow": "05 / Contact",
     "overline": "A concrete challenge?",
     "title": "Let us discuss\nthe starting point.",
     "cta": "Contact us",
@@ -265,7 +279,8 @@
     "When deviations recur, customers escalate or certification readiness is at risk.",
     "When launches remain unstable and product, process and release logic fall apart.",
     "When rework, quality losses and missing standards conceal real performance.",
-    "When performance pressure and daily operations leave the organization unable to act."
+    "When performance pressure and daily operations leave the organization unable to act.",
+    "When a new site needs to start up or the management system only works on paper."
   ],
   "impact": {
     "eyebrow": "02 / Mandate situations",
@@ -346,5 +361,49 @@
     "previous": "Previous chapter",
     "next": "Next chapter"
   },
-  "legalLabel": "Legal"
+  "legalLabel": "Legal",
+  "team": {
+    "eyebrow": "04 / Team",
+    "title": "Two perspectives.\nOne mandate.",
+    "intro": "Operational stabilization under pressure and the architecture that sustains what has been achieved – two profiles that complement each other.",
+    "members": [
+      {
+        "id": "jaroslaw-pluschke",
+        "name": "Jaroslaw Lukas Pluschke",
+        "alias": "The Guardian",
+        "line": "Precision & Integrity",
+        "role": "Managing Director",
+        "tagline": "Stabilizes quality, launches and organizations under pressure.",
+        "statement": "Operational leadership, quality and transformation in international industrial organizations.",
+        "facts": [
+          "Automotive · Machinery · Medical devices",
+          "Quality · Operations · Transformation",
+          "Europe · Asia · North America",
+          "German · English · Polish"
+        ],
+        "email": "Jaroslaw.Pluschke@synaptron.ch",
+        "phone": "+41 76 512 28 51",
+        "photo": "jaroslaw-pluschke.webp"
+      },
+      {
+        "id": "arijanit-bacaj",
+        "name": "Arijanit Bacaj",
+        "alias": "The Architect",
+        "line": "Vision & System Architecture",
+        "role": "",
+        "tagline": "Builds the process and system architecture that sustains what has been achieved.",
+        "statement": "More than 20 years of responsibility in the automotive and manufacturing industry – from quality and environmental management, integrated management systems and audits to planning, building and leading a new production plant.",
+        "quote": "Make complexity visible, clarify responsibility and create a system that works in everyday operations.",
+        "facts": [
+          "Automotive · Manufacturing",
+          "Plant setup · Plant management · Operations",
+          "Quality & environmental management · Lead Auditor",
+          "Albanian · German · English · Serbo-Croatian"
+        ],
+        "email": "arianit.bacaj@synaptron.ch",
+        "phone": "+49 176 32702019",
+        "photo": "arijanit-bacaj.webp"
+      }
+    ]
+  }
 }

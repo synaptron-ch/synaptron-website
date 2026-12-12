@@ -80,14 +80,14 @@ function header(l, here, alternates, onHome) {
   const t = C[l];
   const home = rel(here, pages.home(l));
   const anchor = (id) => (onHome ? `#${id}` : `${home}#${id}`);
-  const ids = ['services', 'mandates', 'approach', 'contact'];
+  const ids = ['services', 'mandates', 'approach', 'team', 'contact'];
   const nav = t.nav.map((label, i) => `<li><a href="${anchor(ids[i])}">${esc(label)}</a></li>`).join('');
   const langs = alternates
     .map(([lang, p]) =>
       `<li><a href="${rel(here, p)}" hreflang="${lang}" lang="${lang}"${lang === l ? ' aria-current="true"' : ''}><span>${lang.toUpperCase()}</span> ${esc(site.languages[lang])}</a></li>`)
     .join('');
   return `
-  <div class="intro" data-intro aria-hidden="true">${INTRO_SVG}<p class="intro-claim">${esc(t.ui.claim)}</p></div>
+  <div class="site-intro" data-intro aria-hidden="true">${INTRO_SVG}<p class="intro-claim">${esc(t.ui.claim)}</p></div>
   <a class="skip" href="#main">${esc(t.ui.skip)}</a>
   <header class="site-header" data-header>
     <div class="wrap header-inner">
@@ -191,6 +191,34 @@ function homePage(l) {
   const mf = t.mandateFormats;
   const formats = mf.items.map(([a, b]) => `<li><strong>${esc(a)}</strong><span>${esc(b)}</span></li>`).join('');
   const pr = t.profile;
+  const tm = t.team;
+  const members = tm.members
+    .map((m) => `
+        <article class="member reveal" id="${m.id}">
+          <div class="member-photo"><img src="${img('assets/img/' + m.photo)}" alt="${esc(m.name)}" width="720" height="900" loading="lazy"></div>
+          <div class="member-body">
+            <p class="alias">${esc(m.alias)} <span>· ${esc(m.line)}</span></p>
+            <h3>${esc(m.name)}</h3>
+            ${m.role ? `<p class="role">${esc(m.role)}</p>` : ''}
+            <p class="tagline">${esc(m.tagline)}</p>
+            <p>${esc(m.statement)}</p>
+            ${m.quote ? `<blockquote><p>${esc(m.quote)}</p></blockquote>` : ''}
+            <ul class="facts">${m.facts.map((f) => `<li>${esc(f)}</li>`).join('')}</ul>
+            <p class="direct">
+              <a href="mailto:${m.email}">${esc(m.email)}</a><br>
+              <a href="tel:${m.phone.replace(/\s+/g, '')}">${esc(m.phone)}</a>
+            </p>
+          </div>
+        </article>`)
+    .join('');
+  const directList = tm.members
+    .map((m) => `
+            <li>
+              <span class="who">${esc(m.name)}<small>${esc(m.alias)}</small></span>
+              <a href="mailto:${m.email}">${esc(m.email)}</a>
+              <a href="tel:${m.phone.replace(/\s+/g, '')}">${esc(m.phone)}</a>
+            </li>`)
+    .join('');
   const jsonld = `
     <script type="application/ld+json">${JSON.stringify({
       '@context': 'https://schema.org',
@@ -282,6 +310,18 @@ function homePage(l) {
       </div>
     </section>
 
+    <section class="section section-team" id="team" aria-labelledby="team-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          ${eyebrow(tm.eyebrow)}
+          <h2 id="team-title">${br(tm.title)}</h2>
+          <p class="intro">${esc(tm.intro)}</p>
+        </div>
+        <div class="team-grid">${members}
+        </div>
+      </div>
+    </section>
+
     <section class="section section-contact" id="contact" aria-labelledby="contact-title">
       <div class="wrap contact-grid">
         <div class="contact-copy reveal">
@@ -294,21 +334,12 @@ function homePage(l) {
           </div>
           <p class="note">${esc(t.contactNote)}</p>
         </div>
-        <article class="profile reveal" aria-label="${esc(pr.eyebrow)}">
-          <img src="${img('assets/img/jaroslaw-pluschke.webp')}" alt="${esc(pr.name)}" width="900" height="900" loading="lazy">
-          <div class="profile-body">
-            ${eyebrow(pr.eyebrow)}
-            <h3>${esc(pr.name)}</h3>
-            <p class="role">${esc(pr.role)}</p>
-            <p>${esc(pr.statement)}</p>
-            <ul class="facts">${pr.facts.map((f) => `<li>${esc(f)}</li>`).join('')}</ul>
-            <p class="direct">
-              <a href="${mail(l)}">${esc(site.contact.email)}</a><br>
-              <a href="tel:${tel}">${esc(site.contact.phone)}</a><br>
-              <span>${esc(t.contact.place)}</span>
-            </p>
-          </div>
-        </article>
+        <aside class="direct-box reveal" aria-label="${esc(t.contact.direct)}">
+          ${eyebrow(t.contact.direct)}
+          <ul>${directList}
+          </ul>
+          <p class="place">${esc(site.company.name)} · ${esc(site.company.street)} · ${esc(site.company.zip)} ${esc(t.contact.place)}</p>
+        </aside>
       </div>
     </section>
   </main>

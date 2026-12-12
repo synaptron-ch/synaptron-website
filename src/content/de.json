@@ -30,6 +30,7 @@
     "Leistungen",
     "Mandate",
     "Vorgehen",
+    "Team",
     "Kontakt"
   ],
   "hero": {
@@ -42,7 +43,7 @@
   "services": {
     "eyebrow": "01 / Leistungsfelder",
     "title": "Wo wir Verantwortung\nübernehmen.",
-    "intro": "Vier klar definierte Leistungsbereiche – vom kritischen Ausgangszustand bis zum belastbaren Ergebnis.",
+    "intro": "Fünf klar definierte Leistungsbereiche – vom kritischen Ausgangszustand bis zum belastbaren Ergebnis.",
     "open": "Leistungsprofil öffnen",
     "note": "Synaptron verbindet technische Tiefe mit operativer Verantwortung. Wir beraten nicht nur – wir führen die Umsetzung bis zur nachweisbaren Wirkung.",
     "dialog": [
@@ -107,6 +108,19 @@
         ],
         "result": "Stabilisierte Leistung, kontrollierte Kosten, schnellere Entscheidungen und nachhaltige Veränderung ohne dauerhafte Beraterabhängigkeit.",
         "expertise": "30/60/90-Tage-Stabilisierung · PMO und Governance · Standortaufbau / -abbau · Kosten- und Wertlogik · internationale Führung · DE / EN / PL"
+      },
+      {
+        "title": "System Architecture & Plant Setup",
+        "teaser": "Systeme bauen, die im Alltag tragen.",
+        "situation": "Ein neuer Standort soll anlaufen, ein Werk ist über seine Strukturen hinausgewachsen oder das Managementsystem existiert nur auf dem Papier. Prozesse, Verantwortungen und Kennzahlen greifen nicht ineinander – jede Abteilung optimiert für sich.",
+        "mandate": "Wir entwerfen und bauen die Architektur, auf der ein Betrieb stabil läuft: Organisation, Prozesslandschaft, Managementsystem und Führungsroutinen aus einem Guss – vom leeren Grundstück bis zum zertifizierten Serienbetrieb oder als Neuordnung eines bestehenden Werks.",
+        "services": [
+          "Planung, Aufbau und Hochlauf neuer Produktionsstandorte (Greenfield) und Standortverlagerungen",
+          "Integrierte Managementsysteme (Qualität, Umwelt, Arbeitssicherheit) aufbauen und zertifizierungsreif machen",
+          "Prozessarchitektur, Prozesslandkarten und ein digitales Managementsystem, das im Alltag genutzt wird"
+        ],
+        "result": "Ein klar strukturierter Betrieb, in dem Prozesse, Verantwortungen und Kennzahlen zusammenpassen – der das Audit nicht nur besteht, sondern danach stabil weiterläuft.",
+        "expertise": "Greenfield-Werksaufbau · Werkleitung · IATF 16949 / ISO 9001 / ISO 14001 · Lead Auditor (1st, 2nd, 3rd Party) · Prozessarchitektur · Change Management · digitale Prozesslandkarten"
       }
     ]
   },
@@ -139,7 +153,7 @@
     ]
   },
   "contact": {
-    "eyebrow": "04 / Kontakt",
+    "eyebrow": "05 / Kontakt",
     "overline": "Eine konkrete Herausforderung?",
     "title": "Sprechen wir über\ndie Ausgangslage.",
     "cta": "Kontakt aufnehmen",
@@ -267,7 +281,8 @@
     "Wenn Abweichungen wiederkehren, Kunden eskalieren oder die Zertifizierungsfähigkeit gefährdet ist.",
     "Wenn Anläufe instabil bleiben und Produkt-, Prozess- und Freigabelogik auseinanderfallen.",
     "Wenn Nacharbeit, Qualitätsverluste und fehlende Standards die reale Leistung verdecken.",
-    "Wenn Ergebnisdruck und Tagesgeschäft die Organisation handlungsunfähig machen."
+    "Wenn Ergebnisdruck und Tagesgeschäft die Organisation handlungsunfähig machen.",
+    "Wenn ein neuer Standort anlaufen soll oder das Managementsystem nur auf dem Papier funktioniert."
   ],
   "impact": {
     "eyebrow": "02 / Mandatssituationen",
@@ -348,5 +363,49 @@
     "previous": "Vorheriges Kapitel",
     "next": "Nächstes Kapitel"
   },
-  "legalLabel": "Rechtliches"
+  "legalLabel": "Rechtliches",
+  "team": {
+    "eyebrow": "04 / Team",
+    "title": "Zwei Perspektiven.\nEin Mandat.",
+    "intro": "Operative Stabilisierung unter Druck und die Architektur, die den erreichten Zustand dauerhaft trägt – zwei Profile, die sich ergänzen.",
+    "members": [
+      {
+        "id": "jaroslaw-pluschke",
+        "name": "Jaroslaw Lukas Pluschke",
+        "alias": "The Guardian",
+        "line": "Precision & Integrity",
+        "role": "Managing Director",
+        "tagline": "Stabilisiert Qualität, Anläufe und Organisationen unter Druck.",
+        "statement": "Operative Führung, Qualität und Transformation in internationalen Industrieorganisationen.",
+        "facts": [
+          "Automotive · Maschinenbau · Medizintechnik",
+          "Qualität · Operations · Transformation",
+          "Europa · Asien · Nordamerika",
+          "Deutsch · Englisch · Polnisch"
+        ],
+        "email": "Jaroslaw.Pluschke@synaptron.ch",
+        "phone": "+41 76 512 28 51",
+        "photo": "jaroslaw-pluschke.webp"
+      },
+      {
+        "id": "arijanit-bacaj",
+        "name": "Arijanit Bacaj",
+        "alias": "The Architect",
+        "line": "Vision & System Architecture",
+        "role": "",
+        "tagline": "Baut die Prozess- und Systemarchitektur, die den erreichten Zustand dauerhaft trägt.",
+        "statement": "Über 20 Jahre Verantwortung in der Automobil- und Fertigungsindustrie – vom Qualitäts- und Umweltmanagement über integrierte Managementsysteme und Audits bis zur Planung, zum Aufbau und zur Führung eines neuen Produktionswerks.",
+        "quote": "Komplexität sichtbar machen, Verantwortung klären und ein System schaffen, das im operativen Alltag funktioniert.",
+        "facts": [
+          "Automotive · Fertigungsindustrie",
+          "Werksaufbau · Werkleitung · Operations",
+          "Qualitäts- & Umweltmanagement · Lead Auditor",
+          "Albanisch · Deutsch · Englisch · Serbokroatisch"
+        ],
+        "email": "arianit.bacaj@synaptron.ch",
+        "phone": "+49 176 32702019",
+        "photo": "arijanit-bacaj.webp"
+      }
+    ]
+  }
 }

@@ -28,6 +28,7 @@
     "Shërbime",
     "Mandate",
     "Qasje",
+    "Ekipi",
     "Kontakt"
   ],
   "hero": {
@@ -40,7 +41,7 @@
   "services": {
     "eyebrow": "01 / Fushat e shërbimit",
     "title": "Ku marrim\npërgjegjësi.",
-    "intro": "Katër fusha të përcaktuara qartë – nga gjendja kritike fillestare deri te rezultati i qëndrueshëm operativ.",
+    "intro": "Pesë fusha të përcaktuara qartë – nga gjendja kritike fillestare deri te rezultati i qëndrueshëm operativ.",
     "open": "Hap profilin e shërbimit",
     "note": "Synaptron bashkon thellësinë teknike me përgjegjësinë operative. Ne nuk japim vetëm këshilla – e udhëheqim zbatimin deri te ndikimi i dëshmuar.",
     "dialog": [
@@ -105,6 +106,19 @@
         ],
         "result": "Performancë e stabilizuar, kosto të kontrolluara, vendime më të shpejta dhe ndryshim i qëndrueshëm pa varësi të përhershme nga konsulentët.",
         "expertise": "stabilizim 30/60/90-ditor · PMO dhe qeverisje · ngritje / mbyllje lokacionesh · logjikë e kostos dhe vlerës · udhëheqje ndërkombëtare · DE / EN / PL"
+      },
+      {
+        "title": "System Architecture & Plant Setup",
+        "teaser": "Ndërtojmë sisteme që mbajnë në punën e përditshme.",
+        "situation": "Një vendndodhje e re duhet të nisë, një fabrikë i ka tejkaluar strukturat e veta ose sistemi i menaxhimit ekziston vetëm në letër. Proceset, përgjegjësitë dhe treguesit nuk lidhen me njëri-tjetrin – çdo departament optimizon vetëm për vete.",
+        "mandate": "Ne projektojmë dhe ndërtojmë arkitekturën mbi të cilën një operacion funksionon në mënyrë të qëndrueshme: organizimin, peizazhin e proceseve, sistemin e menaxhimit dhe rutinat drejtuese si një tërësi – nga trualli bosh deri te prodhimi serik i certifikuar, ose si riorganizim i një fabrike ekzistuese.",
+        "services": [
+          "Planifikimi, ndërtimi dhe nisja e vendeve të reja të prodhimit (greenfield) dhe zhvendosjeve",
+          "Ngritja e sistemeve të integruara të menaxhimit (cilësia, mjedisi, siguria në punë) dhe përgatitja për certifikim",
+          "Arkitektura e proceseve, hartat e proceseve dhe një sistem dixhital menaxhimi që përdoret në punën e përditshme"
+        ],
+        "result": "Një operacion me strukturë të qartë, ku proceset, përgjegjësitë dhe treguesit përputhen – që jo vetëm kalon auditimin, por vazhdon të funksionojë në mënyrë të qëndrueshme edhe pas tij.",
+        "expertise": "Ngritje fabrike greenfield · Drejtim fabrike · IATF 16949 / ISO 9001 / ISO 14001 · Lead Auditor (1st, 2nd, 3rd party) · Arkitekturë procesesh · Menaxhim ndryshimi · Harta dixhitale procesesh"
       }
     ]
   },
@@ -137,7 +151,7 @@
     ]
   },
   "contact": {
-    "eyebrow": "04 / Kontakt",
+    "eyebrow": "05 / Kontakt",
     "overline": "Një sfidë konkrete?",
     "title": "Le të flasim për\ngjendjen fillestare.",
     "cta": "Na kontaktoni",
@@ -265,7 +279,8 @@
     "Kur devijimet përsëriten, klientët eskalojnë ose rrezikohet gatishmëria për certifikim.",
     "Kur nisjet mbeten të paqëndrueshme dhe logjika e produktit, procesit dhe aprovimit ndahet.",
     "Kur ripunimi, humbjet e cilësisë dhe mungesa e standardeve fshehin performancën reale.",
-    "Kur presioni i rezultateve dhe puna e përditshme e bëjnë organizatën të paaftë për veprim."
+    "Kur presioni i rezultateve dhe puna e përditshme e bëjnë organizatën të paaftë për veprim.",
+    "Kur duhet të nisë një vendndodhje e re ose sistemi i menaxhimit funksionon vetëm në letër."
   ],
   "impact": {
     "eyebrow": "02 / Situata mandati",
@@ -346,5 +361,49 @@
     "previous": "Kapitulli i mëparshëm",
     "next": "Kapitulli tjetër"
   },
-  "legalLabel": "Ligjore"
+  "legalLabel": "Ligjore",
+  "team": {
+    "eyebrow": "04 / Ekipi",
+    "title": "Dy perspektiva.\nNjë mandat.",
+    "intro": "Stabilizim operacional nën presion dhe arkitektura që e mban në mënyrë të qëndrueshme gjendjen e arritur – dy profile që plotësojnë njëri-tjetrin.",
+    "members": [
+      {
+        "id": "jaroslaw-pluschke",
+        "name": "Jaroslaw Lukas Pluschke",
+        "alias": "The Guardian",
+        "line": "Precision & Integrity",
+        "role": "Managing Director",
+        "tagline": "Stabilizon cilësinë, nisjet e prodhimit dhe organizatat nën presion.",
+        "statement": "Udhëheqje operative, cilësi dhe transformim në organizata industriale ndërkombëtare.",
+        "facts": [
+          "Automotive · Makineri · Pajisje mjekësore",
+          "Cilësi · Operacione · Transformim",
+          "Evropë · Azi · Amerikë e Veriut",
+          "Gjermanisht · Anglisht · Polonisht"
+        ],
+        "email": "Jaroslaw.Pluschke@synaptron.ch",
+        "phone": "+41 76 512 28 51",
+        "photo": "jaroslaw-pluschke.webp"
+      },
+      {
+        "id": "arijanit-bacaj",
+        "name": "Arijanit Bacaj",
+        "alias": "The Architect",
+        "line": "Vision & System Architecture",
+        "role": "",
+        "tagline": "Ndërton arkitekturën e proceseve dhe sistemeve që e mban në mënyrë të qëndrueshme gjendjen e arritur.",
+        "statement": "Mbi 20 vjet përgjegjësi në industrinë e automobilave dhe të prodhimit – nga menaxhimi i cilësisë dhe i mjedisit, sistemet e integruara të menaxhimit dhe auditimet, deri te planifikimi, ndërtimi dhe drejtimi i një fabrike të re prodhimi.",
+        "quote": "Ta bësh kompleksitetin të dukshëm, të qartësosh përgjegjësinë dhe të krijosh një sistem që funksionon në përditshmërinë operacionale.",
+        "facts": [
+          "Automobilistikë · Industri prodhuese",
+          "Ngritje fabrike · Drejtim fabrike · Operacione",
+          "Menaxhim i cilësisë dhe i mjedisit · Lead Auditor",
+          "Shqip · Gjermanisht · Anglisht · Serbo-kroatisht"
+        ],
+        "email": "arianit.bacaj@synaptron.ch",
+        "phone": "+49 176 32702019",
+        "photo": "arijanit-bacaj.webp"
+      }
+    ]
+  }
 }
