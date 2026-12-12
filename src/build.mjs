@@ -92,7 +92,7 @@ function header(l, here, alternates, onHome) {
   <header class="site-header" data-header>
     <div class="wrap header-inner">
       <a class="brand" href="${home}" aria-label="Synaptron – ${esc(t.ui.home)}">
-        <img src="${rel(here, 'assets/img/logo-gold.svg')}" alt="SYNAPTRON" width="152" height="36">
+        <img src="${rel(here, 'assets/img/logo-header.svg')}" alt="SYNAPTRON" width="176" height="42">
       </a>
       <nav class="main-nav" id="main-nav" aria-label="${esc(t.ui.menu)}">
         <ul>${nav}</ul>
@@ -119,7 +119,7 @@ function footer(l, here, alternates) {
   <footer class="site-footer">
     <div class="wrap footer-grid">
       <div class="footer-brand">
-        <img src="${rel(here, 'assets/img/logo-gold.svg')}" alt="SYNAPTRON" width="190" height="45" loading="lazy">
+        <img src="${rel(here, 'assets/img/logo-header.svg')}" alt="SYNAPTRON" width="190" height="45" loading="lazy">
         <p class="claim">${esc(t.ui.claim)}</p>
       </div>
       <address class="footer-col">

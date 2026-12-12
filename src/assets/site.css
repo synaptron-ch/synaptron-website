@@ -143,7 +143,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 }
 .header-inner { height: 100%; display: flex; align-items: center; gap: 2rem; }
 .brand { display: block; flex: none; }
-.brand img { width: 152px; height: auto; }
+.brand img { width: 176px; height: auto; }
 .main-nav { margin-left: auto; }
 .main-nav ul { display: flex; gap: 2.2rem; }
 .main-nav a { font-size: 0.78rem; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; text-decoration: none; color: var(--ink-2); padding: 8px 0; position: relative; }
@@ -457,7 +457,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .main-nav a { display: block; padding: 16px 0; font-size: 0.9rem; border-bottom: 1px solid rgba(201, 160, 99, 0.08); }
   .main-nav a::after { display: none; }
   .header-tools { margin-left: auto; }
-  .brand img { width: 132px; }
+  .brand img { width: 150px; }
   .hero-media { --fx: 74%; }
   .hero-media::after {
     background: linear-gradient(180deg, rgba(11, 10, 9, 0.55) 0%, rgba(11, 10, 9, 0.35) 30%, rgba(11, 10, 9, 0.8) 62%, var(--bg) 100%);
