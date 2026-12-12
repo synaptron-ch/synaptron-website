@@ -260,7 +260,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .experience { margin-top: 56px; display: grid; gap: 1.6rem; }
 .experience h3 { font-size: 0.74rem; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); }
 .experience ul { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0 2rem; }
-.experience li { padding-top: 1.2rem; border-top: 1px solid var(--line-strong); font-size: clamp(1.05rem, 1.4vw, 1.25rem); font-weight: 300; line-height: 1.4; color: var(--ink); }
+.experience li { padding-top: 1.2rem; border-top: 1px solid var(--line-strong); font-size: clamp(1rem, 1.25vw, 1.15rem); font-weight: 300; line-height: 1.45; color: var(--ink); }
 
 /* approach */
 .steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); counter-reset: s; border-top: 1px solid var(--line); }
