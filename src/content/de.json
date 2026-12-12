@@ -113,15 +113,15 @@
       {
         "title": "Systemarchitektur & Werksaufbau",
         "teaser": "Systeme bauen, die im Alltag tragen.",
-        "situation": "Ein neuer Standort soll anlaufen, ein Werk ist über seine Strukturen hinausgewachsen oder das Managementsystem existiert nur auf dem Papier. Prozesse, Verantwortungen und Kennzahlen greifen nicht ineinander – jede Abteilung optimiert für sich.",
-        "mandate": "Wir entwerfen und bauen die Architektur, auf der ein Betrieb stabil läuft: Organisation, Prozesslandschaft, Managementsystem und Führungsroutinen aus einem Guss – vom leeren Grundstück bis zum zertifizierten Serienbetrieb oder als Neuordnung eines bestehenden Werks.",
+        "situation": "Ein neuer Standort soll anlaufen, ein Werk muss neu ausgerichtet oder geordnet geschlossen werden, oder das Managementsystem existiert nur auf dem Papier. Prozesse, Verantwortungen und Kennzahlen greifen nicht ineinander – jede Abteilung optimiert für sich.",
+        "mandate": "Wir entwerfen und bauen die Architektur, auf der ein Betrieb stabil läuft: Organisation, Prozesslandschaft, Managementsystem und Führungsroutinen aus einem Guss – vom leeren Grundstück bis zum zertifizierten Serienbetrieb, bei der Neuausrichtung eines bestehenden Werks oder bis zu seiner geordneten Stilllegung.",
         "services": [
-          "Planung, Aufbau und Hochlauf neuer Produktionsstandorte (Greenfield) und Standortverlagerungen",
+          "Neue Standorte aufbauen (Greenfield), bestehende Werke neu ausrichten (Brownfield) und Stilllegungen geordnet führen (Wind‑down)",
           "Integrierte Managementsysteme (Qualität, Umwelt, Arbeitssicherheit) aufbauen und zertifizierungsreif machen",
           "Prozessarchitektur, Prozesslandkarten und ein digitales Managementsystem, das im Alltag genutzt wird"
         ],
         "result": "Ein klar strukturierter Betrieb, in dem Prozesse, Verantwortungen und Kennzahlen zusammenpassen – der das Audit nicht nur besteht, sondern danach stabil weiterläuft.",
-        "expertise": "Greenfield-Werksaufbau · Werkleitung · IATF 16949 / ISO 9001 / ISO 14001 · Lead Auditor (1st, 2nd, 3rd Party) · Prozessarchitektur · Change Management · digitale Prozesslandkarten"
+        "expertise": "Greenfield · Brownfield · Wind‑down · Werkleitung · IATF 16949 / ISO 9001 / ISO 14001 · Lead Auditor (1st, 2nd, 3rd Party) · Prozessarchitektur · Change Management · digitale Prozesslandkarten"
       }
     ]
   },
@@ -283,7 +283,7 @@
     "Wenn Anläufe instabil bleiben und Produkt-, Prozess- und Freigabelogik auseinanderfallen.",
     "Wenn Nacharbeit, Qualitätsverluste und fehlende Standards die reale Leistung verdecken.",
     "Wenn Ergebnisdruck und Tagesgeschäft die Organisation handlungsunfähig machen.",
-    "Wenn ein neuer Standort anlaufen soll oder das Managementsystem nur auf dem Papier funktioniert."
+    "Wenn ein neuer Standort anlaufen, ein Werk neu ausgerichtet oder geschlossen werden soll – oder das Managementsystem nur auf dem Papier funktioniert."
   ],
   "impact": {
     "eyebrow": "02 / Mandatssituationen",
@@ -315,7 +315,7 @@
     "experienceTitle": "Erfahrung, die wir mitbringen",
     "experience": [
       "Über 20 Jahre Qualitäts- und Operations-Verantwortung in der Automobil- und Fertigungsindustrie",
-      "Aufbau und Führung eines neuen Produktionswerks – vom Greenfield bis zur Serie",
+      "Aufbau, Neuausrichtung und Stilllegung von Produktionswerken – Greenfield, Brownfield und Wind‑down",
       "Internationale Zulassung explosionsgeschützter Produkte und regulatorische Steuerung von Medizinprodukten",
       "Programm-Management globaler Entwicklungsprojekte in Europa und Asien"
     ]
@@ -396,11 +396,11 @@
         "line": "Vision & System Architecture",
         "role": "",
         "tagline": "Baut die Prozess- und Systemarchitektur, die den erreichten Zustand dauerhaft trägt.",
-        "statement": "Über 20 Jahre Verantwortung in der Automobil- und Fertigungsindustrie – vom Qualitäts- und Umweltmanagement über integrierte Managementsysteme und Audits bis zur Planung, zum Aufbau und zur Führung eines neuen Produktionswerks.",
+        "statement": "Über 20 Jahre Verantwortung in der Automobil- und Fertigungsindustrie – vom Qualitäts- und Umweltmanagement über integrierte Managementsysteme und Audits bis zum Aufbau und zur Neuausrichtung von Produktionswerken und der geordneten Stilllegung eines Werks als Best-Practice-Projekt.",
         "quote": "Komplexität sichtbar machen, Verantwortung klären und ein System schaffen, das im operativen Alltag funktioniert.",
         "facts": [
           "Automotive · Fertigungsindustrie",
-          "Werksaufbau · Werkleitung · Operations",
+          "Greenfield · Brownfield · Wind‑down · Werkleitung",
           "Qualitäts- & Umweltmanagement · Lead Auditor",
           "Albanisch · Deutsch · Englisch"
         ],

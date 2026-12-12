@@ -111,15 +111,15 @@
       {
         "title": "Architektura systemów i budowa zakładów",
         "teaser": "Budujemy systemy, które sprawdzają się na co dzień.",
-        "situation": "Nowa lokalizacja ma ruszyć, zakład przerósł swoje struktury albo system zarządzania istnieje tylko na papierze. Procesy, odpowiedzialności i wskaźniki nie współgrają – każdy dział optymalizuje wyłącznie własny obszar.",
-        "mandate": "Projektujemy i budujemy architekturę, na której zakład działa stabilnie: organizację, krajobraz procesów, system zarządzania i rutyny przywódcze jako spójną całość – od pustej działki po certyfikowaną produkcję seryjną lub jako reorganizację istniejącego zakładu.",
+        "situation": "Nowa lokalizacja ma ruszyć, zakład wymaga reorganizacji lub uporządkowanego zamknięcia albo system zarządzania istnieje tylko na papierze. Procesy, odpowiedzialności i wskaźniki nie współgrają – każdy dział optymalizuje wyłącznie własny obszar.",
+        "mandate": "Projektujemy i budujemy architekturę, na której zakład działa stabilnie: organizację, krajobraz procesów, system zarządzania i rutyny przywódcze jako spójną całość – od pustej działki po certyfikowaną produkcję seryjną, przy reorganizacji istniejącego zakładu aż po jego uporządkowane wygaszenie.",
         "services": [
-          "Planowanie, budowa i rozruch nowych zakładów produkcyjnych (greenfield) oraz relokacji",
+          "Budowa nowych lokalizacji (greenfield), reorganizacja istniejących zakładów (brownfield) i uporządkowane zamykanie (wind‑down)",
           "Budowa zintegrowanych systemów zarządzania (jakość, środowisko, BHP) i przygotowanie do certyfikacji",
           "Architektura procesów, mapy procesów i cyfrowy system zarządzania, z którego naprawdę się korzysta"
         ],
         "result": "Zakład o przejrzystej strukturze, w którym procesy, odpowiedzialności i wskaźniki do siebie pasują – który nie tylko przechodzi audyt, ale także później działa stabilnie.",
-        "expertise": "Budowa zakładu greenfield · Kierowanie zakładem · IATF 16949 / ISO 9001 / ISO 14001 · Lead Auditor (1st, 2nd, 3rd party) · Architektura procesów · Zarządzanie zmianą · Cyfrowe mapy procesów"
+        "expertise": "Greenfield · Brownfield · Wind‑down · Kierowanie zakładem · IATF 16949 / ISO 9001 / ISO 14001 · Lead Auditor (1st, 2nd, 3rd party) · Architektura procesów · Zarządzanie zmianą · Cyfrowe mapy procesów"
       }
     ]
   },
@@ -281,7 +281,7 @@
     "Gdy uruchomienia pozostają niestabilne, a logika produktu, procesu i zwolnienia przestaje być spójna.",
     "Gdy poprawki, straty jakości i brak standardów ukrywają rzeczywistą wydajność.",
     "Gdy presja na wynik i działalność bieżąca odbierają organizacji zdolność działania.",
-    "Gdy ma ruszyć nowa lokalizacja lub system zarządzania działa tylko na papierze."
+    "Gdy ma ruszyć nowa lokalizacja, zakład wymaga reorganizacji lub zamknięcia albo system zarządzania działa tylko na papierze."
   ],
   "impact": {
     "eyebrow": "02 / Sytuacje mandatowe",
@@ -313,7 +313,7 @@
     "experienceTitle": "Doświadczenie, które wnosimy",
     "experience": [
       "Ponad 20 lat odpowiedzialności za jakość i operacje w branży motoryzacyjnej i produkcyjnej",
-      "Budowa i prowadzenie nowego zakładu produkcyjnego – od greenfield do produkcji seryjnej",
+      "Budowa, reorganizacja i wygaszanie zakładów produkcyjnych – greenfield, brownfield i wind‑down",
       "Międzynarodowa certyfikacja wyrobów przeciwwybuchowych i nadzór regulacyjny nad wyrobami medycznymi",
       "Zarządzanie globalnymi programami rozwojowymi w Europie i Azji"
     ]
@@ -394,11 +394,11 @@
         "line": "Vision & System Architecture",
         "role": "",
         "tagline": "Buduje architekturę procesów i systemów, która trwale utrzymuje osiągnięty stan.",
-        "statement": "Ponad 20 lat odpowiedzialności w branży motoryzacyjnej i produkcyjnej – od zarządzania jakością i środowiskiem, przez zintegrowane systemy zarządzania i audyty, po planowanie, budowę i kierowanie nowym zakładem produkcyjnym.",
+        "statement": "Ponad 20 lat odpowiedzialności w branży motoryzacyjnej i produkcyjnej – od zarządzania jakością i środowiskiem, przez zintegrowane systemy zarządzania i audyty, po budowę i reorganizację zakładów produkcyjnych oraz uporządkowane wygaszenie zakładu jako projekt best practice.",
         "quote": "Uczynić złożoność widoczną, wyjaśnić odpowiedzialność i stworzyć system, który działa w codziennej pracy operacyjnej.",
         "facts": [
           "Motoryzacja · Przemysł produkcyjny",
-          "Budowa zakładu · Kierowanie zakładem · Operacje",
+          "Greenfield · Brownfield · Wind‑down · Kierowanie zakładem",
           "Zarządzanie jakością i środowiskiem · Lead Auditor",
           "Albański · Niemiecki · Angielski"
         ],

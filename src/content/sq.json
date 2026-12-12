@@ -111,15 +111,15 @@
       {
         "title": "Arkitektura e sistemeve dhe ngritja e fabrikave",
         "teaser": "Ndërtojmë sisteme që mbajnë në punën e përditshme.",
-        "situation": "Një vendndodhje e re duhet të nisë, një fabrikë i ka tejkaluar strukturat e veta ose sistemi i menaxhimit ekziston vetëm në letër. Proceset, përgjegjësitë dhe treguesit nuk lidhen me njëri-tjetrin – çdo departament optimizon vetëm për vete.",
-        "mandate": "Ne projektojmë dhe ndërtojmë arkitekturën mbi të cilën një operacion funksionon në mënyrë të qëndrueshme: organizimin, peizazhin e proceseve, sistemin e menaxhimit dhe rutinat drejtuese si një tërësi – nga trualli bosh deri te prodhimi serik i certifikuar, ose si riorganizim i një fabrike ekzistuese.",
+        "situation": "Një vendndodhje e re duhet të nisë, një fabrikë duhet të riorganizohet ose të mbyllet në mënyrë të rregullt, ose sistemi i menaxhimit ekziston vetëm në letër. Proceset, përgjegjësitë dhe treguesit nuk lidhen me njëri-tjetrin – çdo departament optimizon vetëm për vete.",
+        "mandate": "Ne projektojmë dhe ndërtojmë arkitekturën mbi të cilën një operacion funksionon në mënyrë të qëndrueshme: organizimin, peizazhin e proceseve, sistemin e menaxhimit dhe rutinat drejtuese si një tërësi – nga trualli bosh deri te prodhimi serik i certifikuar, gjatë riorganizimit të një fabrike ekzistuese ose deri te mbyllja e saj e rregullt.",
         "services": [
-          "Planifikimi, ndërtimi dhe nisja e vendeve të reja të prodhimit (greenfield) dhe zhvendosjeve",
+          "Ngritja e vendeve të reja (greenfield), riorganizimi i fabrikave ekzistuese (brownfield) dhe mbyllja e rregullt (wind‑down)",
           "Ngritja e sistemeve të integruara të menaxhimit (cilësia, mjedisi, siguria në punë) dhe përgatitja për certifikim",
           "Arkitektura e proceseve, hartat e proceseve dhe një sistem dixhital menaxhimi që përdoret në punën e përditshme"
         ],
         "result": "Një operacion me strukturë të qartë, ku proceset, përgjegjësitë dhe treguesit përputhen – që jo vetëm kalon auditimin, por vazhdon të funksionojë në mënyrë të qëndrueshme edhe pas tij.",
-        "expertise": "Ngritje fabrike greenfield · Drejtim fabrike · IATF 16949 / ISO 9001 / ISO 14001 · Lead Auditor (1st, 2nd, 3rd party) · Arkitekturë procesesh · Menaxhim ndryshimi · Harta dixhitale procesesh"
+        "expertise": "Greenfield · Brownfield · Wind‑down · Drejtim fabrike · IATF 16949 / ISO 9001 / ISO 14001 · Lead Auditor (1st, 2nd, 3rd party) · Arkitekturë procesesh · Menaxhim ndryshimi · Harta dixhitale procesesh"
       }
     ]
   },
@@ -281,7 +281,7 @@
     "Kur nisjet mbeten të paqëndrueshme dhe logjika e produktit, procesit dhe aprovimit ndahet.",
     "Kur ripunimi, humbjet e cilësisë dhe mungesa e standardeve fshehin performancën reale.",
     "Kur presioni i rezultateve dhe puna e përditshme e bëjnë organizatën të paaftë për veprim.",
-    "Kur duhet të nisë një vendndodhje e re ose sistemi i menaxhimit funksionon vetëm në letër."
+    "Kur duhet të nisë një vendndodhje e re, një fabrikë duhet të riorganizohet ose të mbyllet, ose sistemi i menaxhimit funksionon vetëm në letër."
   ],
   "impact": {
     "eyebrow": "02 / Situata mandati",
@@ -313,7 +313,7 @@
     "experienceTitle": "Përvoja që sjellim",
     "experience": [
       "Mbi 20 vjet përgjegjësi për cilësinë dhe operacionet në industrinë e automobilave dhe të prodhimit",
-      "Ngritja dhe drejtimi i një fabrike të re prodhimi – nga greenfield deri te prodhimi serik",
+      "Ngritja, riorganizimi dhe mbyllja e fabrikave të prodhimit – greenfield, brownfield dhe wind‑down",
       "Miratimi ndërkombëtar i produkteve të mbrojtura nga shpërthimi dhe drejtimi rregullator i pajisjeve mjekësore",
       "Menaxhimi i programeve globale të zhvillimit në Evropë dhe Azi"
     ]
@@ -394,11 +394,11 @@
         "line": "Vision & System Architecture",
         "role": "",
         "tagline": "Ndërton arkitekturën e proceseve dhe sistemeve që e mban në mënyrë të qëndrueshme gjendjen e arritur.",
-        "statement": "Mbi 20 vjet përgjegjësi në industrinë e automobilave dhe të prodhimit – nga menaxhimi i cilësisë dhe i mjedisit, sistemet e integruara të menaxhimit dhe auditimet, deri te planifikimi, ndërtimi dhe drejtimi i një fabrike të re prodhimi.",
+        "statement": "Mbi 20 vjet përgjegjësi në industrinë e automobilave dhe të prodhimit – nga menaxhimi i cilësisë dhe i mjedisit, sistemet e integruara të menaxhimit dhe auditimet, deri te ngritja dhe riorganizimi i fabrikave të prodhimit dhe mbyllja e rregullt e një fabrike si projekt best practice.",
         "quote": "Ta bësh kompleksitetin të dukshëm, të qartësosh përgjegjësinë dhe të krijosh një sistem që funksionon në përditshmërinë operacionale.",
         "facts": [
           "Automobilistikë · Industri prodhuese",
-          "Ngritje fabrike · Drejtim fabrike · Operacione",
+          "Greenfield · Brownfield · Wind‑down · Drejtim fabrike",
           "Menaxhim i cilësisë dhe i mjedisit · Lead Auditor",
           "Shqip · Gjermanisht · Anglisht"
         ],
