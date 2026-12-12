@@ -24,7 +24,7 @@
     if (logo && word && brand && logo.animate) {
       intro.style.animation = 'none';
       logo.style.animation = 'none';
-      var flyAt = Math.max(0, 3000 - performance.now());
+      var flyAt = Math.max(0, 3600 - performance.now());
       setTimeout(function () {
         if (!introActive || doc.classList.contains('intro-skip')) return;
         var L = logo.getBoundingClientRect(), w = word.getBoundingClientRect(), h = brand.getBoundingClientRect();

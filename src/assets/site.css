@@ -109,26 +109,27 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .intro-on .site-intro {
   position: fixed; inset: 0; z-index: 200; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2.2rem;
   background: radial-gradient(ellipse 70% 55% at 50% 45%, #15100b, var(--bg) 70%);
-  animation: introOut 0.9s var(--ease) 3s forwards;
+  animation: introOut 0.9s var(--ease) 3.6s forwards;
 }
 .intro-skip .site-intro { animation: introOut 0.35s ease forwards; }
-.intro-logo { width: min(82vw, 780px); height: auto; overflow: visible; animation: introLogo 0.9s var(--ease) 3s forwards; }
+.intro-logo { width: min(82vw, 780px); height: auto; overflow: visible; animation: introLogo 0.9s var(--ease) 3.6s forwards; }
 .site-intro .arc-l, .site-intro .arc-r, .site-intro .arc-glow { stroke-dasharray: 1 1; stroke-dashoffset: 1; }
-.site-intro .arc-l, .site-intro .arc-glow:not(.r) { animation: introDraw 1.3s cubic-bezier(0.5, 0.05, 0.2, 1) 0.6s forwards; }
-.site-intro .arc-r, .site-intro .arc-glow.r { animation: introDraw 0.9s cubic-bezier(0.5, 0.05, 0.2, 1) 0.6s forwards; }
+.site-intro .arc-l, .site-intro .arc-glow:not(.r) { animation: introDraw 1.3s cubic-bezier(0.5, 0.05, 0.2, 1) 1.9s forwards; }
+.site-intro .arc-r, .site-intro .arc-glow.r { animation: introDraw 0.9s cubic-bezier(0.5, 0.05, 0.2, 1) 1.9s forwards; }
 .site-intro .flash, .site-intro .flash-core { opacity: 0; transform-box: fill-box; transform-origin: center; }
-.site-intro .flash { animation: introFlash 2.6s var(--ease) 0.3s forwards; }
-.site-intro .flash-core { animation: introCore 1.6s var(--ease) 0.3s forwards; }
-.site-intro .ig { opacity: 0; animation: introLetter 1s var(--ease) forwards; animation-delay: calc(1.05s + var(--i) * 75ms); }
-.intro-claim { margin: 0; font-size: 0.74rem; font-weight: 500; letter-spacing: 0.42em; text-transform: uppercase; color: var(--muted); opacity: 0; animation: introClaim 1s var(--ease) 1.9s forwards; padding-left: 0.42em; text-align: center; }
+.site-intro .flash { animation: introFlash 2.6s var(--ease) 1.75s forwards; }
+.site-intro .flash-core { animation: introCore 1.6s var(--ease) 1.75s forwards; }
+.site-intro .ig { opacity: 0; transform-box: fill-box; transform-origin: center; transform: translate(var(--dx), var(--dy)) rotate(var(--r)) scale(var(--s)); animation: introAssemble 1.5s cubic-bezier(0.2, 0.75, 0.15, 1) forwards; animation-delay: calc(0.25s + var(--i) * 55ms); }
+.intro-claim { --ls: 0.42em; margin: 0; font-size: 0.74rem; font-weight: 500; letter-spacing: var(--ls); text-transform: uppercase; color: var(--muted); opacity: 0; animation: introClaim 1s var(--ease) 2.5s forwards; padding-left: 0.42em; text-align: center; }
 @keyframes introDraw { to { stroke-dashoffset: 0; } }
 @keyframes introFlash { 0% { opacity: 0; transform: scale(0.15); } 14% { opacity: 1; transform: scale(1.05); } 40% { opacity: 0.6; transform: scale(0.85); } 100% { opacity: 0.45; transform: scale(0.8); } }
 @keyframes introCore { 0% { opacity: 0; transform: scaleX(0.2); } 18% { opacity: 1; transform: scaleX(1.2); } 100% { opacity: 0.55; transform: scaleX(0.7); } }
-@keyframes introLetter { to { opacity: 1; } }
-@keyframes introClaim { from { opacity: 0; letter-spacing: 0.6em; } to { opacity: 1; letter-spacing: 0.42em; } }
+@keyframes introAssemble { 0% { opacity: 0; transform: translate(var(--dx), var(--dy)) rotate(var(--r)) scale(var(--s)); } 30% { opacity: 0.9; } 100% { opacity: 1; transform: none; } }
+@keyframes introClaim { from { opacity: 0; letter-spacing: calc(var(--ls) + 0.18em); } to { opacity: 1; letter-spacing: var(--ls); } }
 @keyframes introLogo { to { transform: translateY(-14px) scale(0.97); } }
 @keyframes introOut { to { opacity: 0; visibility: hidden; } }
 @media (prefers-reduced-motion: reduce) { .intro-on .site-intro { display: none; } }
+@media (max-width: 640px) { .intro-claim { --ls: 0.24em; font-size: 0.66rem; padding: 0 var(--s3); } }
 
 /* header */
 .site-header {
