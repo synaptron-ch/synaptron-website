@@ -58,7 +58,7 @@
     ],
     "items": [
       {
-        "title": "Quality & Compliance",
+        "title": "Qualität & Compliance",
         "teaser": "Managementsysteme stabilisieren. Regulatorische Risiken beherrschen.",
         "situation": "Abweichungen kehren zurück, Kunden eskalieren oder ein Audit steht bevor. Dokumentation und operative Realität ergeben kein belastbares Gesamtbild.",
         "mandate": "Wir verbinden Managementsystem, Prozessrealität, Nachweis und Verantwortung. Wir schließen kritische Lücken und führen die Organisation bis zur nachweisbaren Wirksamkeit.",
@@ -71,7 +71,7 @@
         "expertise": "ISO 9001 / 13485 · IATF 16949 · MDR / FDA · ATEX / IECEx · ISO/IEC 80079-34 · internationale Fabrik- und Lieferantenaudits"
       },
       {
-        "title": "Product & Industrialization",
+        "title": "Produkt & Industrialisierung",
         "teaser": "Produkte und Prozesse sicher in die Serie bringen.",
         "situation": "Anläufe bleiben instabil, Fehler kehren zurück oder Freigaben beruhen auf Annahmen. Produktwissen, Prozessrisiko und Fertigungsrealität sind nicht ausreichend verbunden.",
         "mandate": "Wir führen Produkt- und Prozessrisiken vom Konzept bis zum stabilen Serienzustand – mit klaren Freigabekriterien, belastbarer Evidenz und kontrolliertem Hochlauf.",
@@ -110,7 +110,7 @@
         "expertise": "30/60/90-Tage-Stabilisierung · PMO und Governance · Standortaufbau / -abbau · Kosten- und Wertlogik · internationale Führung · DE / EN / PL"
       },
       {
-        "title": "System Architecture & Plant Setup",
+        "title": "Systemarchitektur & Werksaufbau",
         "teaser": "Systeme bauen, die im Alltag tragen.",
         "situation": "Ein neuer Standort soll anlaufen, ein Werk ist über seine Strukturen hinausgewachsen oder das Managementsystem existiert nur auf dem Papier. Prozesse, Verantwortungen und Kennzahlen greifen nicht ineinander – jede Abteilung optimiert für sich.",
         "mandate": "Wir entwerfen und bauen die Architektur, auf der ein Betrieb stabil läuft: Organisation, Prozesslandschaft, Managementsystem und Führungsroutinen aus einem Guss – vom leeren Grundstück bis zum zertifizierten Serienbetrieb oder als Neuordnung eines bestehenden Werks.",
@@ -316,7 +316,7 @@
       "Automotive, Maschinenbau und Medizintechnik",
       "Qualität, Operations und Transformation",
       "Europa, Asien und Nordamerika",
-      "Deutsch, Englisch und Polnisch"
+      "Deutsch, Englisch, Polnisch und Albanisch"
     ]
   },
   "approachStatement": "Wir beraten nicht von außen. Wir steigen ein, übernehmen Verantwortung und hinterlassen eine Organisation, die den erreichten Zustand selbst beherrscht.",
@@ -345,7 +345,7 @@
   "profile": {
     "eyebrow": "Verantwortlicher Ansprechpartner",
     "name": "Jaroslaw Lukas Pluschke",
-    "role": "Managing Director",
+    "role": "Geschäftsführer",
     "statement": "Operative Führung, Qualität und Transformation in internationalen Industrieorganisationen.",
     "facts": [
       "Automotive · Maschinenbau · Medizintechnik",
@@ -374,7 +374,7 @@
         "name": "Jaroslaw Lukas Pluschke",
         "alias": "The Guardian",
         "line": "Precision & Integrity",
-        "role": "Managing Director",
+        "role": "Geschäftsführer",
         "tagline": "Stabilisiert Qualität, Anläufe und Organisationen unter Druck.",
         "statement": "Operative Führung, Qualität und Transformation in internationalen Industrieorganisationen.",
         "facts": [

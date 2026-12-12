@@ -157,10 +157,9 @@ function homePage(l) {
     .map((it, i) => `
         <li class="reveal">
           <a class="service-card" href="${rel(here, pages.service(l, site.serviceSlugs[i]))}">
-            <span class="num">${pad(i + 1)} <span>/ ${esc(t.triggerLabel)}</span></span>
+            <span class="num">${pad(i + 1)}</span>
             <h3>${esc(it.title)}</h3>
             <p class="teaser">${esc(it.teaser)}</p>
-            <p class="trigger">${esc(t.triggers[i])}</p>
             <span class="more">${esc(s.open)} ${arrow}</span>
           </a>
         </li>`)
@@ -169,8 +168,10 @@ function homePage(l) {
   const cases = im.cases
     .map((c, i) => `
         <article class="case reveal">
-          <span class="num">${pad(i + 1)}</span>
-          <h3>${esc(c.title)}</h3>
+          <div class="case-head">
+            <span class="num">${pad(i + 1)}</span>
+            <h3>${esc(c.title)}</h3>
+          </div>
           <dl>
             <div><dt>${esc(im.caseLabel)}</dt><dd>${esc(c.context)}</dd></div>
             <div><dt>${esc(im.responsibilityLabel)}</dt><dd>${esc(c.responsibility)}</dd></div>

@@ -56,7 +56,7 @@
     ],
     "items": [
       {
-        "title": "Quality & Compliance",
+        "title": "Cilësia dhe përputhshmëria",
         "teaser": "Stabilizojmë sistemet e menaxhimit. Kontrollojmë rrezikun rregullator.",
         "situation": "Devijimet përsëriten, klientët eskalojnë ose po afrohet një auditim. Dokumentacioni dhe realiteti operativ nuk krijojnë një tërësi të besueshme.",
         "mandate": "Ne lidhim sistemin e menaxhimit, realitetin e procesit, dëshmitë dhe përgjegjësinë. Mbyllim boshllëqet kritike dhe e udhëheqim organizatën deri te efektiviteti i dëshmuar.",
@@ -69,7 +69,7 @@
         "expertise": "ISO 9001 / 13485 · IATF 16949 · MDR / FDA · ATEX / IECEx · ISO/IEC 80079-34 · auditime ndërkombëtare të fabrikave dhe furnitorëve"
       },
       {
-        "title": "Product & Industrialization",
+        "title": "Produkti dhe industrializimi",
         "teaser": "I sjellim produktet dhe proceset në seri në mënyrë të sigurt.",
         "situation": "Nisjet mbeten të paqëndrueshme, gabimet rikthehen ose aprovimet mbështeten në supozime. Njohuria e produktit, rreziku i procesit dhe realiteti i prodhimit nuk janë të lidhura mjaftueshëm.",
         "mandate": "Udhëheqim rreziqet e produktit dhe procesit nga koncepti deri te seria e qëndrueshme – me kritere të qarta aprovimi, dëshmi të besueshme dhe rritje të kontrolluar të prodhimit.",
@@ -82,7 +82,7 @@
         "expertise": "APQP · PPAP · D-/P-FMEA · Control Plan · MSA · SPC · validim · Safe Launch · mekatronikë, makineri dhe pajisje mjekësore"
       },
       {
-        "title": "Operational Excellence",
+        "title": "Përsosmëria operacionale",
         "teaser": "I bëjmë humbjet të dukshme. Stabilizojmë proceset në mënyrë të qëndrueshme.",
         "situation": "Më shumë të dhëna, kontrolle dhe takime nuk sjellin qartësi. Ripunimi, optimizimi lokal dhe standardet jo të njëtrajtshme fshehin performancën reale të procesit.",
         "mandate": "Krijojmë një gjendje të besueshme reference, bëjmë devijimet të dukshme dhe vendosim një rutinë menaxhimi që eliminon shkaqet në vend se të administrojë simptomat.",
@@ -95,7 +95,7 @@
         "expertise": "Standard Work · Lean / CI · Value Stream · First-Pass Integrity · Root-Cause Verification · LPA · eskalim vizual · transparencë digjitale"
       },
       {
-        "title": "Transformation & Interim",
+        "title": "Transformimi dhe menaxhimi i përkohshëm",
         "teaser": "Marrim përgjegjësi. Stabilizojmë performancën. Rrënjosim ndryshimin.",
         "situation": "Performanca dhe kostot janë nën presion, masat humbin efektin ose organizata nuk mund ta udhëheqë më ndryshimin krahas punës së përditshme.",
         "mandate": "Marrim përgjegjësinë për udhëheqjen operative dhe zbatimin, vendosim prioritete dhe kontroll, pastaj ia transferojmë organizatës aftësitë e ndërtuara.",
@@ -108,7 +108,7 @@
         "expertise": "stabilizim 30/60/90-ditor · PMO dhe qeverisje · ngritje / mbyllje lokacionesh · logjikë e kostos dhe vlerës · udhëheqje ndërkombëtare · DE / EN / PL"
       },
       {
-        "title": "System Architecture & Plant Setup",
+        "title": "Arkitektura e sistemeve dhe ngritja e fabrikave",
         "teaser": "Ndërtojmë sisteme që mbajnë në punën e përditshme.",
         "situation": "Një vendndodhje e re duhet të nisë, një fabrikë i ka tejkaluar strukturat e veta ose sistemi i menaxhimit ekziston vetëm në letër. Proceset, përgjegjësitë dhe treguesit nuk lidhen me njëri-tjetrin – çdo departament optimizon vetëm për vete.",
         "mandate": "Ne projektojmë dhe ndërtojmë arkitekturën mbi të cilën një operacion funksionon në mënyrë të qëndrueshme: organizimin, peizazhin e proceseve, sistemin e menaxhimit dhe rutinat drejtuese si një tërësi – nga trualli bosh deri te prodhimi serik i certifikuar, ose si riorganizim i një fabrike ekzistuese.",
@@ -314,7 +314,7 @@
       "Automotive, makineri dhe pajisje mjekësore",
       "Cilësi, operacione dhe transformim",
       "Evropë, Azi dhe Amerikë e Veriut",
-      "Gjermanisht, anglisht dhe polonisht"
+      "Gjermanisht, anglisht, polonisht dhe shqip"
     ]
   },
   "approachStatement": "Nuk këshillojmë nga jashtë. Hyjmë, marrim përgjegjësi dhe lëmë një organizatë që mund ta ruajë vetë gjendjen e arritur.",
@@ -343,7 +343,7 @@
   "profile": {
     "eyebrow": "Personi përgjegjës",
     "name": "Jaroslaw Lukas Pluschke",
-    "role": "Managing Director",
+    "role": "Drejtor menaxhues",
     "statement": "Udhëheqje operative, cilësi dhe transformim në organizata industriale ndërkombëtare.",
     "facts": [
       "Automotive · Makineri · Pajisje mjekësore",
@@ -372,7 +372,7 @@
         "name": "Jaroslaw Lukas Pluschke",
         "alias": "The Guardian",
         "line": "Precision & Integrity",
-        "role": "Managing Director",
+        "role": "Drejtor menaxhues",
         "tagline": "Stabilizon cilësinë, nisjet e prodhimit dhe organizatat nën presion.",
         "statement": "Udhëheqje operative, cilësi dhe transformim në organizata industriale ndërkombëtare.",
         "facts": [

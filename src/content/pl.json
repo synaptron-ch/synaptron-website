@@ -56,7 +56,7 @@
     ],
     "items": [
       {
-        "title": "Quality & Compliance",
+        "title": "Jakość i zgodność",
         "teaser": "Stabilizujemy systemy zarządzania. Ograniczamy ryzyko regulacyjne.",
         "situation": "Niezgodności powracają, klienci eskalują lub zbliża się audyt. Dokumentacja i rzeczywistość operacyjna nie tworzą wiarygodnej całości.",
         "mandate": "Łączymy system zarządzania, realny proces, dowody i odpowiedzialność. Zamykamy krytyczne luki i prowadzimy organizację do wykazanej skuteczności.",
@@ -69,7 +69,7 @@
         "expertise": "ISO 9001 / 13485 · IATF 16949 · MDR / FDA · ATEX / IECEx · ISO/IEC 80079-34 · międzynarodowe audyty fabryk i dostawców"
       },
       {
-        "title": "Product & Industrialization",
+        "title": "Produkt i industrializacja",
         "teaser": "Bezpiecznie wprowadzamy produkty i procesy do produkcji seryjnej.",
         "situation": "Uruchomienia pozostają niestabilne, błędy wracają lub zwolnienia opierają się na założeniach. Wiedza o produkcie, ryzyko procesu i realia produkcji nie są spójne.",
         "mandate": "Prowadzimy ryzyka produktu i procesu od koncepcji do stabilnej serii – z jasnymi kryteriami zwolnienia, wiarygodnymi dowodami i kontrolowanym rozruchem.",
@@ -82,7 +82,7 @@
         "expertise": "APQP · PPAP · D-/P-FMEA · Control Plan · MSA · SPC · walidacja · Safe Launch · mechatronika, maszyny i wyroby medyczne"
       },
       {
-        "title": "Operational Excellence",
+        "title": "Doskonałość operacyjna",
         "teaser": "Uwidaczniamy straty. Trwale stabilizujemy procesy.",
         "situation": "Więcej danych, kontroli i spotkań nie daje przejrzystości. Poprawki, lokalna optymalizacja i niespójne standardy ukrywają realną wydajność procesu.",
         "mandate": "Tworzymy wiarygodny stan odniesienia, uwidaczniamy odchylenia i zakotwiczamy rutynę zarządzania, która usuwa przyczyny zamiast zarządzać objawami.",
@@ -95,7 +95,7 @@
         "expertise": "Standard Work · Lean / CI · Value Stream · First-Pass Integrity · Root-Cause Verification · LPA · eskalacja wizualna · przejrzystość cyfrowa"
       },
       {
-        "title": "Transformation & Interim",
+        "title": "Transformacja i zarządzanie tymczasowe",
         "teaser": "Przejmujemy odpowiedzialność. Stabilizujemy wyniki. Utrwalamy zmianę.",
         "situation": "Wyniki i koszty są pod presją, działania tracą skuteczność lub organizacja nie potrafi prowadzić zmiany równolegle z działalnością operacyjną.",
         "mandate": "Przejmujemy odpowiedzialność za zarządzanie operacyjne i realizację, ustalamy priorytety i sterowalność, a następnie przekazujemy zbudowane kompetencje organizacji.",
@@ -108,7 +108,7 @@
         "expertise": "stabilizacja 30/60/90 dni · PMO i governance · uruchamianie / wygaszanie zakładów · logika kosztu i wartości · przywództwo międzynarodowe · DE / EN / PL"
       },
       {
-        "title": "System Architecture & Plant Setup",
+        "title": "Architektura systemów i budowa zakładów",
         "teaser": "Budujemy systemy, które sprawdzają się na co dzień.",
         "situation": "Nowa lokalizacja ma ruszyć, zakład przerósł swoje struktury albo system zarządzania istnieje tylko na papierze. Procesy, odpowiedzialności i wskaźniki nie współgrają – każdy dział optymalizuje wyłącznie własny obszar.",
         "mandate": "Projektujemy i budujemy architekturę, na której zakład działa stabilnie: organizację, krajobraz procesów, system zarządzania i rutyny przywódcze jako spójną całość – od pustej działki po certyfikowaną produkcję seryjną lub jako reorganizację istniejącego zakładu.",
@@ -314,7 +314,7 @@
       "Automotive, maszyny i wyroby medyczne",
       "Jakość, operacje i transformacja",
       "Europa, Azja i Ameryka Północna",
-      "Niemiecki, angielski i polski"
+      "Niemiecki, angielski, polski i albański"
     ]
   },
   "approachStatement": "Nie doradzamy z zewnątrz. Wchodzimy do organizacji, przejmujemy odpowiedzialność i pozostawiamy zdolność samodzielnego utrzymania osiągniętego stanu.",
@@ -343,7 +343,7 @@
   "profile": {
     "eyebrow": "Osoba odpowiedzialna",
     "name": "Jaroslaw Lukas Pluschke",
-    "role": "Managing Director",
+    "role": "Dyrektor zarządzający",
     "statement": "Przywództwo operacyjne, jakość i transformacja w międzynarodowych organizacjach przemysłowych.",
     "facts": [
       "Automotive · Maszyny · Wyroby medyczne",
@@ -372,7 +372,7 @@
         "name": "Jaroslaw Lukas Pluschke",
         "alias": "The Guardian",
         "line": "Precision & Integrity",
-        "role": "Managing Director",
+        "role": "Dyrektor zarządzający",
         "tagline": "Stabilizuje jakość, rozruchy i organizacje pod presją.",
         "statement": "Przywództwo operacyjne, jakość i transformacja w międzynarodowych organizacjach przemysłowych.",
         "facts": [
