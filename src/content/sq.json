@@ -1,0 +1,411 @@
+{
+  "_hinweis": "Texte hier ändern. Zeilenumbrüche mit \\n. Danach baut GitHub die Seite automatisch neu.",
+  "ui": {
+    "skip": "Kalo te përmbajtja",
+    "menu": "Menyja",
+    "close": "Mbyll menynë",
+    "back": "Kthehu te përmbledhja",
+    "more": "Fusha të tjera shërbimi",
+    "phone": "Telefon",
+    "email": "Email",
+    "address": "Adresa",
+    "notFound": "Faqja nuk u gjet",
+    "notFoundText": "Faqja e kërkuar nuk ekziston ose është zhvendosur.",
+    "home": "Kthehu në faqen kryesore",
+    "legalPage": "Impresum, privatësia dhe kushtet",
+    "claim": "Turning Complexity into Clarity",
+    "servicesPath": "sherbime",
+    "legalPath": "ligjore",
+    "mailBody": "Përshëndetje,\n\nshkurt për situatën fillestare:\n\nDega / kompania:\nÇfarë ka ndodhur ose çfarë pritet:\nAfati kohor:\nData e preferuar për një bisedë të parë:\n\nMe respekt\n"
+  },
+  "chapters": [
+    "Qartësi",
+    "Shërbime",
+    "Mandate",
+    "Qasje",
+    "Kontakt"
+  ],
+  "nav": [
+    "Shërbime",
+    "Mandate",
+    "Qasje",
+    "Ekipi",
+    "Kontakt"
+  ],
+  "hero": {
+    "eyebrow": "Konsulencë operative për industri të rregulluara",
+    "title": "Kompleksiteti kërkon",
+    "accent": "qartësi.",
+    "sub": "Strategji · Inxhinieri · Cilësi · Zbatim",
+    "cta": "Zbuloni Synaptron"
+  },
+  "services": {
+    "eyebrow": "01 / Fushat e shërbimit",
+    "title": "Ku marrim\npërgjegjësi.",
+    "intro": "Pesë fusha të përcaktuara qartë – nga gjendja kritike fillestare deri te rezultati i qëndrueshëm operativ.",
+    "open": "Hap profilin e shërbimit",
+    "note": "Synaptron bashkon thellësinë teknike me përgjegjësinë operative. Ne nuk japim vetëm këshilla – e udhëheqim zbatimin deri te ndikimi i dëshmuar.",
+    "dialog": [
+      "Profili i shërbimit",
+      "Situata tipike",
+      "Mandati ynë",
+      "Shërbimet konkrete",
+      "Rezultati për klientin",
+      "Ekspertiza e përzgjedhur",
+      "Diskutoni mandatin",
+      "Mbyll profilin"
+    ],
+    "items": [
+      {
+        "title": "Cilësia dhe përputhshmëria",
+        "teaser": "Stabilizojmë sistemet e menaxhimit. Kontrollojmë rrezikun rregullator.",
+        "situation": "Devijimet përsëriten, klientët eskalojnë ose po afrohet një auditim. Dokumentacioni dhe realiteti operativ nuk krijojnë një tërësi të besueshme.",
+        "mandate": "Ne lidhim sistemin e menaxhimit, realitetin e procesit, dëshmitë dhe përgjegjësinë. Mbyllim boshllëqet kritike dhe e udhëheqim organizatën deri te efektiviteti i dëshmuar.",
+        "services": [
+          "Ndërtimi, stabilizimi dhe zhvillimi i QMS dhe IMS",
+          "Udhëheqja e auditimeve, CAPA, 8D dhe verifikimit të efektivitetit",
+          "Arritja e gatishmërisë për certifikim ISO, IATF, MDR, FDA dhe mbrojtje nga shpërthimi"
+        ],
+        "result": "Dëshmi të gatshme për auditim, ndryshime të kontrolluara, devijime të mbyllura dhe kosto cilësie të ulura në mënyrë të qëndrueshme.",
+        "expertise": "ISO 9001 / 13485 · IATF 16949 · MDR / FDA · ATEX / IECEx · ISO/IEC 80079-34 · auditime ndërkombëtare të fabrikave dhe furnitorëve"
+      },
+      {
+        "title": "Produkti dhe industrializimi",
+        "teaser": "I sjellim produktet dhe proceset në seri në mënyrë të sigurt.",
+        "situation": "Nisjet mbeten të paqëndrueshme, gabimet rikthehen ose aprovimet mbështeten në supozime. Njohuria e produktit, rreziku i procesit dhe realiteti i prodhimit nuk janë të lidhura mjaftueshëm.",
+        "mandate": "Udhëheqim rreziqet e produktit dhe procesit nga koncepti deri te seria e qëndrueshme – me kritere të qarta aprovimi, dëshmi të besueshme dhe rritje të kontrolluar të prodhimit.",
+        "services": [
+          "Udhëheqja operative e industrializimit dhe nisjes",
+          "Sigurimi sistematik i rreziqeve të produktit dhe procesit",
+          "Arritja e validimit, aftësisë së procesit dhe aprovimit për seri"
+        ],
+        "result": "Procese robuste, nisje të qëndrueshme, më pak ripunim dhe ritestim, si dhe aprovime të besueshme të produktit dhe procesit.",
+        "expertise": "APQP · PPAP · D-/P-FMEA · Control Plan · MSA · SPC · validim · Safe Launch · mekatronikë, makineri dhe pajisje mjekësore"
+      },
+      {
+        "title": "Përsosmëria operacionale",
+        "teaser": "I bëjmë humbjet të dukshme. Stabilizojmë proceset në mënyrë të qëndrueshme.",
+        "situation": "Më shumë të dhëna, kontrolle dhe takime nuk sjellin qartësi. Ripunimi, optimizimi lokal dhe standardet jo të njëtrajtshme fshehin performancën reale të procesit.",
+        "mandate": "Krijojmë një gjendje të besueshme reference, bëjmë devijimet të dukshme dhe vendosim një rutinë menaxhimi që eliminon shkaqet në vend se të administrojë simptomat.",
+        "services": [
+          "Stabilizimi i proceseve kryesore dhe standardeve operative",
+          "Bërja transparente e humbjeve të performancës dhe cilësisë deri te shkaku rrënjësor",
+          "Vendosja efektive e menaxhimit ditor dhe përmirësimit të vazhdueshëm"
+        ],
+        "result": "Cilësi më e lartë në kalimin e parë, kosto më të ulëta të cilësisë, procese stabile dhe një organizatë që i dallon dhe i zgjidh vetë devijimet.",
+        "expertise": "Standard Work · Lean / CI · Value Stream · First-Pass Integrity · Root-Cause Verification · LPA · eskalim vizual · transparencë digjitale"
+      },
+      {
+        "title": "Transformimi dhe menaxhimi i përkohshëm",
+        "teaser": "Marrim përgjegjësi. Stabilizojmë performancën. Rrënjosim ndryshimin.",
+        "situation": "Performanca dhe kostot janë nën presion, masat humbin efektin ose organizata nuk mund ta udhëheqë më ndryshimin krahas punës së përditshme.",
+        "mandate": "Marrim përgjegjësinë për udhëheqjen operative dhe zbatimin, vendosim prioritete dhe kontroll, pastaj ia transferojmë organizatës aftësitë e ndërtuara.",
+        "services": [
+          "Marrja e udhëheqjes së përkohshme në faza kritike operative",
+          "Udhëheqja e kthesës, ristrukturimit dhe transformimit",
+          "Drejtimi me përgjegjësi i programeve, vendimeve dhe zbatimit"
+        ],
+        "result": "Performancë e stabilizuar, kosto të kontrolluara, vendime më të shpejta dhe ndryshim i qëndrueshëm pa varësi të përhershme nga konsulentët.",
+        "expertise": "stabilizim 30/60/90-ditor · PMO dhe qeverisje · ngritje / mbyllje lokacionesh · logjikë e kostos dhe vlerës · udhëheqje ndërkombëtare · DE / EN / PL"
+      },
+      {
+        "title": "Arkitektura e sistemeve dhe ngritja e fabrikave",
+        "teaser": "Ndërtojmë sisteme që mbajnë në punën e përditshme.",
+        "situation": "Një vendndodhje e re duhet të nisë, një fabrikë duhet të riorganizohet ose të mbyllet në mënyrë të rregullt, ose sistemi i menaxhimit ekziston vetëm në letër. Proceset, përgjegjësitë dhe treguesit nuk lidhen me njëri-tjetrin – çdo departament optimizon vetëm për vete.",
+        "mandate": "Ne projektojmë dhe ndërtojmë arkitekturën mbi të cilën një operacion funksionon në mënyrë të qëndrueshme: organizimin, peizazhin e proceseve, sistemin e menaxhimit dhe rutinat drejtuese si një tërësi – nga trualli bosh deri te prodhimi serik i certifikuar, gjatë riorganizimit të një fabrike ekzistuese ose deri te mbyllja e saj e rregullt.",
+        "services": [
+          "Ngritja e vendeve të reja (greenfield), riorganizimi i fabrikave ekzistuese (brownfield) dhe mbyllja e rregullt (wind‑down)",
+          "Ngritja e sistemeve të integruara të menaxhimit (cilësia, mjedisi, siguria në punë) dhe përgatitja për certifikim",
+          "Arkitektura e proceseve, hartat e proceseve dhe një sistem dixhital menaxhimi që përdoret në punën e përditshme"
+        ],
+        "result": "Një operacion me strukturë të qartë, ku proceset, përgjegjësitë dhe treguesit përputhen – që jo vetëm kalon auditimin, por vazhdon të funksionojë në mënyrë të qëndrueshme edhe pas tij.",
+        "expertise": "Greenfield · Brownfield · Wind‑down · Drejtim fabrike · IATF 16949 / ISO 9001 / ISO 14001 · Lead Auditor (1st, 2nd, 3rd party) · Arkitekturë procesesh · Menaxhim ndryshimi · Harta dixhitale procesesh"
+      }
+    ]
+  },
+  "approach": {
+    "eyebrow": "03 / Mënyra e punës",
+    "title": "Krijojmë ndikim.\nDhe lëmë aftësi.",
+    "intro": "Jo një botë paralele raportesh dhe listash masash – por ndryshim real në operacionet reale.",
+    "cta": "Diskutoni gjendjen fillestare",
+    "items": [
+      [
+        "Qartësojmë",
+        "Hyjmë në proces, ndajmë vëzhgimin nga supozimi dhe krijojmë një gjendje të përbashkët e të besueshme reference.",
+        "Problemi real kuptohet dhe përcaktohet qartë."
+      ],
+      [
+        "Stabilizojmë",
+        "Mbrojmë klientin dhe operacionin, caktojmë përgjegjësitë dhe vendosim një ritëm të besueshëm vendimmarrjeje dhe zbatimi.",
+        "Operacioni bëhet përsëri i parashikueshëm dhe i kontrollueshëm."
+      ],
+      [
+        "Përmirësojmë",
+        "Eliminojmë shkaqet, ndryshojmë procesin dhe organizatën dhe konfirmojmë ndikimin përmes rezultateve reale.",
+        "Përmirësimi është i matshëm – jo vetëm i miratuar."
+      ],
+      [
+        "Rrënjosim",
+        "I kthejmë zgjidhjet në standarde, rutina udhëheqjeje dhe aftësi, pastaj e rikthejmë plotësisht përgjegjësinë.",
+        "Organizata mund ta ruajë vetë gjendjen e arritur."
+      ]
+    ]
+  },
+  "contact": {
+    "eyebrow": "05 / Kontakt",
+    "overline": "Një sfidë konkrete?",
+    "title": "Le të flasim për\ngjendjen fillestare.",
+    "cta": "Na kontaktoni",
+    "direct": "Kontakt i drejtpërdrejtë",
+    "place": "Einsiedeln · Zvicër"
+  },
+  "legal": {
+    "eyebrow": "Ligjore",
+    "title": "Kompania dhe\ne drejta.",
+    "tabs": [
+      "Impresumi",
+      "Mbrojtja e të dhënave",
+      "Kushtet"
+    ],
+    "labels": [
+      "Subjekti juridik",
+      "Përfaqësuar nga",
+      "Regjistrimi",
+      "Kontakt"
+    ],
+    "representative": "Jaroslaw Lukas Pluschke\nOrtak dhe drejtor menaxhues\nme të drejtë nënshkrimi individual",
+    "registration": "Regjistri tregtar i Kantonit Schwyz\nCH-130.4.035.924-0\nUID: CHE-174.837.043",
+    "privacy": [
+      [
+        "01 / Përgjegjësi",
+        "SYNAPTRON GmbH, Etzelstrasse 51b, 8840 Einsiedeln, Zvicër. Pyetjet dërgohen në Jaroslaw.Pluschke@synaptron.ch."
+      ],
+      [
+        "02 / Qasja në faqe",
+        "Për ofrimin dhe sigurinë e faqes dhe diagnostikimin e gabimeve mund të përpunohen adresa IP, koha, burimi, referuesi, shfletuesi dhe sistemi operativ."
+      ],
+      [
+        "03 / Kontakti",
+        "Të dhënat e dërguara përpunohen për t’ju përgjigjur dhe për të menaxhuar komunikimin ose marrëdhënien afariste."
+      ],
+      [
+        "04 / Cookies dhe analiza",
+        "Nuk përdorim gjurmues analitikë apo reklamues dhe as cookies jo të domosdoshme. Nuk bëjmë profilizim apo vendimmarrje individuale të automatizuar."
+      ],
+      [
+        "05 / Ofruesit e shërbimeve",
+        "Ofruesit e hostimit dhe emailit mund të përpunojnë të dhëna për llogarinë tonë. Për përpunimin jashtë vendit zbatohen masat e kërkuara mbrojtëse."
+      ],
+      [
+        "06 / Të drejtat",
+        "Të dhënat personale ruhen vetëm për qëllimin e deklaruar ose sipas kërkesave ligjore. Zbatohen të drejtat ligjore për qasje, korrigjim, fshirje dhe kundërshtim."
+      ],
+      [
+        "07 / Siguria",
+        "Përdorim masa të përshtatshme teknike dhe organizative. Përditësuar më 1 gusht 2026."
+      ]
+    ],
+    "termsIntro": "Kushtet e Përgjithshme të SYNAPTRON GmbH për mandate konsulence, projekti, interim management, auditimi dhe sparring ekspertësh me ndërmarrje dhe subjekte të së drejtës publike.",
+    "termsVersion": "Në fuqi nga 5 gusht 2026 · Versioni gjerman është juridikisht përcaktues.",
+    "terms": [
+      [
+        "01 / Fusha dhe përparësia",
+        "Këto kushte zbatohen vetëm ndaj ndërmarrjeve dhe subjekteve të së drejtës publike. Ato bëhen pjesë e kontratës kur oferta, porosia ose marrëveshja e mandatit u referohet dhe klientit i është dhënë qasje para lidhjes së kontratës. Marrëveshjet individuale kanë përparësi. Kushtet e ndryshme të klientit vlejnë vetëm nëse SYNAPTRON i pranon shprehimisht me shkrim."
+      ],
+      [
+        "02 / Kontrata dhe shërbimet",
+        "Kontrata lidhet me nënshkrim, konfirmim me shkrim të porosisë ose me fillimin e shërbimeve sipas udhëzimit të klientit. Fusha, rezultatet, afatet, vendi i realizimit dhe pagesa përcaktohen në ofertën ose marrëveshjen përkatëse. Ndryshimet e fushës kërkojnë së paku formë tekstuale dhe mund të ndryshojnë afatet dhe pagesën."
+      ],
+      [
+        "03 / Realizimi dhe rezultati",
+        "SYNAPTRON i kryen shërbimet e dakorduara me kujdes, profesionalisht dhe sipas standardeve të njohura profesionale. Nëse nuk është rënë dakord shprehimisht si detyrim, nuk garantohet rezultat i caktuar ekonomik ose teknik, certifikim, miratim rregullator apo vendim i klientit. Rekomandimet dhe vendimet bazohen në informacionin e disponueshëm në kohën përkatëse."
+      ],
+      [
+        "04 / Bashkëpunimi i klientit",
+        "Klienti siguron në kohë informacione të plota dhe të sakta, qasje, mjete, persona përgjegjës dhe vendime, si dhe njofton për rregullat e sigurisë, compliance dhe lokacionit. Vonesat ose puna shtesë nga mungesa apo vonesa e bashkëpunimit i zgjasin afatet në mënyrë të arsyeshme dhe mund të faturohen veçmas."
+      ],
+      [
+        "05 / Personeli dhe palët e treta",
+        "SYNAPTRON zgjedh personat që kryejnë shërbimet dhe mund të angazhojë punonjës ose nënkontraktorë të kualifikuar. Ndryshimi i personelit lejohet kur ruhet kualifikimi i duhur dhe vazhdimësia e mandatit. SYNAPTRON mbetet përgjegjës për realizimin sipas kontratës."
+      ],
+      [
+        "06 / Pagesa dhe faturimi",
+        "Pagesa dhe modeli i faturimit përcaktohen në marrëveshjen individuale; TVSH-ja ligjore shtohet kur është e detyrueshme. Shpenzimet e miratuara paraprakisht për udhëtim, akomodim dhe palë të treta faturohen veçmas. Faturat paguhen brenda 30 ditësh pa zbritje. Në rast vonese zbatohen kamata dhe të drejtat ligjore."
+      ],
+      [
+        "07 / Afatet dhe forca madhore",
+        "Afatet janë detyruese vetëm kur janë cilësuar shprehimisht si të tilla. Në rast force madhore ose rrethanash jashtë kontrollit të arsyeshëm të një pale, detyrimet e prekura pezullohen për kohëzgjatjen dhe afatet zgjaten në mënyrë të përshtatshme. Palët informojnë menjëherë njëra-tjetrën dhe kufizojnë pasojat sa është e arsyeshme."
+      ],
+      [
+        "08 / Konfidencialiteti",
+        "Palët mbajnë konfidenciale informacionet jo publike tregtare, teknike dhe organizative dhe i përdorin vetëm për realizimin e mandatit. Përjashtohen informacionet që dëshmohen si të njohura më parë, të marra ligjërisht nga një palë e tretë, të bëra publike pa shkelje ose që duhet të zbulohen me ligj. Detyrimi vazhdon pas përfundimit; sekretet tregtare mbrohen sa kohë ruajnë karakterin konfidencial."
+      ],
+      [
+        "09 / Rezultatet dhe të drejtat",
+        "Metodat, modelet, shabllonet, softueri, mjetet dhe know-how ekzistuese mbeten të palës përkatëse. Pas pagesës së plotë, klienti merr një të drejtë joekskluzive, të pakufizuar në kohë dhe territor për përdorimin e brendshëm të rezultateve të krijuara posaçërisht për të. Publikimi, shitja ose nënlicencimi te palët e treta kërkon pëlqimin paraprak të SYNAPTRON."
+      ],
+      [
+        "10 / Mbrojtja e të dhënave",
+        "Palët përpunojnë të dhëna personale sipas ligjit të zbatueshëm, veçanërisht Ligjit Zviceran për Mbrojtjen e të Dhënave (DSG). Klienti mbetet përgjegjës për ligjshmërinë e të dhënave dhe udhëzimeve të ofruara. Kur SYNAPTRON përpunon të dhëna me porosi, palët lidhin paraprakisht marrëveshjen e nevojshme për përpunim. Plotësisht zbatohet edhe deklarata e privatësisë në këtë faqe."
+      ],
+      [
+        "11 / Përgjegjësia",
+        "SYNAPTRON mban përgjegjësi të pakufizuar për dëmet e shkaktuara me dashje ose pakujdesi të rëndë dhe kur ligji kërkon përgjegjësi detyruese. Për aq sa lejohet me ligj, përjashtohet përgjegjësia për pakujdesi të lehtë, persona ndihmës, dëme të tërthorta ose pasuese, fitim të humbur, ndërprerje prodhimi dhe humbje të të dhënave. Klienti mbetet përgjegjës për vendimet afariste, miratimet dhe zbatimin e rekomandimeve."
+      ],
+      [
+        "12 / Kohëzgjatja dhe përfundimi",
+        "Kohëzgjatja dhe afatet e njoftimit përcaktohen në marrëveshjen individuale. Të drejtat detyruese për përfundim, veçanërisht sipas nenit 404 të Kodit Zviceran të Detyrimeve (OR), mbeten të paprekura. Shërbimet e kryera, kostot e shkaktuara dhe detyrimet e marra deri në përfundim duhet të paguhen. Përfundimi në kohë të papërshtatshme mund të sjellë detyrim ligjor për dëmshpërblim."
+      ],
+      [
+        "13 / Dispozitat përfundimtare",
+        "Zbatohet e drejta materiale zvicerane, duke përjashtuar rregullat e konfliktit dhe Konventën e OKB-së për Shitjen Ndërkombëtare të Mallrave. Për aq sa lejohet me ligj, gjykatat në selinë e SYNAPTRON GmbH në Einsiedeln, Kantoni Schwyz, kanë juridiksion ekskluziv. Pavlefshmëria e një dispozite nuk prek pjesën tjetër të kontratës. Në rast mospërputhjeje ndërmjet përkthimeve, mbizotëron versioni gjerman."
+      ]
+    ]
+  },
+  "index": "Zgjidhni një kapitull.",
+  "menu": "Indeksi",
+  "copyright": "© 2026 Synaptron GmbH",
+  "heroLead": "Stabilizojmë cilësinë, industrializimin dhe performancën operative – dhe udhëheqim transformimet deri te rezultati i dëshmuar.",
+  "heroPrimary": "Diskutoni sfidën",
+  "heroSecondary": "Shihni shërbimet",
+  "heroProof": [
+    "Automotive · Makineri · MedTech",
+    "Evropë · Azi · Amerikë e Veriut",
+    "Projekt · Interim · Auditim · Sparring"
+  ],
+  "proofLabel": "Përvoja dhe format e mandatit",
+  "mailSubject": "Kërkesë për Synaptron – sfidë operative",
+  "triggerLabel": "Kur situata bëhet kritike",
+  "triggers": [
+    "Kur devijimet përsëriten, klientët eskalojnë ose rrezikohet gatishmëria për certifikim.",
+    "Kur nisjet mbeten të paqëndrueshme dhe logjika e produktit, procesit dhe aprovimit ndahet.",
+    "Kur ripunimi, humbjet e cilësisë dhe mungesa e standardeve fshehin performancën reale.",
+    "Kur presioni i rezultateve dhe puna e përditshme e bëjnë organizatën të paaftë për veprim.",
+    "Kur duhet të nisë një vendndodhje e re, një fabrikë duhet të riorganizohet ose të mbyllet, ose sistemi i menaxhimit funksionon vetëm në letër."
+  ],
+  "impact": {
+    "eyebrow": "02 / Situata mandati",
+    "title": "Kur përgjegjësia operative\nbëhet vendimtare.",
+    "intro": "Tri gjendje tipike fillestare ku thellësia teknike dhe udhëheqja operative duhen së bashku.",
+    "caseLabel": "Gjendja fillestare",
+    "responsibilityLabel": "Përgjegjësia jonë",
+    "targetLabel": "Qëllimi i mandatit",
+    "cases": [
+      {
+        "title": "Stabilizimi i eskalimit të klientit",
+        "context": "Probleme cilësie që përsëriten, selektim i jashtëm dhe masa pa dëshmi të besueshme të efektivitetit.",
+        "responsibility": "Bashkimi i mbrojtjes së klientit, logjikës së shkakut, Clean Point dhe rutinës operative në një sistem.",
+        "target": "Kontrolli i eskalimit, parandalimi i përsëritjes dhe rrënjosja e përgjegjësisë së brendshme."
+      },
+      {
+        "title": "Sigurimi i nisjes së serisë",
+        "context": "Rritje e paqëndrueshme e prodhimit, gabime që rikthehen dhe mesazhe kontradiktore nga FMEA, plani i kontrollit dhe procesi real.",
+        "responsibility": "Udhëheqja e rrezikut të produktit dhe procesit, validimit, aftësisë dhe krijimit real të gabimit deri te aprovimi.",
+        "target": "Nisje e kontrolluar, aprovime të besueshme dhe proces stabil pa shtresa shtesë kontrolli."
+      },
+      {
+        "title": "Transformim i kontrollueshëm",
+        "context": "Presion në rritje për rezultate, masa konkurruese dhe një organizatë që e drejton ndryshimin mbi punën e përditshme.",
+        "responsibility": "Lidhja e gjendjes referente, prioriteteve, ritmit të vendimeve dhe përgjegjësisë operative në një linjë udhëheqjeje.",
+        "target": "Performancë e stabilizuar dhe organizatë që e ruan gjendjen pa varësi nga konsulentët."
+      }
+    ],
+    "experienceTitle": "Përvoja që sjellim",
+    "experience": [
+      "Mbi 20 vjet përgjegjësi për cilësinë dhe operacionet në industrinë e automobilave dhe të prodhimit",
+      "Ngritja, riorganizimi dhe mbyllja e fabrikave të prodhimit – greenfield, brownfield dhe wind‑down",
+      "Miratimi ndërkombëtar i produkteve të mbrojtura nga shpërthimi dhe drejtimi rregullator i pajisjeve mjekësore",
+      "Menaxhimi i programeve globale të zhvillimit në Evropë dhe Azi"
+    ]
+  },
+  "approachStatement": "Nuk këshillojmë nga jashtë. Hyjmë, marrim përgjegjësi dhe lëmë një organizatë që mund ta ruajë vetë gjendjen e arritur.",
+  "mandateFormats": {
+    "title": "Format e mandatit",
+    "intro": "Korniza e mandatit ndjek detyrën – jo anasjelltas.",
+    "items": [
+      [
+        "Mandat projekti",
+        "Stabilizim ose transformim i përcaktuar"
+      ],
+      [
+        "Interim management",
+        "Udhëheqje operative në faza kritike"
+      ],
+      [
+        "Auditim & gatishmëri",
+        "Boshllëqe sistemi, dëshmi dhe gatishmëri certifikimi"
+      ],
+      [
+        "Sparring ekspertësh",
+        "Vlerësim i pavarur dhe siguri në vendime"
+      ]
+    ]
+  },
+  "profile": {
+    "eyebrow": "Personi përgjegjës",
+    "name": "Jaroslaw Lukas Pluschke",
+    "role": "Drejtor menaxhues",
+    "statement": "Udhëheqje operative, cilësi dhe transformim në organizata industriale ndërkombëtare.",
+    "facts": [
+      "Automotive · Makineri · Pajisje mjekësore",
+      "Cilësi · Operacione · Transformim",
+      "Evropë · Azi · Amerikë e Veriut",
+      "Gjermanisht · Anglisht · Polonisht"
+    ]
+  },
+  "contactLead": "Eskalim klienti, nisje e paqëndrueshme apo transformim nën presion? Në bisedën e parë qartësojmë gjendjen, urgjencën dhe kornizën e dobishme të mandatit.",
+  "contactNote": "Drejtpërdrejt, në konfidencë dhe pa prezantim të përgatitur shitjeje.",
+  "controls": {
+    "selectLanguage": "Zgjidhni gjuhën",
+    "closeIndex": "Mbyll indeksin",
+    "closeLegal": "Mbyll informacionin ligjor",
+    "previous": "Kapitulli i mëparshëm",
+    "next": "Kapitulli tjetër"
+  },
+  "legalLabel": "Ligjore",
+  "team": {
+    "eyebrow": "04 / Ekipi",
+    "title": "Dy perspektiva.\nNjë mandat.",
+    "intro": "Stabilizim operacional nën presion dhe arkitektura që e mban në mënyrë të qëndrueshme gjendjen e arritur – dy profile që plotësojnë njëri-tjetrin.",
+    "members": [
+      {
+        "id": "jaroslaw-pluschke",
+        "name": "Jaroslaw Lukas Pluschke",
+        "alias": "The Guardian",
+        "line": "Precision & Integrity",
+        "role": "Drejtor menaxhues",
+        "tagline": "Stabilizon cilësinë, nisjet e prodhimit dhe organizatat nën presion.",
+        "statement": "Drejtues praktik dhe ekspert për menaxhimin e cilësisë dhe mbrojtjen nga shpërthimi – me përvojë në zhvillimin e pajisjeve mjekësore dhe të automobilave, nga ideja, zhvillimi dhe industrializimi deri te prodhimi në Evropë dhe Azi.",
+        "facts": [
+          "Teknologji mjekësore · Automobilistikë · Ndërtim makinerish",
+          "Menaxhim programesh globale zhvillimi",
+          "ATEX / IECEx · PRRC për pajisje mjekësore · Analist vlere (VDI)",
+          "Gjermanisht · Anglisht · Polonisht"
+        ],
+        "email": "Jaroslaw.Pluschke@synaptron.ch",
+        "phone": "+41 76 512 28 51",
+        "photo": "jaroslaw-pluschke.webp",
+        "quote": "Të lidhësh strategjinë, ndryshimin dhe njerëzit në rezultate të qëndrueshme."
+      },
+      {
+        "id": "arijanit-bacaj",
+        "name": "Arijanit Bacaj",
+        "alias": "The Architect",
+        "line": "Vision & System Architecture",
+        "role": "",
+        "tagline": "Ndërton arkitekturën e proceseve dhe sistemeve që e mban në mënyrë të qëndrueshme gjendjen e arritur.",
+        "statement": "Mbi 20 vjet përgjegjësi në industrinë e automobilave dhe të prodhimit – nga menaxhimi i cilësisë dhe i mjedisit, sistemet e integruara të menaxhimit dhe auditimet, deri te ngritja dhe riorganizimi i fabrikave të prodhimit dhe mbyllja e rregullt e një fabrike si projekt best practice.",
+        "quote": "Ta bësh kompleksitetin të dukshëm, të qartësosh përgjegjësinë dhe të krijosh një sistem që funksionon në përditshmërinë operacionale.",
+        "facts": [
+          "Automobilistikë · Industri prodhuese",
+          "Greenfield · Brownfield · Wind‑down · Drejtim fabrike",
+          "Menaxhim i cilësisë dhe i mjedisit · Lead Auditor",
+          "Shqip · Gjermanisht · Anglisht"
+        ],
+        "email": "arijanit.bacaj@synaptron.ch",
+        "phone": "+49 176 32702019",
+        "photo": "arijanit-bacaj.webp"
+      }
+    ]
+  }
+}

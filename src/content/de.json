@@ -1,0 +1,413 @@
+{
+  "_hinweis": "Texte hier ändern. Zeilenumbrüche mit \\n. Danach baut GitHub die Seite automatisch neu.",
+  "ui": {
+    "skip": "Zum Inhalt springen",
+    "menu": "Menü",
+    "close": "Menü schließen",
+    "back": "Zur Übersicht",
+    "more": "Weitere Leistungsfelder",
+    "phone": "Telefon",
+    "email": "E-Mail",
+    "address": "Adresse",
+    "notFound": "Seite nicht gefunden",
+    "notFoundText": "Die angeforderte Seite existiert nicht oder wurde verschoben.",
+    "home": "Zur Startseite",
+    "legalPage": "Impressum, Datenschutz & AGB",
+    "claim": "Turning Complexity into Clarity",
+    "servicesPath": "leistungen",
+    "legalPath": "rechtliches",
+    "profileCta": "Leistungsprofil",
+    "critical": "Wenn es kritisch wird",
+    "mailBody": "Guten Tag,\n\nkurz zur Ausgangslage:\n\nBranche / Unternehmen:\nWas ist passiert bzw. was steht an:\nZeitrahmen:\nBevorzugter Termin für ein erstes Gespräch:\n\nFreundliche Grüße\n"
+  },
+  "chapters": [
+    "Klarheit",
+    "Leistungen",
+    "Mandate",
+    "Arbeitsweise",
+    "Kontakt"
+  ],
+  "nav": [
+    "Leistungen",
+    "Mandate",
+    "Vorgehen",
+    "Team",
+    "Kontakt"
+  ],
+  "hero": {
+    "eyebrow": "Operative Beratung für regulierte Industrien",
+    "title": "Komplexität braucht",
+    "accent": "Klarheit.",
+    "sub": "Strategie · Technik · Qualität · Umsetzung",
+    "cta": "Synaptron entdecken"
+  },
+  "services": {
+    "eyebrow": "01 / Leistungsfelder",
+    "title": "Wo wir Verantwortung\nübernehmen.",
+    "intro": "Fünf klar definierte Leistungsbereiche – vom kritischen Ausgangszustand bis zum belastbaren Ergebnis.",
+    "open": "Leistungsprofil öffnen",
+    "note": "Synaptron verbindet technische Tiefe mit operativer Verantwortung. Wir beraten nicht nur – wir führen die Umsetzung bis zur nachweisbaren Wirkung.",
+    "dialog": [
+      "Leistungsprofil",
+      "Typische Situation",
+      "Unser Mandat",
+      "Konkrete Leistungen",
+      "Ergebnis für den Kunden",
+      "Ausgewählte Expertise",
+      "Mandat besprechen",
+      "Leistungsprofil schließen"
+    ],
+    "items": [
+      {
+        "title": "Qualität & Compliance",
+        "teaser": "Managementsysteme stabilisieren. Regulatorische Risiken beherrschen.",
+        "situation": "Abweichungen kehren zurück, Kunden eskalieren oder ein Audit steht bevor. Dokumentation und operative Realität ergeben kein belastbares Gesamtbild.",
+        "mandate": "Wir verbinden Managementsystem, Prozessrealität, Nachweis und Verantwortung. Wir schließen kritische Lücken und führen die Organisation bis zur nachweisbaren Wirksamkeit.",
+        "services": [
+          "QMS und IMS aufbauen, stabilisieren und weiterentwickeln",
+          "Audits, CAPA, 8D und Wirksamkeitsnachweise führen",
+          "Zertifizierungsreife für ISO, IATF, MDR, FDA und Explosionsschutz herstellen"
+        ],
+        "result": "Auditfähige Nachweise, beherrschte Änderungen, geschlossene Abweichungen und dauerhaft reduzierte Qualitätskosten.",
+        "expertise": "ISO 9001 / 13485 · IATF 16949 · MDR / FDA · ATEX / IECEx · ISO/IEC 80079-34 · internationale Fabrik- und Lieferantenaudits"
+      },
+      {
+        "title": "Produkt & Industrialisierung",
+        "teaser": "Produkte und Prozesse sicher in die Serie bringen.",
+        "situation": "Anläufe bleiben instabil, Fehler kehren zurück oder Freigaben beruhen auf Annahmen. Produktwissen, Prozessrisiko und Fertigungsrealität sind nicht ausreichend verbunden.",
+        "mandate": "Wir führen Produkt- und Prozessrisiken vom Konzept bis zum stabilen Serienzustand – mit klaren Freigabekriterien, belastbarer Evidenz und kontrolliertem Hochlauf.",
+        "services": [
+          "Industrialisierungs- und Anlaufprogramme operativ führen",
+          "Produkt- und Prozessrisiken systematisch absichern",
+          "Validierung, Prozessfähigkeit und Serienfreigabe herstellen"
+        ],
+        "result": "Robuste Prozesse, stabile Anläufe, weniger Nacharbeit und Wiederholprüfung sowie belastbare Produkt- und Prozessfreigaben.",
+        "expertise": "APQP · PPAP · D-/P-FMEA · Control Plan · MSA · SPC · Validierung · Safe Launch · Mechatronik, Maschinen und Medizinprodukte"
+      },
+      {
+        "title": "Operational Excellence",
+        "teaser": "Verluste sichtbar machen. Prozesse nachhaltig stabilisieren.",
+        "situation": "Mehr Daten, Prüfungen und Meetings schaffen keine Klarheit. Nacharbeit, lokale Optimierung und uneinheitliche Standards verdecken die tatsächliche Prozessleistung.",
+        "mandate": "Wir stellen einen belastbaren Referenzzustand her, machen Abweichungen sichtbar und verankern eine Führungsroutine, die Ursachen beseitigt statt Symptome zu verwalten.",
+        "services": [
+          "Kernprozesse und operative Standards stabilisieren",
+          "Leistungs- und Qualitätsverluste bis zur Ursache transparent machen",
+          "Daily Management und kontinuierliche Verbesserung wirksam verankern"
+        ],
+        "result": "Höhere Erstpassqualität, geringere Qualitätskosten, stabile Abläufe und eine Organisation, die Abweichungen selbstständig erkennt und löst.",
+        "expertise": "Standard Work · Lean / KVP · Wertstrom · First-Pass Integrity · Root-Cause Verification · LPA · visuelle Eskalation · digitale Transparenz"
+      },
+      {
+        "title": "Transformation & Interim",
+        "teaser": "Verantwortung übernehmen. Leistung stabilisieren. Veränderung verankern.",
+        "situation": "Leistung und Kosten geraten unter Druck, Maßnahmen verlieren Wirkung oder die Organisation kann Veränderung neben dem Tagesgeschäft nicht mehr zuverlässig führen.",
+        "mandate": "Wir übernehmen operative Führungs- und Umsetzungsverantwortung, schaffen Prioritäten und Steuerungsfähigkeit und übertragen die aufgebauten Fähigkeiten zurück in die Organisation.",
+        "services": [
+          "Interim-Führung in kritischen betrieblichen Phasen übernehmen",
+          "Turnaround, Restrukturierung und Transformation steuern",
+          "Programme, Entscheidungen und Umsetzung verbindlich führen"
+        ],
+        "result": "Stabilisierte Leistung, kontrollierte Kosten, schnellere Entscheidungen und nachhaltige Veränderung ohne dauerhafte Beraterabhängigkeit.",
+        "expertise": "30/60/90-Tage-Stabilisierung · PMO und Governance · Standortaufbau / -abbau · Kosten- und Wertlogik · internationale Führung · DE / EN / PL"
+      },
+      {
+        "title": "Systemarchitektur & Werksaufbau",
+        "teaser": "Systeme bauen, die im Alltag tragen.",
+        "situation": "Ein neuer Standort soll anlaufen, ein Werk muss neu ausgerichtet oder geordnet geschlossen werden, oder das Managementsystem existiert nur auf dem Papier. Prozesse, Verantwortungen und Kennzahlen greifen nicht ineinander – jede Abteilung optimiert für sich.",
+        "mandate": "Wir entwerfen und bauen die Architektur, auf der ein Betrieb stabil läuft: Organisation, Prozesslandschaft, Managementsystem und Führungsroutinen aus einem Guss – vom leeren Grundstück bis zum zertifizierten Serienbetrieb, bei der Neuausrichtung eines bestehenden Werks oder bis zu seiner geordneten Stilllegung.",
+        "services": [
+          "Neue Standorte aufbauen (Greenfield), bestehende Werke neu ausrichten (Brownfield) und Stilllegungen geordnet führen (Wind‑down)",
+          "Integrierte Managementsysteme (Qualität, Umwelt, Arbeitssicherheit) aufbauen und zertifizierungsreif machen",
+          "Prozessarchitektur, Prozesslandkarten und ein digitales Managementsystem, das im Alltag genutzt wird"
+        ],
+        "result": "Ein klar strukturierter Betrieb, in dem Prozesse, Verantwortungen und Kennzahlen zusammenpassen – der das Audit nicht nur besteht, sondern danach stabil weiterläuft.",
+        "expertise": "Greenfield · Brownfield · Wind‑down · Werkleitung · IATF 16949 / ISO 9001 / ISO 14001 · Lead Auditor (1st, 2nd, 3rd Party) · Prozessarchitektur · Change Management · digitale Prozesslandkarten"
+      }
+    ]
+  },
+  "approach": {
+    "eyebrow": "03 / Arbeitsweise",
+    "title": "Wir schaffen Wirkung.\nUnd hinterlassen Fähigkeit.",
+    "intro": "Kein Paralleluniversum aus Berichten und Maßnahmen – sondern Veränderung im realen Betrieb.",
+    "cta": "Ausgangslage besprechen",
+    "items": [
+      [
+        "Klären",
+        "Wir gehen in den Prozess, trennen Beobachtung von Annahme und schaffen einen gemeinsamen, belastbaren Ausgangszustand.",
+        "Das tatsächliche Problem ist verstanden und eindeutig abgegrenzt."
+      ],
+      [
+        "Stabilisieren",
+        "Wir schützen Kunde und Betrieb, ordnen Verantwortung und stellen eine verlässliche Entscheidungs- und Umsetzungsroutine her.",
+        "Der Betrieb wird wieder vorhersehbar und steuerbar."
+      ],
+      [
+        "Verbessern",
+        "Wir beseitigen Ursachen, verändern Prozess und Organisation und bestätigen die Wirkung anhand realer Ergebnisse.",
+        "Die Verbesserung ist messbar – nicht nur beschlossen."
+      ],
+      [
+        "Verankern",
+        "Wir überführen Lösungen in Standards, Führungsroutinen und Fähigkeiten und geben die Verantwortung vollständig zurück.",
+        "Die Organisation kann den erreichten Zustand selbst erhalten."
+      ]
+    ]
+  },
+  "contact": {
+    "eyebrow": "05 / Kontakt",
+    "overline": "Eine konkrete Herausforderung?",
+    "title": "Sprechen wir über\ndie Ausgangslage.",
+    "cta": "Kontakt aufnehmen",
+    "direct": "Direkter Kontakt",
+    "place": "Einsiedeln · Schweiz"
+  },
+  "legal": {
+    "eyebrow": "Rechtliches",
+    "title": "Unternehmen &\nRechtliches.",
+    "tabs": [
+      "Impressum",
+      "Datenschutz",
+      "AGB"
+    ],
+    "labels": [
+      "Rechtsträger",
+      "Vertreten durch",
+      "Registrierung",
+      "Kontakt"
+    ],
+    "representative": "Jaroslaw Lukas Pluschke\nGesellschafter und Geschäftsführer\nmit Einzelzeichnungsberechtigung",
+    "registration": "Handelsregister Kanton Schwyz\nCH-130.4.035.924-0\nUID: CHE-174.837.043",
+    "privacy": [
+      [
+        "01 / Verantwortlicher",
+        "SYNAPTRON GmbH, Etzelstrasse 51b, 8840 Einsiedeln, Schweiz. Anfragen an Jaroslaw.Pluschke@synaptron.ch."
+      ],
+      [
+        "02 / Websitezugriff",
+        "Technisch können IP-Adresse, Zeitpunkt, Ressource, Referrer, Browser und Betriebssystem zur Bereitstellung, Sicherheit und Fehlerdiagnose verarbeitet werden."
+      ],
+      [
+        "03 / Kontakt",
+        "Mitgeteilte Angaben werden zur Beantwortung und Abwicklung der Kommunikation oder Geschäftsbeziehung verarbeitet."
+      ],
+      [
+        "04 / Cookies & Analyse",
+        "Keine Analyse- oder Werbetracker und keine nicht notwendigen Cookies. Kein Profiling und keine automatisierten Einzelentscheidungen."
+      ],
+      [
+        "05 / Dienstleister",
+        "Hosting- und E-Mail-Dienstleister können Daten im Auftrag verarbeiten. Bei Auslandsverarbeitung gelten die erforderlichen Schutzmaßnahmen."
+      ],
+      [
+        "06 / Rechte",
+        "Personendaten werden zweckgebunden oder gesetzlich erforderlich gespeichert. Es gelten die gesetzlichen Auskunfts-, Berichtigungs-, Löschungs- und Widerspruchsrechte."
+      ],
+      [
+        "07 / Sicherheit",
+        "Wir setzen angemessene technische und organisatorische Maßnahmen ein. Stand: 1. August 2026."
+      ]
+    ],
+    "termsIntro": "Allgemeine Geschäftsbedingungen der SYNAPTRON GmbH für Beratungs-, Projekt-, Interim-, Audit- und Sparringmandate mit Unternehmen und öffentlich-rechtlichen Organisationen.",
+    "termsVersion": "Gültig ab 5. August 2026 · Die deutsche Fassung ist rechtlich maßgebend.",
+    "terms": [
+      [
+        "01 / Geltungsbereich & Rangfolge",
+        "Diese AGB gelten ausschließlich gegenüber Unternehmen und öffentlich-rechtlichen Organisationen. Sie werden Vertragsbestandteil, wenn im Angebot, Auftrag oder Mandatsvertrag auf sie verwiesen und vor Vertragsabschluss Zugang zu ihnen gewährt wird. Individuelle Vereinbarungen gehen diesen AGB vor. Abweichende Bedingungen des Auftraggebers gelten nur bei ausdrücklicher schriftlicher Anerkennung durch SYNAPTRON."
+      ],
+      [
+        "02 / Vertrag & Leistungsumfang",
+        "Ein Vertrag entsteht durch Unterzeichnung, schriftliche Auftragsbestätigung oder den auf Weisung des Auftraggebers begonnenen Leistungsstart. Umfang, Ergebnisse, Termine, Einsatzort und Vergütung ergeben sich aus dem jeweiligen Angebot oder Mandatsvertrag. Änderungen des Leistungsumfangs bedürfen mindestens der Textform und können Termine sowie Vergütung anpassen."
+      ],
+      [
+        "03 / Leistung & Ergebnis",
+        "SYNAPTRON erbringt die vereinbarten Leistungen sorgfältig, fachgerecht und nach anerkannten professionellen Standards. Soweit nicht ausdrücklich als verbindlich vereinbart, wird kein bestimmter wirtschaftlicher oder technischer Erfolg, keine Zertifizierung, behördliche Freigabe oder Kundenentscheidung geschuldet. Empfehlungen und Entscheidungen beruhen auf den zum jeweiligen Zeitpunkt verfügbaren Informationen."
+      ],
+      [
+        "04 / Mitwirkung des Auftraggebers",
+        "Der Auftraggeber stellt rechtzeitig vollständige und richtige Informationen, Zugänge, Arbeitsmittel, Ansprechpartner und Entscheidungen bereit und weist auf besondere Sicherheits-, Compliance- und Standortregeln hin. Verzögerungen oder Mehraufwand aufgrund fehlender oder verspäteter Mitwirkung verlängern vereinbarte Fristen angemessen und können zusätzlich verrechnet werden."
+      ],
+      [
+        "05 / Personal & Dritte",
+        "SYNAPTRON bestimmt die zur Leistungserbringung eingesetzten Personen und darf qualifizierte Mitarbeitende oder Unterauftragnehmer einsetzen. Ein Wechsel ist zulässig, sofern Qualifikation und Kontinuität des Mandats angemessen gewahrt bleiben. SYNAPTRON bleibt für die vertragsgemäße Leistung verantwortlich."
+      ],
+      [
+        "06 / Vergütung & Zahlung",
+        "Vergütung und Abrechnungsmodell ergeben sich aus der Einzelvereinbarung; gesetzliche Mehrwertsteuer kommt hinzu, soweit geschuldet. Vorab vereinbarte Reise-, Übernachtungs- und Drittkosten werden zusätzlich berechnet. Rechnungen sind innerhalb von 30 Tagen ohne Abzug fällig. Bei Zahlungsverzug gelten der gesetzliche Verzugszins und die gesetzlichen Rechte."
+      ],
+      [
+        "07 / Termine & höhere Gewalt",
+        "Termine sind nur verbindlich, wenn sie ausdrücklich als verbindlich bezeichnet werden. Bei höherer Gewalt oder anderen außerhalb des zumutbaren Einflussbereichs liegenden Ereignissen ruhen die betroffenen Pflichten für deren Dauer; Termine verschieben sich angemessen. Die Parteien informieren sich unverzüglich und begrenzen die Auswirkungen soweit zumutbar."
+      ],
+      [
+        "08 / Vertraulichkeit",
+        "Beide Parteien behandeln nicht öffentliche kaufmännische, technische und organisatorische Informationen vertraulich und verwenden sie ausschließlich zur Durchführung des Mandats. Ausgenommen sind nachweislich bereits bekannte, rechtmäßig von Dritten erhaltene, ohne Pflichtverletzung öffentliche oder gesetzlich offenzulegende Informationen. Die Pflicht gilt nach Vertragsende fort; Geschäftsgeheimnisse bleiben geschützt, solange ihr Geheimnischarakter besteht."
+      ],
+      [
+        "09 / Arbeitsergebnisse & Rechte",
+        "Vorbestehende Methoden, Modelle, Vorlagen, Software, Werkzeuge und Know-how verbleiben bei der jeweiligen Partei. Nach vollständiger Zahlung erhält der Auftraggeber an den speziell für ihn erstellten Arbeitsergebnissen ein einfaches, zeitlich und räumlich unbeschränktes Nutzungsrecht für eigene interne Geschäftszwecke. Eine Veröffentlichung, Veräußerung oder Weiterlizenzierung an Dritte bedarf der vorherigen Zustimmung von SYNAPTRON."
+      ],
+      [
+        "10 / Datenschutz",
+        "Die Parteien bearbeiten Personendaten nach dem anwendbaren Datenschutzrecht, insbesondere dem Schweizer DSG. Der Auftraggeber bleibt für die Rechtmäßigkeit der bereitgestellten Daten und Weisungen verantwortlich. Soweit SYNAPTRON Personendaten im Auftrag bearbeitet, schließen die Parteien vor Beginn eine erforderliche Vereinbarung zur Auftragsbearbeitung. Ergänzend gilt die Datenschutzerklärung auf dieser Website."
+      ],
+      [
+        "11 / Haftung",
+        "SYNAPTRON haftet unbeschränkt für vorsätzlich oder grobfahrlässig verursachte Schäden sowie in Fällen zwingender gesetzlicher Haftung. Soweit gesetzlich zulässig, ist die Haftung für leichte Fahrlässigkeit, Hilfspersonen, mittelbare Schäden, Folgeschäden, entgangenen Gewinn, Produktionsausfall und Datenverlust ausgeschlossen. Der Auftraggeber bleibt für unternehmerische Entscheidungen, Freigaben und die Umsetzung von Empfehlungen verantwortlich."
+      ],
+      [
+        "12 / Dauer & Beendigung",
+        "Dauer und Kündigungsfristen ergeben sich aus der Einzelvereinbarung. Zwingende Beendigungsrechte, insbesondere nach Art. 404 OR, bleiben vorbehalten. Bis zur Beendigung erbrachte Leistungen, entstandene Kosten und verbindlich eingegangene Verpflichtungen sind zu vergüten. Eine Beendigung zur Unzeit kann die gesetzlich vorgesehenen Schadenersatzfolgen auslösen."
+      ],
+      [
+        "13 / Schlussbestimmungen",
+        "Es gilt materielles Schweizer Recht unter Ausschluss des Kollisionsrechts und des UN-Kaufrechts. Ausschließlicher Gerichtsstand ist, soweit gesetzlich zulässig, der Sitz der SYNAPTRON GmbH in Einsiedeln, Kanton Schwyz. Sollte eine Bestimmung unwirksam sein, bleibt der übrige Vertrag wirksam. Bei Widersprüchen zwischen Übersetzungen ist die deutsche Fassung maßgebend."
+      ]
+    ]
+  },
+  "index": "Wählen Sie ein Kapitel.",
+  "menu": "Index",
+  "copyright": "© 2026 Synaptron GmbH",
+  "heroLead": "Wir stabilisieren Qualität, Industrialisierung und operative Leistung – und führen Transformationen bis zum nachweisbaren Ergebnis.",
+  "heroPrimary": "Herausforderung besprechen",
+  "heroSecondary": "Leistungsfelder ansehen",
+  "heroProof": [
+    "Automotive · Maschinenbau · MedTech",
+    "Europa · Asien · Nordamerika",
+    "Projekt · Interim · Audit · Sparring"
+  ],
+  "proofLabel": "Erfahrung und Mandatsformen",
+  "mailSubject": "Anfrage an Synaptron – operative Herausforderung",
+  "triggerLabel": "Wenn es kritisch wird",
+  "triggers": [
+    "Wenn Abweichungen wiederkehren, Kunden eskalieren oder die Zertifizierungsfähigkeit gefährdet ist.",
+    "Wenn Anläufe instabil bleiben und Produkt-, Prozess- und Freigabelogik auseinanderfallen.",
+    "Wenn Nacharbeit, Qualitätsverluste und fehlende Standards die reale Leistung verdecken.",
+    "Wenn Ergebnisdruck und Tagesgeschäft die Organisation handlungsunfähig machen.",
+    "Wenn ein neuer Standort anlaufen, ein Werk neu ausgerichtet oder geschlossen werden soll – oder das Managementsystem nur auf dem Papier funktioniert."
+  ],
+  "impact": {
+    "eyebrow": "02 / Mandatssituationen",
+    "title": "Wenn operative Verantwortung\nentscheidend wird.",
+    "intro": "Drei typische Ausgangslagen, in denen technische Tiefe und operative Führung gemeinsam gebraucht werden.",
+    "caseLabel": "Ausgangslage",
+    "responsibilityLabel": "Unsere Verantwortung",
+    "targetLabel": "Ziel im Mandat",
+    "cases": [
+      {
+        "title": "Kundeneskalation stabilisieren",
+        "context": "Wiederkehrende Qualitätsprobleme, externe Sortierung und eine Maßnahmensteuerung ohne belastbare Wirksamkeit.",
+        "responsibility": "Kundenschutz, Ursachenlogik, Clean Point und operative Führungsroutine in ein gemeinsames System bringen.",
+        "target": "Eskalation kontrollieren, Wiederholung verhindern und interne Verantwortung dauerhaft verankern."
+      },
+      {
+        "title": "Serienanlauf absichern",
+        "context": "Instabiler Hochlauf, wiederkehrende Fehler und widersprüchliche Aussagen aus FMEA, Prüfplanung und realem Prozess.",
+        "responsibility": "Produkt- und Prozessrisiko, Validierung, Fähigkeit und reale Fehlerentstehung bis zur Freigabe führen.",
+        "target": "Kontrollierter Hochlauf, belastbare Freigaben und ein Prozess, der ohne zusätzliche Prüfschichten stabil bleibt."
+      },
+      {
+        "title": "Transformation steuerbar machen",
+        "context": "Steigender Ergebnisdruck, konkurrierende Maßnahmen und eine Organisation, die Veränderung zusätzlich zum Tagesgeschäft betreibt.",
+        "responsibility": "Referenzzustand, Prioritäten, Entscheidungskadenz und operative Verantwortung in einer Führungslinie verbinden.",
+        "target": "Stabilisierte Leistung und eine Organisation, die den erreichten Zustand ohne Beraterabhängigkeit erhält."
+      }
+    ],
+    "experienceTitle": "Erfahrung, die wir mitbringen",
+    "experience": [
+      "Über 20 Jahre Qualitäts- und Operations-Verantwortung in der Automobil- und Fertigungsindustrie",
+      "Aufbau, Neuausrichtung und Stilllegung von Produktionswerken – Greenfield, Brownfield und Wind‑down",
+      "Internationale Zulassung explosionsgeschützter Produkte und regulatorische Steuerung von Medizinprodukten",
+      "Programm-Management globaler Entwicklungsprojekte in Europa und Asien"
+    ]
+  },
+  "approachStatement": "Wir beraten nicht von außen. Wir steigen ein, übernehmen Verantwortung und hinterlassen eine Organisation, die den erreichten Zustand selbst beherrscht.",
+  "mandateFormats": {
+    "title": "Mandatsformen",
+    "intro": "Der Mandatsrahmen folgt der Aufgabe – nicht umgekehrt.",
+    "items": [
+      [
+        "Projektmandat",
+        "Abgegrenzte Stabilisierung oder Transformation"
+      ],
+      [
+        "Interim Management",
+        "Operative Führung in kritischen Phasen"
+      ],
+      [
+        "Audit & Readiness",
+        "Systemlücken, Nachweise und Zertifizierungsreife"
+      ],
+      [
+        "Experten-Sparring",
+        "Unabhängige Einordnung und Entscheidungssicherheit"
+      ]
+    ]
+  },
+  "profile": {
+    "eyebrow": "Verantwortlicher Ansprechpartner",
+    "name": "Jaroslaw Lukas Pluschke",
+    "role": "Geschäftsführer",
+    "statement": "Operative Führung, Qualität und Transformation in internationalen Industrieorganisationen.",
+    "facts": [
+      "Automotive · Maschinenbau · Medizintechnik",
+      "Qualität · Operations · Transformation",
+      "Europa · Asien · Nordamerika",
+      "Deutsch · Englisch · Polnisch"
+    ]
+  },
+  "contactLead": "Eine Eskalation, ein instabiler Anlauf oder eine Transformation unter Ergebnisdruck? Im ersten Gespräch ordnen wir Ausgangslage, Handlungsdruck und einen sinnvollen Mandatsrahmen ein.",
+  "contactNote": "Direkt, vertraulich und ohne vorbereitete Verkaufspräsentation.",
+  "controls": {
+    "selectLanguage": "Sprache wählen",
+    "closeIndex": "Index schließen",
+    "closeLegal": "Rechtliches schließen",
+    "previous": "Vorheriges Kapitel",
+    "next": "Nächstes Kapitel"
+  },
+  "legalLabel": "Rechtliches",
+  "team": {
+    "eyebrow": "04 / Team",
+    "title": "Zwei Perspektiven.\nEin Mandat.",
+    "intro": "Operative Stabilisierung unter Druck und die Architektur, die den erreichten Zustand dauerhaft trägt – zwei Profile, die sich ergänzen.",
+    "members": [
+      {
+        "id": "jaroslaw-pluschke",
+        "name": "Jaroslaw Lukas Pluschke",
+        "alias": "The Guardian",
+        "line": "Precision & Integrity",
+        "role": "Geschäftsführer",
+        "tagline": "Stabilisiert Qualität, Anläufe und Organisationen unter Druck.",
+        "statement": "Hands-on-Führungskraft und Experte für Qualitätsmanagement und Explosionsschutz – mit Erfahrung in der Medizinprodukte- und Automobilentwicklung von der Idee über Entwicklung und Industrialisierung bis zur Produktion in Europa und Asien.",
+        "facts": [
+          "Medizintechnik · Automotive · Maschinenbau",
+          "Programm-Management globaler Entwicklungsprojekte",
+          "ATEX / IECEx · PRRC für Medizinprodukte · Wertanalytiker VDI",
+          "Deutsch · Englisch · Polnisch"
+        ],
+        "email": "Jaroslaw.Pluschke@synaptron.ch",
+        "phone": "+41 76 512 28 51",
+        "photo": "jaroslaw-pluschke.webp",
+        "quote": "Strategie, Change und Menschen zu nachhaltigen Ergebnissen verbinden."
+      },
+      {
+        "id": "arijanit-bacaj",
+        "name": "Arijanit Bacaj",
+        "alias": "The Architect",
+        "line": "Vision & System Architecture",
+        "role": "",
+        "tagline": "Baut die Prozess- und Systemarchitektur, die den erreichten Zustand dauerhaft trägt.",
+        "statement": "Über 20 Jahre Verantwortung in der Automobil- und Fertigungsindustrie – vom Qualitäts- und Umweltmanagement über integrierte Managementsysteme und Audits bis zum Aufbau und zur Neuausrichtung von Produktionswerken und der geordneten Stilllegung eines Werks als Best-Practice-Projekt.",
+        "quote": "Komplexität sichtbar machen, Verantwortung klären und ein System schaffen, das im operativen Alltag funktioniert.",
+        "facts": [
+          "Automotive · Fertigungsindustrie",
+          "Greenfield · Brownfield · Wind‑down · Werkleitung",
+          "Qualitäts- & Umweltmanagement · Lead Auditor",
+          "Albanisch · Deutsch · Englisch"
+        ],
+        "email": "arijanit.bacaj@synaptron.ch",
+        "phone": "+49 176 32702019",
+        "photo": "arijanit-bacaj.webp"
+      }
+    ]
+  }
+}

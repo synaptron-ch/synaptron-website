@@ -1,0 +1,411 @@
+{
+  "_hinweis": "Texte hier ändern. Zeilenumbrüche mit \\n. Danach baut GitHub die Seite automatisch neu.",
+  "ui": {
+    "skip": "Skip to content",
+    "menu": "Menu",
+    "close": "Close menu",
+    "back": "Back to overview",
+    "more": "Other service areas",
+    "phone": "Phone",
+    "email": "Email",
+    "address": "Address",
+    "notFound": "Page not found",
+    "notFoundText": "The page you requested does not exist or has moved.",
+    "home": "Back to home page",
+    "legalPage": "Imprint, privacy & terms",
+    "claim": "Turning Complexity into Clarity",
+    "servicesPath": "services",
+    "legalPath": "legal",
+    "mailBody": "Hello,\n\nA brief outline of the situation:\n\nIndustry / company:\nWhat has happened or is coming up:\nTime frame:\nPreferred date for an initial call:\n\nBest regards\n"
+  },
+  "chapters": [
+    "Clarity",
+    "Services",
+    "Mandates",
+    "Approach",
+    "Contact"
+  ],
+  "nav": [
+    "Services",
+    "Mandates",
+    "Approach",
+    "Team",
+    "Contact"
+  ],
+  "hero": {
+    "eyebrow": "Operational consulting for regulated industry",
+    "title": "Complexity needs",
+    "accent": "clarity.",
+    "sub": "Strategy · Engineering · Quality · Execution",
+    "cta": "Discover Synaptron"
+  },
+  "services": {
+    "eyebrow": "01 / Service areas",
+    "title": "Where we take\nresponsibility.",
+    "intro": "Five clearly defined service areas – from a critical starting point to a reliable operational result.",
+    "open": "Open service profile",
+    "note": "Synaptron combines technical depth with operational responsibility. We do more than advise – we lead implementation through to proven impact.",
+    "dialog": [
+      "Service profile",
+      "Typical situation",
+      "Our mandate",
+      "Specific services",
+      "Client result",
+      "Selected expertise",
+      "Discuss a mandate",
+      "Close service profile"
+    ],
+    "items": [
+      {
+        "title": "Quality & Compliance",
+        "teaser": "Stabilize management systems. Control regulatory risk.",
+        "situation": "Deviations recur, customers escalate or an audit is approaching. Documentation and operational reality do not form a reliable whole.",
+        "mandate": "We connect the management system, process reality, evidence and accountability. We close critical gaps and lead the organization through to demonstrable effectiveness.",
+        "services": [
+          "Build, stabilize and develop QMS and IMS",
+          "Lead audits, CAPA, 8D and effectiveness verification",
+          "Establish certification readiness for ISO, IATF, MDR, FDA and explosion protection"
+        ],
+        "result": "Audit-ready evidence, controlled changes, closed deviations and sustainably reduced quality costs.",
+        "expertise": "ISO 9001 / 13485 · IATF 16949 · MDR / FDA · ATEX / IECEx · ISO/IEC 80079-34 · international factory and supplier audits"
+      },
+      {
+        "title": "Product & Industrialization",
+        "teaser": "Bring products and processes safely into series production.",
+        "situation": "Launches remain unstable, defects return or approvals rely on assumptions. Product knowledge, process risk and manufacturing reality are not sufficiently connected.",
+        "mandate": "We lead product and process risks from concept to stable series production – with clear release criteria, reliable evidence and a controlled ramp-up.",
+        "services": [
+          "Lead industrialization and launch programs operationally",
+          "Systematically secure product and process risks",
+          "Establish validation, process capability and series release"
+        ],
+        "result": "Robust processes, stable launches, less rework and retesting, and reliable product and process approvals.",
+        "expertise": "APQP · PPAP · D-/P-FMEA · Control Plan · MSA · SPC · Validation · Safe Launch · mechatronics, machinery and medical devices"
+      },
+      {
+        "title": "Operational Excellence",
+        "teaser": "Make losses visible. Stabilize processes sustainably.",
+        "situation": "More data, inspections and meetings do not create clarity. Rework, local optimization and inconsistent standards conceal actual process performance.",
+        "mandate": "We establish a reliable reference state, expose deviations and embed a management routine that removes causes instead of managing symptoms.",
+        "services": [
+          "Stabilize core processes and operating standards",
+          "Make performance and quality losses transparent to root cause",
+          "Embed effective daily management and continuous improvement"
+        ],
+        "result": "Higher first-pass quality, lower cost of poor quality, stable operations and an organization that detects and solves deviations independently.",
+        "expertise": "Standard Work · Lean / CI · Value Stream · First-Pass Integrity · Root-Cause Verification · LPA · visual escalation · digital transparency"
+      },
+      {
+        "title": "Transformation & Interim",
+        "teaser": "Take responsibility. Stabilize performance. Embed change.",
+        "situation": "Performance and cost come under pressure, actions lose impact or the organization can no longer lead change reliably alongside daily operations.",
+        "mandate": "We assume operational leadership and delivery responsibility, establish priorities and control, and transfer the capabilities built back into the organization.",
+        "services": [
+          "Assume interim leadership in critical operating phases",
+          "Lead turnarounds, restructuring and transformation",
+          "Direct programs, decisions and delivery with accountability"
+        ],
+        "result": "Stabilized performance, controlled cost, faster decisions and sustainable change without permanent consultant dependency.",
+        "expertise": "30/60/90-day stabilization · PMO and governance · site ramp-up / wind‑down · cost and value logic · international leadership · DE / EN / PL"
+      },
+      {
+        "title": "System Architecture & Plant Setup",
+        "teaser": "Building systems that hold up in daily operations.",
+        "situation": "A new site is due to start up, a plant needs to be realigned or closed in an orderly way, or the management system exists only on paper. Processes, responsibilities and KPIs do not mesh – every department optimizes for itself.",
+        "mandate": "We design and build the architecture on which an operation runs reliably: organization, process landscape, management system and leadership routines from a single source – from greenfield to certified series production, the realignment of an existing plant or its orderly wind‑down.",
+        "services": [
+          "Build new sites (greenfield), realign existing plants (brownfield) and manage orderly closures (wind‑down)",
+          "Establish integrated management systems (quality, environment, occupational safety) and bring them to certification readiness",
+          "Process architecture, process maps and a digital management system that is used in daily work"
+        ],
+        "result": "A clearly structured operation in which processes, responsibilities and KPIs fit together – one that not only passes the audit but keeps running stably afterwards.",
+        "expertise": "Greenfield · Brownfield · Wind‑down · Plant management · IATF 16949 / ISO 9001 / ISO 14001 · Lead Auditor (1st, 2nd, 3rd party) · Process architecture · Change management · Digital process maps"
+      }
+    ]
+  },
+  "approach": {
+    "eyebrow": "03 / Approach",
+    "title": "We create impact.\nAnd leave capability.",
+    "intro": "No parallel universe of reports and action lists – real change in real operations.",
+    "cta": "Discuss the starting point",
+    "items": [
+      [
+        "Clarify",
+        "We enter the process, separate observation from assumption and establish a shared, reliable reference state.",
+        "The actual problem is understood and clearly bounded."
+      ],
+      [
+        "Stabilize",
+        "We protect the customer and operation, assign responsibility and establish a reliable decision and delivery cadence.",
+        "Operations become predictable and controllable again."
+      ],
+      [
+        "Improve",
+        "We remove causes, change process and organization, and verify impact through real results.",
+        "Improvement is measurable – not merely approved."
+      ],
+      [
+        "Embed",
+        "We transfer solutions into standards, leadership routines and capabilities, then return full responsibility.",
+        "The organization can sustain the achieved state independently."
+      ]
+    ]
+  },
+  "contact": {
+    "eyebrow": "05 / Contact",
+    "overline": "A concrete challenge?",
+    "title": "Let us discuss\nthe starting point.",
+    "cta": "Contact us",
+    "direct": "Direct contact",
+    "place": "Einsiedeln · Switzerland"
+  },
+  "legal": {
+    "eyebrow": "Legal",
+    "title": "Company &\nlegal.",
+    "tabs": [
+      "Imprint",
+      "Privacy",
+      "Terms"
+    ],
+    "labels": [
+      "Legal entity",
+      "Represented by",
+      "Registration",
+      "Contact"
+    ],
+    "representative": "Jaroslaw Lukas Pluschke\nShareholder and Managing Director\nwith sole signatory authority",
+    "registration": "Commercial Register Canton Schwyz\nCH-130.4.035.924-0\nUID: CHE-174.837.043",
+    "privacy": [
+      [
+        "01 / Controller",
+        "SYNAPTRON GmbH, Etzelstrasse 51b, 8840 Einsiedeln, Switzerland. Enquiries to Jaroslaw.Pluschke@synaptron.ch."
+      ],
+      [
+        "02 / Website access",
+        "The IP address, time, requested resource, referrer, browser and operating system may be processed technically to provide and secure the website and diagnose faults."
+      ],
+      [
+        "03 / Contact",
+        "Information you provide is processed to respond and manage the resulting communication or business relationship."
+      ],
+      [
+        "04 / Cookies & analytics",
+        "No analytics or advertising trackers and no non-essential cookies are used. No profiling or automated individual decisions take place."
+      ],
+      [
+        "05 / Service providers",
+        "Hosting and email providers may process data on our behalf. Required safeguards apply when data is processed abroad."
+      ],
+      [
+        "06 / Rights",
+        "Personal data is retained only for its stated purpose or as required by law. Statutory access, correction, deletion and objection rights apply."
+      ],
+      [
+        "07 / Security",
+        "We use appropriate technical and organizational measures. Last updated: 1 August 2026."
+      ]
+    ],
+    "termsIntro": "General Terms and Conditions of SYNAPTRON GmbH for consulting, project, interim management, audit and expert sparring mandates with businesses and public-law organizations.",
+    "termsVersion": "Effective 5 August 2026 · The German version is legally authoritative.",
+    "terms": [
+      [
+        "01 / Scope & precedence",
+        "These Terms apply exclusively to businesses and public-law organizations. They form part of the contract where the offer, order or mandate agreement refers to them and access is provided before the contract is concluded. Individual agreements take precedence. Different customer terms apply only if expressly accepted in writing by SYNAPTRON."
+      ],
+      [
+        "02 / Contract & scope",
+        "A contract is concluded by signature, written order confirmation or commencement of services at the customer’s instruction. Scope, deliverables, dates, place of performance and fees are defined in the relevant offer or mandate agreement. Changes to scope require at least text form and may result in adjusted dates and fees."
+      ],
+      [
+        "03 / Performance & result",
+        "SYNAPTRON performs the agreed services with due care, professional skill and in accordance with recognized professional standards. Unless expressly agreed as binding, no specific commercial or technical result, certification, regulatory approval or customer decision is guaranteed. Recommendations and decisions are based on the information available at the relevant time."
+      ],
+      [
+        "04 / Customer cooperation",
+        "The customer provides complete and accurate information, access, resources, contacts and decisions in good time and identifies applicable safety, compliance and site rules. Delays or additional work caused by missing or late cooperation extend agreed deadlines appropriately and may be charged additionally."
+      ],
+      [
+        "05 / Personnel & third parties",
+        "SYNAPTRON selects the persons used to perform the services and may engage qualified employees or subcontractors. Personnel may be replaced provided appropriate qualification and continuity of the mandate are maintained. SYNAPTRON remains responsible for contractual performance."
+      ],
+      [
+        "06 / Fees & payment",
+        "Fees and the billing model are set out in the individual agreement; statutory VAT is added where due. Pre-approved travel, accommodation and third-party costs are charged separately. Invoices are due within 30 days without deduction. Statutory default interest and remedies apply in the event of late payment."
+      ],
+      [
+        "07 / Dates & force majeure",
+        "Dates are binding only where expressly designated as binding. In the event of force majeure or circumstances outside a party’s reasonable control, affected obligations are suspended for the duration and deadlines are extended appropriately. The parties inform each other without delay and mitigate the effects where reasonably possible."
+      ],
+      [
+        "08 / Confidentiality",
+        "Each party keeps non-public commercial, technical and organizational information confidential and uses it solely to perform the mandate. This does not apply to information demonstrably already known, lawfully received from a third party, made public without breach, or required to be disclosed by law. The obligation survives termination; trade secrets remain protected while their confidential character continues."
+      ],
+      [
+        "09 / Deliverables & rights",
+        "Pre-existing methods, models, templates, software, tools and know-how remain with the respective party. Following full payment, the customer receives a non-exclusive, perpetual and worldwide right to use deliverables created specifically for it for its own internal business purposes. Publication, sale or sublicensing to third parties requires SYNAPTRON’s prior consent."
+      ],
+      [
+        "10 / Data protection",
+        "The parties process personal data in accordance with applicable data protection law, particularly the Swiss FADP. The customer remains responsible for the lawfulness of data and instructions it provides. Where SYNAPTRON processes personal data on behalf of the customer, the parties conclude any required data processing agreement before processing begins. The website Privacy Notice also applies."
+      ],
+      [
+        "11 / Liability",
+        "SYNAPTRON has unlimited liability for damage caused intentionally or through gross negligence and where liability is mandatory by law. To the extent permitted by law, liability for ordinary negligence, auxiliary persons, indirect or consequential loss, lost profit, production downtime and data loss is excluded. The customer remains responsible for business decisions, approvals and implementation of recommendations."
+      ],
+      [
+        "12 / Term & termination",
+        "The term and notice periods are defined in the individual agreement. Mandatory termination rights, including Article 404 of the Swiss Code of Obligations, remain reserved. Services performed, costs incurred and binding commitments entered into up to termination must be paid. Termination at an inopportune time may give rise to statutory damages."
+      ],
+      [
+        "13 / Final provisions",
+        "Substantive Swiss law applies, excluding conflict-of-law rules and the UN Convention on Contracts for the International Sale of Goods. To the extent permitted by law, the exclusive place of jurisdiction is the registered office of SYNAPTRON GmbH in Einsiedeln, Canton Schwyz. If a provision is invalid, the remainder of the contract remains effective. In case of discrepancies between translations, the German version prevails."
+      ]
+    ]
+  },
+  "index": "Select a chapter.",
+  "menu": "Index",
+  "copyright": "© 2026 Synaptron GmbH",
+  "heroLead": "We stabilize quality, industrialization and operational performance – and lead transformations through to proven results.",
+  "heroPrimary": "Discuss your challenge",
+  "heroSecondary": "View service areas",
+  "heroProof": [
+    "Automotive · Machinery · MedTech",
+    "Europe · Asia · North America",
+    "Project · Interim · Audit · Sparring"
+  ],
+  "proofLabel": "Experience and mandate formats",
+  "mailSubject": "Synaptron enquiry – operational challenge",
+  "triggerLabel": "When it becomes critical",
+  "triggers": [
+    "When deviations recur, customers escalate or certification readiness is at risk.",
+    "When launches remain unstable and product, process and release logic fall apart.",
+    "When rework, quality losses and missing standards conceal real performance.",
+    "When performance pressure and daily operations leave the organization unable to act.",
+    "When a new site needs to start up, a plant must be realigned or closed, or the management system only works on paper."
+  ],
+  "impact": {
+    "eyebrow": "02 / Mandate situations",
+    "title": "When operational responsibility\nbecomes decisive.",
+    "intro": "Three typical starting points where technical depth and operational leadership are needed together.",
+    "caseLabel": "Starting point",
+    "responsibilityLabel": "Our responsibility",
+    "targetLabel": "Mandate objective",
+    "cases": [
+      {
+        "title": "Stabilize a customer escalation",
+        "context": "Recurring quality issues, external sorting and action management without reliable evidence of effectiveness.",
+        "responsibility": "Bring customer protection, root-cause logic, clean point and operational leadership into one system.",
+        "target": "Control the escalation, prevent recurrence and embed internal ownership."
+      },
+      {
+        "title": "Secure a series launch",
+        "context": "An unstable ramp-up, recurring defects and conflicting messages from FMEA, inspection planning and the real process.",
+        "responsibility": "Lead product and process risk, validation, capability and actual failure creation through to release.",
+        "target": "A controlled ramp-up, reliable approvals and a process that remains stable without extra inspection layers."
+      },
+      {
+        "title": "Make transformation controllable",
+        "context": "Rising performance pressure, competing actions and an organization running change on top of daily operations.",
+        "responsibility": "Connect reference state, priorities, decision cadence and operational accountability in one line of leadership.",
+        "target": "Stabilized performance and an organization that sustains the achieved state without consultant dependency."
+      }
+    ],
+    "experienceTitle": "Experience we bring",
+    "experience": [
+      "More than 20 years of quality and operations responsibility in the automotive and manufacturing industry",
+      "Building, realigning and winding down production plants – greenfield, brownfield and wind‑down",
+      "International approval of explosion-protected products and regulatory management of medical devices",
+      "Program management of global development projects in Europe and Asia"
+    ]
+  },
+  "approachStatement": "We do not advise from the outside. We step in, assume responsibility and leave an organization capable of sustaining the achieved state.",
+  "mandateFormats": {
+    "title": "Mandate formats",
+    "intro": "The mandate follows the task – not the other way around.",
+    "items": [
+      [
+        "Project mandate",
+        "Defined stabilization or transformation"
+      ],
+      [
+        "Interim management",
+        "Operational leadership in critical phases"
+      ],
+      [
+        "Audit & readiness",
+        "System gaps, evidence and certification readiness"
+      ],
+      [
+        "Expert sparring",
+        "Independent perspective and decision confidence"
+      ]
+    ]
+  },
+  "profile": {
+    "eyebrow": "Responsible contact",
+    "name": "Jaroslaw Lukas Pluschke",
+    "role": "Managing Director",
+    "statement": "Operational leadership, quality and transformation in international industrial organizations.",
+    "facts": [
+      "Automotive · Machinery · Medical devices",
+      "Quality · Operations · Transformation",
+      "Europe · Asia · North America",
+      "German · English · Polish"
+    ]
+  },
+  "contactLead": "A customer escalation, unstable launch or transformation under performance pressure? In the first conversation, we structure the starting point, urgency and a useful mandate frame.",
+  "contactNote": "Direct, confidential and without a prepared sales presentation.",
+  "controls": {
+    "selectLanguage": "Select language",
+    "closeIndex": "Close index",
+    "closeLegal": "Close legal information",
+    "previous": "Previous chapter",
+    "next": "Next chapter"
+  },
+  "legalLabel": "Legal",
+  "team": {
+    "eyebrow": "04 / Team",
+    "title": "Two perspectives.\nOne mandate.",
+    "intro": "Operational stabilization under pressure and the architecture that sustains what has been achieved – two profiles that complement each other.",
+    "members": [
+      {
+        "id": "jaroslaw-pluschke",
+        "name": "Jaroslaw Lukas Pluschke",
+        "alias": "The Guardian",
+        "line": "Precision & Integrity",
+        "role": "Managing Director",
+        "tagline": "Stabilizes quality, launches and organizations under pressure.",
+        "statement": "Hands-on leader and expert in quality management and explosion protection – with experience in medical device and automotive development, from the idea through development and industrialization to production in Europe and Asia.",
+        "facts": [
+          "Medical devices · Automotive · Mechanical engineering",
+          "Program management of global development projects",
+          "ATEX / IECEx · PRRC for medical devices · Value analyst (VDI)",
+          "German · English · Polish"
+        ],
+        "email": "Jaroslaw.Pluschke@synaptron.ch",
+        "phone": "+41 76 512 28 51",
+        "photo": "jaroslaw-pluschke.webp",
+        "quote": "Connecting strategy, change and people to achieve sustainable results."
+      },
+      {
+        "id": "arijanit-bacaj",
+        "name": "Arijanit Bacaj",
+        "alias": "The Architect",
+        "line": "Vision & System Architecture",
+        "role": "",
+        "tagline": "Builds the process and system architecture that sustains what has been achieved.",
+        "statement": "More than 20 years of responsibility in the automotive and manufacturing industry – from quality and environmental management, integrated management systems and audits to building and realigning production plants and the orderly wind‑down of a plant as a best-practice project.",
+        "quote": "Make complexity visible, clarify responsibility and create a system that works in everyday operations.",
+        "facts": [
+          "Automotive · Manufacturing",
+          "Greenfield · Brownfield · Wind‑down · Plant management",
+          "Quality & environmental management · Lead Auditor",
+          "Albanian · German · English"
+        ],
+        "email": "arijanit.bacaj@synaptron.ch",
+        "phone": "+49 176 32702019",
+        "photo": "arijanit-bacaj.webp"
+      }
+    ]
+  }
+}

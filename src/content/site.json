@@ -1,0 +1,38 @@
+{
+  "domain": "https://synaptron.ch",
+  "languages": {
+    "de": "Deutsch",
+    "en": "English",
+    "pl": "Polski",
+    "sq": "Shqip"
+  },
+  "defaultLanguage": "de",
+  "contact": {
+    "email": "Jaroslaw.Pluschke@synaptron.ch",
+    "phone": "+41 76 512 28 51",
+    "address": [
+      "SYNAPTRON GmbH",
+      "Etzelstrasse 51b",
+      "8840 Einsiedeln"
+    ]
+  },
+  "serviceSlugs": [
+    "quality-compliance",
+    "product-industrialization",
+    "operational-excellence",
+    "transformation-interim",
+    "system-architecture"
+  ],
+  "company": {
+    "name": "SYNAPTRON GmbH",
+    "street": "Etzelstrasse 51b",
+    "zip": "8840",
+    "city": "Einsiedeln",
+    "region": "SZ",
+    "country": "CH"
+  },
+  "linkedin": "https://www.linkedin.com/company/synaptron-gmbh/",
+  "directContact": [
+    "jaroslaw-pluschke"
+  ]
+}
