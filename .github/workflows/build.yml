@@ -1,0 +1,38 @@
+name: Website bauen und veröffentlichen
+
+# Läuft, sobald Texte oder Design unter src/ auf main geändert werden.
+# Baut die Seite und legt das Ergebnis ins Hauptverzeichnis, das GitHub Pages ausliefert.
+on:
+  push:
+    branches: [main]
+    paths: ['src/**']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: website-build
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Seite bauen
+        run: node src/build.mjs
+      - name: Ergebnis übernehmen
+        run: node src/publish.mjs
+      - name: Änderungen speichern
+        run: |
+          git config user.name "synaptron-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          git reset -q dist || true
+          if git diff --cached --quiet; then echo "Keine Änderungen."; exit 0; fi
+          git commit -m "Website neu gebaut [skip ci]"
+          git push

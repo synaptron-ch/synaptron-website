@@ -1,0 +1,350 @@
+{
+  "_hinweis": "Texte hier ändern. Zeilenumbrüche mit \\n. Danach baut GitHub die Seite automatisch neu.",
+  "ui": {
+    "skip": "Przejdź do treści",
+    "menu": "Menu",
+    "close": "Zamknij menu",
+    "back": "Powrót do przeglądu",
+    "more": "Pozostałe obszary usług",
+    "phone": "Telefon",
+    "email": "E-mail",
+    "address": "Adres",
+    "notFound": "Nie znaleziono strony",
+    "notFoundText": "Żądana strona nie istnieje lub została przeniesiona.",
+    "home": "Strona główna",
+    "legalPage": "Nota prawna, prywatność i OWU",
+    "claim": "Turning Complexity into Clarity",
+    "servicesPath": "uslugi",
+    "legalPath": "informacje-prawne"
+  },
+  "chapters": [
+    "Przejrzystość",
+    "Usługi",
+    "Mandaty",
+    "Podejście",
+    "Kontakt"
+  ],
+  "nav": [
+    "Usługi",
+    "Mandaty",
+    "Podejście",
+    "Kontakt"
+  ],
+  "hero": {
+    "eyebrow": "Doradztwo operacyjne dla branż regulowanych",
+    "title": "Złożoność wymaga",
+    "accent": "przejrzystości.",
+    "sub": "Strategia · Technika · Jakość · Realizacja",
+    "cta": "Poznaj Synaptron"
+  },
+  "services": {
+    "eyebrow": "01 / Obszary usług",
+    "title": "Gdzie przejmujemy\nodpowiedzialność.",
+    "intro": "Cztery jasno określone obszary – od krytycznej sytuacji wyjściowej do trwałego wyniku operacyjnego.",
+    "open": "Otwórz profil usługi",
+    "note": "Synaptron łączy wiedzę techniczną z odpowiedzialnością operacyjną. Nie tylko doradzamy – prowadzimy realizację aż do potwierdzonego efektu.",
+    "dialog": [
+      "Profil usługi",
+      "Typowa sytuacja",
+      "Nasze zadanie",
+      "Konkretne usługi",
+      "Wynik dla klienta",
+      "Wybrane kompetencje",
+      "Omów zlecenie",
+      "Zamknij profil usługi"
+    ],
+    "items": [
+      {
+        "title": "Quality & Compliance",
+        "teaser": "Stabilizujemy systemy zarządzania. Ograniczamy ryzyko regulacyjne.",
+        "situation": "Niezgodności powracają, klienci eskalują lub zbliża się audyt. Dokumentacja i rzeczywistość operacyjna nie tworzą wiarygodnej całości.",
+        "mandate": "Łączymy system zarządzania, realny proces, dowody i odpowiedzialność. Zamykamy krytyczne luki i prowadzimy organizację do wykazanej skuteczności.",
+        "services": [
+          "Budowa, stabilizacja i rozwój QMS oraz IMS",
+          "Prowadzenie audytów, CAPA, 8D i weryfikacji skuteczności",
+          "Przygotowanie do certyfikacji ISO, IATF, MDR, FDA i ochrony przeciwwybuchowej"
+        ],
+        "result": "Dowody gotowe do audytu, kontrolowane zmiany, zamknięte niezgodności i trwale niższe koszty jakości.",
+        "expertise": "ISO 9001 / 13485 · IATF 16949 · MDR / FDA · ATEX / IECEx · ISO/IEC 80079-34 · międzynarodowe audyty fabryk i dostawców"
+      },
+      {
+        "title": "Product & Industrialization",
+        "teaser": "Bezpiecznie wprowadzamy produkty i procesy do produkcji seryjnej.",
+        "situation": "Uruchomienia pozostają niestabilne, błędy wracają lub zwolnienia opierają się na założeniach. Wiedza o produkcie, ryzyko procesu i realia produkcji nie są spójne.",
+        "mandate": "Prowadzimy ryzyka produktu i procesu od koncepcji do stabilnej serii – z jasnymi kryteriami zwolnienia, wiarygodnymi dowodami i kontrolowanym rozruchem.",
+        "services": [
+          "Operacyjne prowadzenie industrializacji i uruchomień",
+          "Systemowe zabezpieczenie ryzyk produktu i procesu",
+          "Zapewnienie walidacji, zdolności procesu i zwolnienia seryjnego"
+        ],
+        "result": "Odporne procesy, stabilne uruchomienia, mniej poprawek i ponownych testów oraz wiarygodne zwolnienia.",
+        "expertise": "APQP · PPAP · D-/P-FMEA · Control Plan · MSA · SPC · walidacja · Safe Launch · mechatronika, maszyny i wyroby medyczne"
+      },
+      {
+        "title": "Operational Excellence",
+        "teaser": "Uwidaczniamy straty. Trwale stabilizujemy procesy.",
+        "situation": "Więcej danych, kontroli i spotkań nie daje przejrzystości. Poprawki, lokalna optymalizacja i niespójne standardy ukrywają realną wydajność procesu.",
+        "mandate": "Tworzymy wiarygodny stan odniesienia, uwidaczniamy odchylenia i zakotwiczamy rutynę zarządzania, która usuwa przyczyny zamiast zarządzać objawami.",
+        "services": [
+          "Stabilizacja procesów podstawowych i standardów operacyjnych",
+          "Ujawnienie strat wydajności i jakości aż do przyczyny źródłowej",
+          "Skuteczne zakotwiczenie codziennego zarządzania i ciągłego doskonalenia"
+        ],
+        "result": "Wyższa jakość za pierwszym razem, niższe koszty złej jakości, stabilne procesy i organizacja samodzielnie rozwiązująca odchylenia.",
+        "expertise": "Standard Work · Lean / CI · Value Stream · First-Pass Integrity · Root-Cause Verification · LPA · eskalacja wizualna · przejrzystość cyfrowa"
+      },
+      {
+        "title": "Transformation & Interim",
+        "teaser": "Przejmujemy odpowiedzialność. Stabilizujemy wyniki. Utrwalamy zmianę.",
+        "situation": "Wyniki i koszty są pod presją, działania tracą skuteczność lub organizacja nie potrafi prowadzić zmiany równolegle z działalnością operacyjną.",
+        "mandate": "Przejmujemy odpowiedzialność za zarządzanie operacyjne i realizację, ustalamy priorytety i sterowalność, a następnie przekazujemy zbudowane kompetencje organizacji.",
+        "services": [
+          "Przejęcie zarządzania interim w krytycznych fazach",
+          "Prowadzenie turnaroundu, restrukturyzacji i transformacji",
+          "Odpowiedzialne prowadzenie programów, decyzji i realizacji"
+        ],
+        "result": "Ustabilizowane wyniki, kontrolowane koszty, szybsze decyzje i trwała zmiana bez stałej zależności od konsultantów.",
+        "expertise": "stabilizacja 30/60/90 dni · PMO i governance · uruchamianie / wygaszanie zakładów · logika kosztu i wartości · przywództwo międzynarodowe · DE / EN / PL"
+      }
+    ]
+  },
+  "approach": {
+    "eyebrow": "03 / Sposób działania",
+    "title": "Tworzymy efekt.\nPozostawiamy kompetencje.",
+    "intro": "Bez równoległego świata raportów i list działań – realna zmiana w realnej działalności.",
+    "cta": "Omów sytuację wyjściową",
+    "items": [
+      [
+        "Wyjaśniamy",
+        "Wchodzimy w proces, oddzielamy obserwację od założenia i tworzymy wspólny, wiarygodny stan odniesienia.",
+        "Rzeczywisty problem jest zrozumiany i jasno określony."
+      ],
+      [
+        "Stabilizujemy",
+        "Chronimy klienta i działalność, porządkujemy odpowiedzialność oraz ustanawiamy rytm decyzji i realizacji.",
+        "Działalność ponownie staje się przewidywalna i sterowalna."
+      ],
+      [
+        "Doskonalimy",
+        "Usuwamy przyczyny, zmieniamy proces i organizację oraz potwierdzamy efekt rzeczywistymi wynikami.",
+        "Poprawa jest mierzalna – nie tylko zatwierdzona."
+      ],
+      [
+        "Utrwalamy",
+        "Przenosimy rozwiązania do standardów, rutyn zarządczych i kompetencji, po czym w pełni oddajemy odpowiedzialność.",
+        "Organizacja samodzielnie utrzymuje osiągnięty stan."
+      ]
+    ]
+  },
+  "contact": {
+    "eyebrow": "04 / Kontakt",
+    "overline": "Konkretne wyzwanie?",
+    "title": "Porozmawiajmy o\nsytuacji wyjściowej.",
+    "cta": "Skontaktuj się",
+    "direct": "Kontakt bezpośredni",
+    "place": "Einsiedeln · Szwajcaria"
+  },
+  "legal": {
+    "eyebrow": "Informacje prawne",
+    "title": "Firma i\nprawo.",
+    "tabs": [
+      "Impressum",
+      "Ochrona danych",
+      "OWU"
+    ],
+    "labels": [
+      "Podmiot prawny",
+      "Reprezentowany przez",
+      "Rejestracja",
+      "Kontakt"
+    ],
+    "representative": "Jaroslaw Lukas Pluschke\nWspólnik i dyrektor zarządzający\nz prawem do samodzielnej reprezentacji",
+    "registration": "Rejestr handlowy kantonu Schwyz\nCH-130.4.035.924-0\nUID: CHE-174.837.043",
+    "privacy": [
+      [
+        "01 / Administrator",
+        "SYNAPTRON GmbH, Etzelstrasse 51b, 8840 Einsiedeln, Szwajcaria. Pytania: Jaroslaw.Pluschke@synaptron.ch."
+      ],
+      [
+        "02 / Dostęp do strony",
+        "W celu udostępnienia i zabezpieczenia strony oraz diagnostyki błędów mogą być przetwarzane: adres IP, czas, zasób, referrer, przeglądarka i system operacyjny."
+      ],
+      [
+        "03 / Kontakt",
+        "Przekazane dane są przetwarzane w celu udzielenia odpowiedzi i obsługi komunikacji lub relacji biznesowej."
+      ],
+      [
+        "04 / Cookies i analityka",
+        "Nie stosujemy trackerów analitycznych ani reklamowych oraz zbędnych cookies. Nie prowadzimy profilowania ani automatycznych decyzji indywidualnych."
+      ],
+      [
+        "05 / Usługodawcy",
+        "Dostawcy hostingu i poczty mogą przetwarzać dane w naszym imieniu. Przy przetwarzaniu za granicą stosujemy wymagane zabezpieczenia."
+      ],
+      [
+        "06 / Prawa",
+        "Dane osobowe przechowujemy wyłącznie zgodnie z celem lub wymogami prawa. Obowiązują ustawowe prawa dostępu, korekty, usunięcia i sprzeciwu."
+      ],
+      [
+        "07 / Bezpieczeństwo",
+        "Stosujemy odpowiednie środki techniczne i organizacyjne. Stan na 1 sierpnia 2026 r."
+      ]
+    ],
+    "termsIntro": "Ogólne Warunki Umów SYNAPTRON GmbH dotyczące mandatów doradczych, projektowych, interim management, audytowych i eksperckiego sparringu dla przedsiębiorstw oraz podmiotów prawa publicznego.",
+    "termsVersion": "Obowiązują od 5 sierpnia 2026 r. · Prawnie wiążąca jest wersja niemiecka.",
+    "terms": [
+      [
+        "01 / Zakres i pierwszeństwo",
+        "Niniejsze OWU mają zastosowanie wyłącznie wobec przedsiębiorstw i podmiotów prawa publicznego. Stają się częścią umowy, jeżeli oferta, zlecenie lub umowa mandatowa odwołuje się do nich, a dostęp do nich zapewniono przed zawarciem umowy. Uzgodnienia indywidualne mają pierwszeństwo. Odmienne warunki klienta obowiązują wyłącznie po ich wyraźnym pisemnym zaakceptowaniu przez SYNAPTRON."
+      ],
+      [
+        "02 / Umowa i zakres świadczeń",
+        "Umowa zostaje zawarta przez podpisanie, pisemne potwierdzenie zlecenia lub rozpoczęcie świadczenia usług na polecenie klienta. Zakres, rezultaty, terminy, miejsce realizacji i wynagrodzenie określa właściwa oferta lub umowa mandatowa. Zmiany zakresu wymagają co najmniej formy tekstowej i mogą skutkować zmianą terminów oraz wynagrodzenia."
+      ],
+      [
+        "03 / Wykonanie i rezultat",
+        "SYNAPTRON wykonuje uzgodnione usługi z należytą starannością, profesjonalnie i zgodnie z uznanymi standardami zawodowymi. O ile nie uzgodniono wyraźnie inaczej, SYNAPTRON nie gwarantuje określonego rezultatu gospodarczego lub technicznego, certyfikacji, zgody organu ani decyzji klienta. Zalecenia i decyzje opierają się na informacjach dostępnych w danym czasie."
+      ],
+      [
+        "04 / Współdziałanie klienta",
+        "Klient terminowo udostępnia kompletne i prawidłowe informacje, dostępy, zasoby, osoby kontaktowe i decyzje oraz wskazuje obowiązujące zasady bezpieczeństwa, compliance i zakładu. Opóźnienia lub dodatkowy nakład spowodowane brakiem albo opóźnieniem współdziałania odpowiednio wydłużają terminy i mogą zostać dodatkowo rozliczone."
+      ],
+      [
+        "05 / Personel i osoby trzecie",
+        "SYNAPTRON wybiera osoby zaangażowane w realizację i może korzystać z wykwalifikowanych pracowników lub podwykonawców. Zmiana personelu jest dopuszczalna, jeżeli zachowane zostaną odpowiednie kwalifikacje i ciągłość mandatu. SYNAPTRON pozostaje odpowiedzialny za wykonanie zgodne z umową."
+      ],
+      [
+        "06 / Wynagrodzenie i płatność",
+        "Wynagrodzenie i model rozliczeń określa umowa indywidualna; ustawowy VAT dolicza się, jeżeli jest należny. Wcześniej uzgodnione koszty podróży, noclegów i usług osób trzecich są rozliczane dodatkowo. Faktury są płatne w terminie 30 dni bez potrąceń. W razie opóźnienia obowiązują ustawowe odsetki i środki prawne."
+      ],
+      [
+        "07 / Terminy i siła wyższa",
+        "Terminy są wiążące wyłącznie, gdy zostały wyraźnie oznaczone jako wiążące. W przypadku siły wyższej lub zdarzeń pozostających poza rozsądną kontrolą strony dotknięte obowiązki ulegają zawieszeniu, a terminy odpowiedniemu przedłużeniu. Strony niezwłocznie się informują i w rozsądnym zakresie ograniczają skutki."
+      ],
+      [
+        "08 / Poufność",
+        "Strony zachowują w poufności niepubliczne informacje handlowe, techniczne i organizacyjne oraz wykorzystują je wyłącznie do realizacji mandatu. Wyjątek stanowią informacje wcześniej znane, legalnie otrzymane od osoby trzeciej, ujawnione publicznie bez naruszenia obowiązków lub podlegające ujawnieniu z mocy prawa. Obowiązek trwa po zakończeniu umowy; tajemnice przedsiębiorstwa są chronione tak długo, jak zachowują poufny charakter."
+      ],
+      [
+        "09 / Rezultaty prac i prawa",
+        "Istniejące wcześniej metody, modele, szablony, oprogramowanie, narzędzia i know-how pozostają własnością odpowiedniej strony. Po pełnej zapłacie klient otrzymuje niewyłączne, nieograniczone czasowo i terytorialnie prawo do wewnętrznego wykorzystania rezultatów przygotowanych specjalnie dla niego. Publikacja, sprzedaż lub udzielanie dalszych licencji osobom trzecim wymaga uprzedniej zgody SYNAPTRON."
+      ],
+      [
+        "10 / Ochrona danych",
+        "Strony przetwarzają dane osobowe zgodnie z właściwym prawem, w szczególności szwajcarską ustawą o ochronie danych (DSG). Klient odpowiada za zgodność z prawem przekazanych danych i instrukcji. Jeżeli SYNAPTRON przetwarza dane na zlecenie, strony przed rozpoczęciem zawierają wymaganą umowę powierzenia przetwarzania. Uzupełniająco obowiązuje polityka prywatności na tej stronie."
+      ],
+      [
+        "11 / Odpowiedzialność",
+        "SYNAPTRON ponosi nieograniczoną odpowiedzialność za szkody wyrządzone umyślnie lub wskutek rażącego niedbalstwa oraz w przypadkach bezwzględnie obowiązującej odpowiedzialności ustawowej. W zakresie dozwolonym prawem wyłącza się odpowiedzialność za lekkie niedbalstwo, osoby pomocnicze, szkody pośrednie i następcze, utracony zysk, przestoje produkcji i utratę danych. Klient odpowiada za decyzje biznesowe, zatwierdzenia i wdrożenie zaleceń."
+      ],
+      [
+        "12 / Okres i rozwiązanie",
+        "Okres obowiązywania i terminy wypowiedzenia określa umowa indywidualna. Bezwzględnie obowiązujące prawa do zakończenia, w szczególności art. 404 szwajcarskiego Kodeksu zobowiązań (OR), pozostają nienaruszone. Usługi wykonane, koszty poniesione i wiążące zobowiązania podjęte do chwili zakończenia podlegają zapłacie. Rozwiązanie w niewłaściwym czasie może skutkować ustawowym obowiązkiem odszkodowawczym."
+      ],
+      [
+        "13 / Postanowienia końcowe",
+        "Obowiązuje materialne prawo szwajcarskie z wyłączeniem norm kolizyjnych oraz Konwencji Narodów Zjednoczonych o umowach międzynarodowej sprzedaży towarów. O ile prawo na to zezwala, wyłączną właściwość mają sądy siedziby SYNAPTRON GmbH w Einsiedeln, kanton Schwyz. Nieważność jednego postanowienia nie narusza pozostałej części umowy. W razie rozbieżności między tłumaczeniami pierwszeństwo ma wersja niemiecka."
+      ]
+    ]
+  },
+  "index": "Wybierz rozdział.",
+  "menu": "Indeks",
+  "copyright": "© 2026 Synaptron GmbH",
+  "heroLead": "Stabilizujemy jakość, industrializację i wyniki operacyjne – oraz prowadzimy transformacje do potwierdzonego rezultatu.",
+  "heroPrimary": "Omów wyzwanie",
+  "heroSecondary": "Zobacz obszary usług",
+  "heroProof": [
+    "Automotive · Maszyny · MedTech",
+    "Europa · Azja · Ameryka Północna",
+    "Projekt · Interim · Audyt · Sparring"
+  ],
+  "proofLabel": "Doświadczenie i formy mandatów",
+  "mailSubject": "Zapytanie do Synaptron – wyzwanie operacyjne",
+  "triggerLabel": "Gdy sytuacja staje się krytyczna",
+  "triggers": [
+    "Gdy niezgodności wracają, klienci eskalują lub zagrożona jest gotowość certyfikacyjna.",
+    "Gdy uruchomienia pozostają niestabilne, a logika produktu, procesu i zwolnienia przestaje być spójna.",
+    "Gdy poprawki, straty jakości i brak standardów ukrywają rzeczywistą wydajność.",
+    "Gdy presja na wynik i działalność bieżąca odbierają organizacji zdolność działania."
+  ],
+  "impact": {
+    "eyebrow": "02 / Sytuacje mandatowe",
+    "title": "Gdy odpowiedzialność operacyjna\nstaje się decydująca.",
+    "intro": "Trzy typowe sytuacje wyjściowe, w których wiedza techniczna musi łączyć się z przywództwem operacyjnym.",
+    "caseLabel": "Sytuacja wyjściowa",
+    "responsibilityLabel": "Nasza odpowiedzialność",
+    "targetLabel": "Cel mandatu",
+    "cases": [
+      {
+        "title": "Stabilizacja eskalacji klienta",
+        "context": "Powracające problemy jakościowe, sortowanie zewnętrzne i działania bez wiarygodnego potwierdzenia skuteczności.",
+        "responsibility": "Połączenie ochrony klienta, logiki przyczyn, Clean Point i operacyjnej rutyny zarządzania.",
+        "target": "Kontrola eskalacji, zapobieganie powtórzeniom i trwałe zakotwiczenie odpowiedzialności wewnętrznej."
+      },
+      {
+        "title": "Zabezpieczenie uruchomienia serii",
+        "context": "Niestabilny rozruch, powracające błędy i sprzeczne informacje z FMEA, planu kontroli i rzeczywistego procesu.",
+        "responsibility": "Prowadzenie ryzyka produktu i procesu, walidacji, zdolności oraz realnego powstawania błędów aż do zwolnienia.",
+        "target": "Kontrolowany rozruch, wiarygodne zwolnienia i proces stabilny bez dodatkowych warstw kontroli."
+      },
+      {
+        "title": "Sterowalna transformacja",
+        "context": "Rosnąca presja na wynik, konkurujące działania i organizacja realizująca zmianę dodatkowo do pracy bieżącej.",
+        "responsibility": "Połączenie stanu odniesienia, priorytetów, rytmu decyzji i odpowiedzialności operacyjnej w jednej linii zarządzania.",
+        "target": "Stabilne wyniki i organizacja utrzymująca osiągnięty stan bez zależności od konsultantów."
+      }
+    ],
+    "experienceTitle": "Doświadczenie operacyjne",
+    "experience": [
+      "Automotive, maszyny i wyroby medyczne",
+      "Jakość, operacje i transformacja",
+      "Europa, Azja i Ameryka Północna",
+      "Niemiecki, angielski i polski"
+    ]
+  },
+  "approachStatement": "Nie doradzamy z zewnątrz. Wchodzimy do organizacji, przejmujemy odpowiedzialność i pozostawiamy zdolność samodzielnego utrzymania osiągniętego stanu.",
+  "mandateFormats": {
+    "title": "Formy mandatów",
+    "intro": "Forma mandatu wynika z zadania – nie odwrotnie.",
+    "items": [
+      [
+        "Mandat projektowy",
+        "Określona stabilizacja lub transformacja"
+      ],
+      [
+        "Interim management",
+        "Zarządzanie operacyjne w fazach krytycznych"
+      ],
+      [
+        "Audyt i gotowość",
+        "Luki systemowe, dowody i gotowość certyfikacyjna"
+      ],
+      [
+        "Ekspercki sparring",
+        "Niezależna ocena i pewność decyzji"
+      ]
+    ]
+  },
+  "profile": {
+    "eyebrow": "Osoba odpowiedzialna",
+    "name": "Jaroslaw Lukas Pluschke",
+    "role": "Managing Director",
+    "statement": "Przywództwo operacyjne, jakość i transformacja w międzynarodowych organizacjach przemysłowych.",
+    "facts": [
+      "Automotive · Maszyny · Wyroby medyczne",
+      "Jakość · Operacje · Transformacja",
+      "Europa · Azja · Ameryka Północna",
+      "Niemiecki · Angielski · Polski"
+    ]
+  },
+  "contactLead": "Eskalacja klienta, niestabilne uruchomienie lub transformacja pod presją wyniku? W pierwszej rozmowie porządkujemy sytuację wyjściową, pilność i sensowny zakres mandatu.",
+  "contactNote": "Bezpośrednio, poufnie i bez przygotowanej prezentacji sprzedażowej.",
+  "controls": {
+    "selectLanguage": "Wybierz język",
+    "closeIndex": "Zamknij indeks",
+    "closeLegal": "Zamknij informacje prawne",
+    "previous": "Poprzedni rozdział",
+    "next": "Następny rozdział"
+  },
+  "legalLabel": "Prawne"
+}
