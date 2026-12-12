@@ -15,7 +15,8 @@
     "legalPage": "Nota prawna, prywatność i OWU",
     "claim": "Turning Complexity into Clarity",
     "servicesPath": "uslugi",
-    "legalPath": "informacje-prawne"
+    "legalPath": "informacje-prawne",
+    "mailBody": "Dzień dobry,\n\nkrótko o sytuacji wyjściowej:\n\nBranża / firma:\nCo się wydarzyło lub co jest planowane:\nRamy czasowe:\nPreferowany termin pierwszej rozmowy:\n\nZ poważaniem\n"
   },
   "chapters": [
     "Przejrzystość",

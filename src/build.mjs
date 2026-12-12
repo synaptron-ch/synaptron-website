@@ -34,8 +34,8 @@ function rel(from, to) {
   if (PREVIEW && (r === '' || r.endsWith('/'))) r += 'index.html';
   return r || './';
 }
-const mail = (l, subject) =>
-  `mailto:${site.contact.email}?subject=${encodeURIComponent(subject || C[l].mailSubject)}`;
+const mail = (l, subject, to = site.contact.email) =>
+  `mailto:${to}?subject=${encodeURIComponent(subject || C[l].mailSubject)}&body=${encodeURIComponent(C[l].ui.mailBody)}`;
 const tel = site.contact.phone.replace(/\s+/g, '');
 
 // ---------- shared fragments ----------
@@ -179,7 +179,6 @@ function homePage(l) {
           </div>
           <dl>
             <div><dt>${esc(im.caseLabel)}</dt><dd>${esc(c.context)}</dd></div>
-            <div><dt>${esc(im.responsibilityLabel)}</dt><dd>${esc(c.responsibility)}</dd></div>
             <div class="target"><dt>${esc(im.targetLabel)}</dt><dd>${esc(c.target)}</dd></div>
           </dl>
         </article>`)
@@ -211,7 +210,7 @@ function homePage(l) {
             ${m.quote ? `<blockquote><p>${esc(m.quote)}</p></blockquote>` : ''}
             <ul class="facts">${m.facts.map((f) => `<li>${esc(f)}</li>`).join('')}</ul>
             <p class="direct">
-              <a href="mailto:${m.email}">${esc(m.email)}</a><br>
+              <a href="${mail(l, undefined, m.email)}">${esc(m.email)}</a><br>
               <a href="tel:${m.phone.replace(/\s+/g, '')}">${esc(m.phone)}</a>
             </p>
           </div>
@@ -221,7 +220,7 @@ function homePage(l) {
     .map((m) => `
             <li>
               <span class="who">${esc(m.name)}<small>${esc(m.alias)}</small></span>
-              <a href="mailto:${m.email}">${esc(m.email)}</a>
+              <a href="${mail(l, undefined, m.email)}">${esc(m.email)}</a>
               <a href="tel:${m.phone.replace(/\s+/g, '')}">${esc(m.phone)}</a>
             </li>`)
     .join('');
@@ -266,6 +265,13 @@ function homePage(l) {
       </div>
     </section>
 
+    <section class="proof-band" aria-labelledby="experience-title">
+      <div class="wrap experience reveal">
+        <h2 id="experience-title">${esc(im.experienceTitle)}</h2>
+        <ul>${im.experience.map((e) => `<li>${esc(e)}</li>`).join('')}</ul>
+      </div>
+    </section>
+
     <section class="section" id="services" aria-labelledby="services-title">
       <div class="wrap">
         <div class="section-head reveal">
@@ -289,10 +295,13 @@ function homePage(l) {
         </div>
         <div class="case-grid">${cases}
         </div>
-        <aside class="experience reveal" aria-label="${esc(im.experienceTitle)}">
-          <h3>${esc(im.experienceTitle)}</h3>
-          <ul>${im.experience.map((e) => `<li>${esc(e)}</li>`).join('')}</ul>
-        </aside>
+        <div class="formats reveal">
+          <div>
+            <h3>${esc(mf.title)}</h3>
+            <p>${esc(mf.intro)}</p>
+          </div>
+          <ul>${formats}</ul>
+        </div>
       </div>
     </section>
 
@@ -306,13 +315,6 @@ function homePage(l) {
         <ol class="steps">${steps}
         </ol>
         <blockquote class="statement reveal"><p>${esc(t.approachStatement)}</p></blockquote>
-        <div class="formats reveal">
-          <div>
-            <h3>${esc(mf.title)}</h3>
-            <p>${esc(mf.intro)}</p>
-          </div>
-          <ul>${formats}</ul>
-        </div>
         <p class="center reveal"><a class="btn btn-ghost" href="#contact">${esc(ap.cta)}</a></p>
       </div>
     </section>

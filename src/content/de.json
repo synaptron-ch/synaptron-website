@@ -17,7 +17,8 @@
     "servicesPath": "leistungen",
     "legalPath": "rechtliches",
     "profileCta": "Leistungsprofil",
-    "critical": "Wenn es kritisch wird"
+    "critical": "Wenn es kritisch wird",
+    "mailBody": "Guten Tag,\n\nkurz zur Ausgangslage:\n\nBranche / Unternehmen:\nWas ist passiert bzw. was steht an:\nZeitrahmen:\nBevorzugter Termin für ein erstes Gespräch:\n\nFreundliche Grüße\n"
   },
   "chapters": [
     "Klarheit",

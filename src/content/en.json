@@ -15,7 +15,8 @@
     "legalPage": "Imprint, privacy & terms",
     "claim": "Turning Complexity into Clarity",
     "servicesPath": "services",
-    "legalPath": "legal"
+    "legalPath": "legal",
+    "mailBody": "Hello,\n\nA brief outline of the situation:\n\nIndustry / company:\nWhat has happened or is coming up:\nTime frame:\nPreferred date for an initial call:\n\nBest regards\n"
   },
   "chapters": [
     "Clarity",
