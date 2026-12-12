@@ -59,7 +59,7 @@
       var S = sample(imgs[0], L.width, L.height, 2, 90);
       var T = sample(imgs[1], B.width * 2, B.height * 2, 1, 90);
       if (S.length < 50 || T.length < 50) throw new Error('sample');
-      var N = Math.min(1600, S.length);
+      var N = Math.min(2400, S.length);
       var pick = function (arr, n) { var out = []; for (var i = 0; i < n; i++) out.push(arr[Math.floor(i * arr.length / n)]); return out; };
       S = pick(S.sort(function (a, b) { return a[0] - b[0] || a[1] - b[1]; }), N);
       T = pick(T.sort(function (a, b) { return a[0] - b[0] || a[1] - b[1]; }), N);
@@ -70,7 +70,7 @@
         var t = T[i];
         return { x0: L.left + s[0], y0: L.top + s[1], x1: B.left + t[0] / 2, y1: B.top + t[1] / 2,
           c: 'rgb(' + s[2] + ',' + s[3] + ',' + s[4] + ')', d: (s[0] / L.width) * 420 + Math.random() * 160,
-          sw: (Math.random() - 0.5) * 140, ph: Math.random() * 6.28, sz: 1.1 + Math.random() * 1.1 };
+          sw: (Math.random() - 0.5) * 90, ph: Math.random() * 6.28, sz: 1.1 + Math.random() * 1.1 };
       });
       logo.style.opacity = '0';
       var claim = intro.querySelector('.intro-claim');
@@ -81,25 +81,26 @@
       var ease = function (u) { return u < 0.5 ? 4 * u * u * u : 1 - Math.pow(-2 * u + 2, 3) / 2; };
       return new Promise(function (resolve) {
         (function frame(now) {
-          var el = now - t0, done = true;
+          var el = now - t0, done = true, arrived = 0;
           ctx.clearRect(0, 0, innerWidth, innerHeight);
           for (var i = 0; i < P.length; i++) {
             var p = P[i], u = Math.min(1, Math.max(0, (el - p.d) / DUR));
-            if (u < 1) done = false;
+            if (u < 1) done = false; else arrived++;
             var e = ease(u), wob = Math.sin(u * Math.PI) * p.sw, sp = Math.sin(u * Math.PI);
-            var x = p.x0 + (p.x1 - p.x0) * e + Math.sin(p.ph + u * 9) * sp * 6;
+            var x = p.x0 + (p.x1 - p.x0) * e + Math.sin(p.ph + u * 9) * sp * 2.5;
             var y = p.y0 + (p.y1 - p.y0) * e + wob * sp * 0.35;
-            var sz = p.sz * (1 - 0.45 * e) + sp * 0.6;
-            ctx.globalAlpha = 0.55 + 0.45 * (1 - sp);
+            var sz = p.sz + (0.8 - p.sz) * e + sp * 0.6;
+            ctx.globalAlpha = (0.55 + 0.45 * (1 - sp)) * (1 - 0.2 * e);
             ctx.fillStyle = sp > 0.35 ? '#ffd9a6' : p.c;
             ctx.fillRect(x - sz / 2, y - sz / 2, sz, sz);
           }
-          if (!landed && el > DUR * 0.8 + 420) { landed = true; doc.classList.add('intro-landed'); }
-          if (!done) requestAnimationFrame(frame);
-          else {
+          // show the real logo only once (almost) every fragment has arrived, then cross-fade
+          if (!landed && arrived / P.length > 0.93) {
+            landed = true;
             doc.classList.add('intro-landed');
-            cv.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 300, fill: 'forwards' }).onfinish = function () { cv.remove(); introDone(); resolve(); };
+            cv.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 450, easing: "ease-out", fill: "forwards" }).onfinish = function () { cv.remove(); introDone(); resolve(); };
           }
+          if (!done || !landed) requestAnimationFrame(frame);
         })(t0);
       });
     });
