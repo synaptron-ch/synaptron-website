@@ -175,31 +175,18 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
     linear-gradient(90deg, rgba(11, 10, 9, 0.88) 0%, rgba(11, 10, 9, 0.55) 38%, rgba(11, 10, 9, 0) 70%),
     linear-gradient(180deg, rgba(11, 10, 9, 0.35) 0%, rgba(11, 10, 9, 0) 22%, rgba(11, 10, 9, 0) 70%, var(--bg) 100%);
 }
-/* light beam: flash at the brightest point, then a pulse travels right -> left */
-.beam-flash, .beam-pulse { position: absolute; top: 52.58%; pointer-events: none; opacity: 0; z-index: 1; }
+/* light beam: short flash at the brightest point */
+.beam-flash { position: absolute; top: 52.58%; pointer-events: none; opacity: 0; z-index: 1; }
 .beam-flash {
   left: 85.4%; width: 14vmax; height: 14vmax; transform: translate(-50%, -50%) scale(0.4);
   background: radial-gradient(closest-side, rgba(255, 236, 205, 0.95), rgba(255, 186, 110, 0.35) 30%, rgba(224, 122, 46, 0.08) 60%, transparent);
   mix-blend-mode: screen;
 }
-.beam-pulse {
-  left: 85.4%; width: 16%; height: 3px; transform: translate(-100%, -50%);
-  background: linear-gradient(90deg, transparent, rgba(255, 214, 160, 0.95) 70%, #fff3e0 88%, transparent);
-  box-shadow: 0 0 14px 2px rgba(255, 176, 96, 0.45);
-  border-radius: 2px; mix-blend-mode: screen;
-}
 .beam-run .beam-flash { animation: beamFlash 1.5s var(--ease) both; }
-.beam-run .beam-pulse { animation: beamPulse 2.6s cubic-bezier(0.45, 0.05, 0.3, 1) 0.45s both; }
 @keyframes beamFlash {
   0% { opacity: 0; transform: translate(-50%, -50%) scale(0.35); }
   22% { opacity: 1; transform: translate(-50%, -50%) scale(1); }
   100% { opacity: 0; transform: translate(-50%, -50%) scale(0.8); }
-}
-@keyframes beamPulse {
-  0% { opacity: 0; left: 87%; }
-  12% { opacity: 1; }
-  80% { opacity: 0.9; }
-  100% { opacity: 0; left: 58%; }
 }
 
 .hero-content { position: relative; padding-top: calc(var(--header-h) + 40px); padding-bottom: 72px; }
@@ -361,7 +348,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .js .reveal.in { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) {
   .js .reveal { opacity: 1; transform: none; transition: none; }
-  .beam-flash, .beam-pulse { display: none; }
+  .beam-flash { display: none; }
   *, *::before, *::after { transition-duration: 0.01ms !important; }
 }
 

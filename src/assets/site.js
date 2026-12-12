@@ -102,7 +102,7 @@
     Object.keys(map).forEach(function (id) { var s = document.getElementById(id); if (s) so.observe(s); });
   }
 
-  // hero light beam: flash at the brightest point, then a pulse travels right to left
+  // hero light beam: short flash at the brightest point
   var frame = document.querySelector('.hero-frame');
   if (frame && !reduce) {
     var run = function () {

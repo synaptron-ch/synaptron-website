@@ -216,7 +216,7 @@ function homePage(l) {
       <div class="hero-media" aria-hidden="true">
         <div class="hero-frame">
           <img src="${img('assets/img/hero-2560.webp')}" srcset="${img('assets/img/hero-1440.webp')} 1440w, ${img('assets/img/hero-2560.webp')} 2560w" sizes="(max-width: 900px) 260vw, 100vw" alt="" width="2560" height="1278" fetchpriority="high">
-          <span class="beam-flash"></span><span class="beam-pulse"></span>
+          <span class="beam-flash"></span>
         </div>
       </div>
       <div class="wrap hero-content">
