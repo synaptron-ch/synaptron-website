@@ -135,6 +135,10 @@ function footer(l, here, alternates) {
         <span class="label">${esc(t.legalLabel)}</span>
         <a href="${rel(here, pages.legal(l))}">${esc(t.ui.legalPage)}</a>
       </div>
+      <div class="footer-col">
+        <span class="label">LinkedIn</span>
+        <a class="li-link" href="${site.linkedin}" target="_blank" rel="noopener">${LI_ICON} SYNAPTRON GmbH</a>
+      </div>
     </div>
     <div class="wrap footer-bottom">
       <span>${esc(t.copyright)}</span>
@@ -144,6 +148,7 @@ function footer(l, here, alternates) {
 }
 
 const eyebrow = (s) => `<p class="eyebrow">${esc(s)}</p>`;
+const LI_ICON = '<svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.6 4.77 6V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></svg>';
 const arrow = '<svg class="arr" viewBox="0 0 16 10" aria-hidden="true"><path d="M0 5h14M10 1l4 4-4 4"/></svg>';
 
 // ---------- home ----------
@@ -228,6 +233,7 @@ function homePage(l) {
       alternateName: 'Synaptron',
       url: `${site.domain}/`,
       logo: `${site.domain}/assets/img/logo-gold.svg`,
+      sameAs: [site.linkedin],
       image: `${site.domain}/assets/img/og-${l}.jpg`,
       description: t.heroLead,
       email: site.contact.email,
@@ -339,6 +345,7 @@ function homePage(l) {
           ${eyebrow(t.contact.direct)}
           <ul>${directList}
           </ul>
+          <p class="place"><a class="li-link" href="${site.linkedin}" target="_blank" rel="noopener">${LI_ICON} SYNAPTRON GmbH</a></p>
           <p class="place">${esc(site.company.name)} · ${esc(site.company.street)} · ${esc(site.company.zip)} ${esc(t.contact.place)}</p>
         </aside>
       </div>
