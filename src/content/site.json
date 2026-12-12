@@ -31,5 +31,8 @@
     "region": "SZ",
     "country": "CH"
   },
-  "linkedin": "https://www.linkedin.com/company/synaptron-gmbh/"
+  "linkedin": "https://www.linkedin.com/company/synaptron-gmbh/",
+  "directContact": [
+    "jaroslaw-pluschke"
+  ]
 }

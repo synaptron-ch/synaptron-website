@@ -217,6 +217,7 @@ function homePage(l) {
         </article>`)
     .join('');
   const directList = tm.members
+    .filter((m) => (site.directContact || []).includes(m.id))
     .map((m) => `
             <li>
               <span class="who">${esc(m.name)}<small>${esc(m.alias)}</small></span>
